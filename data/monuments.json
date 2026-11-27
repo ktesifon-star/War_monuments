@@ -406,6 +406,34 @@
     "facebookPostHeight": 619
   },
   {
+    "id": "sokologorovka-materyam-truzhenitsam-tyla",
+    "name": "Памятник матерям — труженицам тыла",
+    "region": "Северо-Казахстанская область",
+    "location": "с. Сокологоровка",
+    "coords": [
+      52.50407,
+      67.872406
+    ],
+    "photo": "images/sokologorovka-materyam-truzhenitsam-tyla.jpg",
+    "photoAuthor": "Автор не указан",
+    "photoSource": "Зубова Л.А., учитель истории Сокологоровской СШ",
+    "photoPermission": "Предоставлено для публикации на сайте проекта.",
+    "sources": [],
+    "description": "Памятник матерям — труженицам тыла в селе Сокологоровка.",
+    "kk": {
+      "name": "Тыл еңбеккері аналарға арналған ескерткіш",
+      "region": "Солтүстік Қазақстан облысы",
+      "location": "Сокологоровка ауылы",
+      "description": "Сокологоровка ауылындағы тыл еңбеккері аналарға арналған ескерткіш.",
+      "address": "ҚР, СҚО, Ғ. Мүсірепов атындағы аудан, Сокологоровка ауылы",
+      "source": "Зубова Л.А., Сокологоровка орта мектебінің тарих пәні мұғалімі"
+    },
+    "address": "РК, СКО, р-н им. Г. Мусрепова, с. Сокологоровка",
+    "source": "Зубова Л.А., учитель истории Сокологоровской СШ",
+    "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ut4TjQiD5nksJ9DxS5VYErByXr7yfvx2e5iTRAoXLaD6xwMYrmHtvB3GJuf3WPdWl&id=61559569328241",
+    "facebookPostHeight": 453
+  },
+  {
     "id": "kyrymbet-veteranam-vov",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",

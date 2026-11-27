@@ -61,6 +61,18 @@ function content(item, isDialog = false) {
   const title = node('h3', item.name);
   if (isDialog) title.id = 'monument-title';
   heading.append(title);
+  const colocated = monuments.filter(other => other.coords[0] === item.coords[0] && other.coords[1] === item.coords[1]);
+  if (colocated.length > 1) {
+    const choices = node('div', '', 'colocated-monuments');
+    for (const other of colocated) {
+      const button = node('button', other.name);
+      button.type = 'button';
+      button.disabled = other.id === item.id;
+      button.addEventListener('click', () => showMonument(other));
+      choices.append(button);
+    }
+    heading.append(choices);
+  }
 
   const media = node('figure', '', 'monument-media');
   if (item.photo) {

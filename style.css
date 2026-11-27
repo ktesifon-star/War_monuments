@@ -1003,3 +1003,7 @@ footer::before {
 .facebook-publication summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .facebook-publication iframe { display: block; max-width: 100%; border: 0; margin: 8px 0; background: #f2f2ef; }
 .facebook-publication > a { display: inline-block; padding: 10px 0; font-size: 13px; }
+
+.colocated-monuments { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.colocated-monuments button { min-height: 44px; padding: 8px 12px; border: 1px solid #d7b474; border-radius: 6px; background: #fff; color: #102c50; font: inherit; cursor: pointer; text-align: left; }
+.colocated-monuments button:disabled { background: #102c50; color: #fff; cursor: default; }
