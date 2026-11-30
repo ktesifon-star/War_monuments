@@ -17,6 +17,13 @@ const detailPanel = document.querySelector('#monument-panel');
 const detailBody = document.querySelector('#monument-detail');
 const closeDetail = document.querySelector('#close-monument');
 let detailTrigger;
+const publicationUpdates = new WeakMap();
+
+function resizePublications() {
+  document.querySelectorAll('.facebook-publication[open]').forEach(publication => {
+    publicationUpdates.get(publication)?.();
+  });
+}
 let map;
 let markerIndex;
 let monuments = [];
@@ -112,18 +119,23 @@ function content(item, isDialog = false) {
       frame.allowFullscreen = true;
       frame.allow = 'encrypted-media; picture-in-picture; web-share';
       publication.append(frame, externalLink('Открыть публикацию в Facebook ↗', postUrl));
-      let loaded = false;
-      publication.addEventListener('toggle', () => {
-        if (!publication.open || loaded) return;
+      let loadedWidth = 0;
+      const updateFrame = () => {
+        if (!publication.open) return;
         const width = Math.min(500, Math.max(220, Math.floor(publication.clientWidth)));
+        const preferredHeight = Number(item.facebookPostHeight) || 250;
+        frame.height = String(Math.min(preferredHeight, Math.max(250, Math.floor(window.innerHeight * 0.75))));
+        if (width === loadedWidth) return;
         const embedUrl = new URL('https://www.facebook.com/plugins/post.php');
         embedUrl.searchParams.set('href', postUrl);
         embedUrl.searchParams.set('show_text', 'true');
         embedUrl.searchParams.set('width', String(width));
         frame.width = String(width);
         frame.src = embedUrl.href;
-        loaded = true;
-      });
+        loadedWidth = width;
+      };
+      publicationUpdates.set(publication, updateFrame);
+      publication.addEventListener('toggle', updateFrame);
       info.append(publication);
     }
   }
@@ -149,14 +161,20 @@ function content(item, isDialog = false) {
   return box;
 }
 
-function hideDetails(restoreFocus = false) {
+function hideDetails(restoreFocus = false, clearHash = false) {
   if (detailOverlay.hidden) return;
   detailOverlay.hidden = true;
+  if (clearHash && monuments.some(item => `#${item.id}` === location.hash)) {
+    history.replaceState(null, '', '#atlas');
+  }
   document.body.classList.remove('dialog-open');
   for (const element of [document.querySelector('header'), document.querySelector('main'), document.querySelector('footer')]) {
     if (element) element.inert = false;
   }
-  if (restoreFocus) detailTrigger?.focus?.({preventScroll: true});
+  if (restoreFocus) {
+    const target = detailTrigger?.isConnected && !detailPanel.contains(detailTrigger) ? detailTrigger : search;
+    target.focus({preventScroll: true});
+  }
 }
 
 function trackMonument(item) {
@@ -168,7 +186,7 @@ function trackMonument(item) {
 }
 
 function showDetails(item) {
-  detailTrigger = document.activeElement;
+  if (detailOverlay.hidden) detailTrigger = document.activeElement;
   detailPanel.dataset.orientation = 'none';
   detailBody.replaceChildren(content(item, true));
   detailOverlay.hidden = false;
@@ -292,7 +310,7 @@ function render() {
   if (monuments.some(item => item.id === selectedId) && !filtered.some(item => item.id === selectedId)) {
     history.replaceState(null, '', '#atlas');
   }
-  results.hidden = Boolean(map);
+  results.hidden = Boolean(map) && filtered.length > 0;
   results.replaceChildren();
   results.scrollTop = 0;
   displayed = 0;
@@ -338,18 +356,19 @@ async function loadCatalog() {
   }
 }
 
-closeDetail.addEventListener('click', () => hideDetails(true));
+closeDetail.addEventListener('click', () => hideDetails(true, true));
 detailOverlay.addEventListener('click', event => {
-  if (event.target === detailOverlay) hideDetails(true);
+  if (event.target === detailOverlay) hideDetails(true, true);
 });
 document.addEventListener('keydown', event => {
   if (detailOverlay.hidden) return;
   if (event.key === 'Escape') {
     event.preventDefault();
-    hideDetails(true);
+    hideDetails(true, true);
   }
   if (event.key === 'Tab') {
-    const focusable = [...detailPanel.querySelectorAll('a[href], button:not([disabled])')];
+    const focusable = [...detailPanel.querySelectorAll('a[href], button:not([disabled]), summary, iframe, [tabindex="0"]')]
+      .filter(element => element.getClientRects().length > 0);
     if (!focusable.length) return;
     const first = focusable[0];
     const last = focusable[focusable.length - 1];
@@ -362,6 +381,14 @@ document.addEventListener('keydown', event => {
     }
   }
 });
+document.addEventListener('focusin', event => {
+  if (!detailOverlay.hidden && !detailPanel.contains(event.target)) closeDetail.focus({preventScroll: true});
+});
+const delayedPublicationResize = debounce(resizePublications, 180);
+window.addEventListener('resize', delayedPublicationResize);
+if (typeof ResizeObserver !== 'undefined') {
+  new ResizeObserver(delayedPublicationResize).observe(detailPanel);
+}
 const delayedRender = debounce(render, config.searchDelay);
 search.addEventListener('input', delayedRender);
 search.addEventListener('keydown', event => {

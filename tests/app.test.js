@@ -62,6 +62,7 @@ test('app loads 65 markers once, pages cards, lazily opens photo and preserves r
   assert.equal(elements.get('#monument-detail').children.length,1);
   elements.get('#close-monument').events.click();
   assert.equal(elements.get('#monument-overlay').hidden,true);
+  assert.equal(location.hash,'#atlas');
   assert.equal(stats.images,1);
   elements.get('#search').value='Мемориал 64';
   elements.get('#search').events.input();
@@ -151,4 +152,38 @@ test('full-page dialog shows only requested fields and adapts to original image 
   document.events.keydown({key:'Escape',preventDefault(){}});
   assert.equal(elements.get('#monument-overlay').hidden,true);
   assert.equal(document.body['dialog-open'],false);
+});
+
+test('empty map search displays an explanation and clears it on recovery', async () => {
+  const {elements} = await start({records:[record(1)]});
+  elements.get('#search').value='нет такого места';
+  elements.get('#search').events.keydown({key:'Enter',preventDefault(){}});
+  assert.equal(elements.get('#results').hidden,false);
+  assert.match(elements.get('#results').children[0].textContent,/Ничего не найдено/);
+  elements.get('#search').value='';
+  elements.get('#search').events.keydown({key:'Enter',preventDefault(){}});
+  assert.equal(elements.get('#results').hidden,true);
+  assert.equal(elements.get('#results').children.length,0);
+});
+
+test('Facebook loads on expansion, updates width and caps height for the viewport', async () => {
+  const {elements,markerObjects} = await start({records:[{...record(1),
+    facebookPost:'https://www.facebook.com/permalink.php?story_fbid=post&id=123',facebookPostHeight:852}]});
+  window.innerHeight=600;
+  markerObjects[0].events.click();
+  const publication=elements.get('#monument-detail').children[0].children[2].children[2];
+  const frame=publication.children[1];
+  assert.equal(frame.url,undefined);
+  publication.clientWidth=460;
+  publication.open=true;
+  publication.events.toggle();
+  assert.equal(new URL(frame.url).searchParams.get('width'),'460');
+  assert.equal(frame.height,'450');
+  publication.clientWidth=280;
+  publication.events.toggle();
+  assert.equal(new URL(frame.url).searchParams.get('width'),'280');
+  publication.open=false;
+  publication.clientWidth=400;
+  publication.events.toggle();
+  assert.equal(new URL(frame.url).searchParams.get('width'),'280');
 });

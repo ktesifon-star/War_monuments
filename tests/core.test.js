@@ -63,3 +63,30 @@ test('rapid search inputs cause only one callback; pending work can be cancelled
   await wait(40);
   assert.deepEqual(calls,['алм']);
 });
+
+test('publication validation requires complete bilingual fields before deployment', () => {
+  const complete={...record(),address:'РК, Алматы',source:'Архив',
+    kk:{name:'Ескерткіш',region:'Алматы',location:'Алматы',description:'Тарихы',address:'ҚР, Алматы',source:'Мұрағат'}};
+  const strict={requireTranslations:true};
+  assert.deepEqual(validateMonuments([complete],strict).errors,[]);
+  for(const field of ['name','region','location','description','address','source']){
+    assert.equal(validateMonuments([{...complete,kk:{...complete.kk,[field]:' '}}],strict).errors.length,1);
+  }
+  assert.equal(validateMonuments([{...complete,address:''}],strict).errors.length,1);
+  assert.equal(validateMonuments([{...complete,kk:undefined}],strict).errors.length,1);
+});
+
+test('Facebook validation rejects unsafe or incomplete URLs and invalid dimensions', () => {
+  const good='https://www.facebook.com/permalink.php?story_fbid=post&id=123';
+  assert.deepEqual(validateMonuments([{...record(),facebookPost:good,facebookPostHeight:702}]).errors,[]);
+  assert.deepEqual(validateMonuments([{...record(),facebookPost:'https://www.facebook.com/photo.php?fbid=123'}]).errors,[]);
+  for(const url of ['http://www.facebook.com/photo.php?fbid=123','https://evil.example/photo.php?fbid=123',
+    'https://www.facebook.com/plugins/post.php','https://www.facebook.com/permalink.php?story_fbid=post',
+    'https://user:secret@www.facebook.com/photo.php?fbid=123','not a URL']){
+    assert.equal(validateMonuments([{...record(),facebookPost:url}]).errors.length,1);
+  }
+  for(const height of [0,249,2001,646.5,'702']){
+    assert.equal(validateMonuments([{...record(),facebookPost:good,facebookPostHeight:height}]).errors.length,1);
+  }
+  assert.equal(validateMonuments([{...record(),facebookPostHeight:702}]).errors.length,1);
+});

@@ -13,7 +13,7 @@ function httpsUrl(value) {
   try { return new URL(value).protocol === 'https:'; } catch { return false; }
 }
 
-export function validateMonuments(input) {
+export function validateMonuments(input, {requireTranslations = false} = {}) {
   if (!Array.isArray(input)) return {valid: [], errors: ['Каталог должен быть массивом записей.']};
   const valid = [];
   const errors = [];
@@ -42,6 +42,28 @@ export function validateMonuments(input) {
       }
     }
     if (record.sources != null && (!Array.isArray(record.sources) || !record.sources.every(httpsUrl))) problems.push('sources должен содержать HTTPS-ссылки');
+
+    if (requireTranslations) {
+      for (const field of ['name', 'region', 'location', 'description', 'address', 'source']) {
+        if (typeof record[field] !== 'string' || !record[field].trim()) problems.push(`не заполнено ${field}`);
+        if (typeof record.kk?.[field] !== 'string' || !record.kk[field].trim()) problems.push(`не заполнено kk.${field}`);
+      }
+    }
+    if (record.facebookPost != null) {
+      let validPost = false;
+      try {
+        const url = new URL(record.facebookPost);
+        validPost = url.protocol === 'https:' && url.hostname === 'www.facebook.com'
+          && !url.username && !url.password && !url.port
+          && ((url.pathname === '/permalink.php' && Boolean(url.searchParams.get('story_fbid')) && Boolean(url.searchParams.get('id')))
+            || (url.pathname === '/photo.php' && Boolean(url.searchParams.get('fbid'))));
+      } catch {}
+      if (!validPost) problems.push('некорректная ссылка публикации Facebook');
+    }
+    if (record.facebookPostHeight != null && (!record.facebookPost
+      || !Number.isInteger(record.facebookPostHeight) || record.facebookPostHeight < 250 || record.facebookPostHeight > 2000)) {
+      problems.push('высота Facebook должна быть целым числом от 250 до 2000 и иметь ссылку публикации');
+    }
     if (problems.length) {
       errors.push(`Запись ${index + 1} (${record.id ?? 'без id'}): ${problems.join('; ')}.`);
       return;

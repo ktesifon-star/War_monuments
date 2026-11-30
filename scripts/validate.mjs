@@ -7,7 +7,7 @@ import {validateMonuments} from '../core.js';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = path => readFile(resolve(root, path), 'utf8');
 const records = JSON.parse(await read('data/monuments.json'));
-const {valid, errors} = validateMonuments(records);
+const {valid, errors} = validateMonuments(records, {requireTranslations: true});
 assert.equal(errors.length, 0, errors.join('\n'));
 for (const item of valid) {
   if (item.photo) await access(resolve(root, item.photo));
