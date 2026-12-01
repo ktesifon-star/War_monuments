@@ -523,47 +523,31 @@ footer {
   #results { max-height: 220px; }
 }
 
-/* Compact memorial banner; keep its title clear of the foreground copy. */
+/* The panorama stays fully visible; all copy follows in normal document flow. */
 .hero {
   max-width: none;
-  min-height: 420px;
-  margin: 20px 0 28px;
-  padding: 110px 28px 24px;
-  display: flex;
-  align-items: flex-end;
-  overflow: hidden;
-  border-radius: 10px;
-  background-color: #0d2035;
-  background-image:
-    url('images/project-banner-compact.webp');
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center top;
+  margin: 20px auto 24px;
+  padding: 0;
 }
-.hero-copy { max-width: 470px; }
-.hero .eyebrow { color: #f2d49b; margin-bottom: 8px; font-size: 10px; }
-.hero h1 { color: #fff; font-size: 36px; margin-bottom: 12px; text-shadow: 0 2px 12px #0d2035; }
-.hero .intro { color: #f1f4f7; font-size: 14px; margin-bottom: 16px; }
-.hero .button { background: #f0d39a; border-color: #f0d39a; color: #102c50; padding: 10px 16px; }
-.hero .button:hover { background: #ffe6b8; }
-@media (max-width: 1000px) {
-  .hero {
-    min-height: 0;
-    display: block;
-    margin-top: 16px;
-    padding: 0;
-    background-image: none;
-  }
-  .hero::before {
-    content: '';
-    display: block;
-    width: 100%;
-    aspect-ratio: 3 / 1;
-    background: url('images/project-banner-compact.webp') center / contain no-repeat;
-  }
-  .hero-copy { max-width: none; padding: 18px 20px 22px; }
-  .hero h1 { font-size: clamp(26px, 4vw, 34px); }
-  .hero .intro { max-width: 680px; }
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.hero-copy {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px 0;
+  text-align: center;
+}
+.hero .eyebrow { font-size: 12px; margin-bottom: 8px; }
+.hero h1 { font-size: clamp(28px, 3.4vw, 42px); margin-bottom: 12px; }
+.hero .intro { max-width: 760px; margin: 0 auto 16px; font-size: 16px; }
+.hero .button { max-width: 100%; }
+@media (max-width: 600px) {
+  .hero { margin-top: 12px; }
+  .hero-copy { padding: 18px 0 0; }
 }
 
 /* Touch targets and readable forms on narrow screens. */
@@ -636,16 +620,6 @@ header::before, footer::before {
 .search-strip #results, .search-strip #data-status, .search-strip noscript { grid-column: 1 / -1; }
 .map-toolbar { padding-inline: 24px; }
 .map-stage > #map { min-height: clamp(560px, 72vh, 820px); }
-/* The title shade fades both upwards and into the image on its right. */
-.hero { position: relative; isolation: isolate; }
-.hero::after {
-  content: ''; position: absolute; inset: 0 auto 0 0; width: 72%;
-  background: linear-gradient(to top, rgba(13,32,53,.96), rgba(13,32,53,.78) 54%, transparent 79%);
-  -webkit-mask-image: linear-gradient(to right, #000 45%, transparent);
-  mask-image: linear-gradient(to right, #000 45%, transparent);
-  z-index: -1; pointer-events: none;
-}
-@media (max-width: 1000px) { .hero::after { display: none; } }
 @media (max-width: 800px) {
   #main > .hero, #main > .about-section, #main > .participate,
   .atlas > .section-heading { width: calc(100% - 32px); }
@@ -921,20 +895,13 @@ body.dialog-open { overflow: hidden; }
 .language-switch a[aria-current="true"] { border-color: #d7b474; background: #ffffff14; }
 .hero-banner-title { display: none; }
 html[lang="kk"] .hero-banner-title {
-  display: grid; align-content: center; position: absolute; z-index: 1;
-  inset: 0 0 auto; height: 130px; padding: 12px 20px;
-  background: #102c50; color: #f2d49b; text-align: center;
-  font: bold clamp(18px, 2.4vw, 30px)/1.25 Georgia, serif;
-}
-@media (max-width: 1000px) {
-  html[lang="kk"] .hero-banner-title {
-    height: auto; min-height: calc((100vw - 64px) / 9);
-    padding: 6px 10px; font-size: clamp(12px, 2.4vw, 24px);
-  }
+  display: block;
+  margin-bottom: 12px;
+  color: var(--blue);
+  font: bold clamp(16px, 2vw, 22px)/1.4 Georgia, serif;
 }
 @media (max-width: 800px) {
   .header-inner { gap: 8px; justify-content: center; }
-  html[lang="kk"] .hero-banner-title { min-height: calc((100vw - 32px) / 9); }
 }
 
 /* Keep navigation compact; center the ornament on the whole header. */
