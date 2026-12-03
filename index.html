@@ -13,7 +13,7 @@
   <meta name="description" content="Карта памятников Великой Отечественной войны. Сохраняем фотографии и истории мест памяти вместе.">
   <title>Пока стоит памятник — живёт память</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=20261203-memory">
+  <link rel="stylesheet" href="style.css?v=20261203-map-heading">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script type="module" src="script.js?v=20261027-4"></script>
 </head>
@@ -58,7 +58,7 @@
     </div>
   </section>
   <section id="atlas" class="atlas" aria-labelledby="map-title">
-    <div class="section-heading"><div><p class="eyebrow">Общий архив</p><h2 id="map-title">Карта памяти</h2></div><span class="collection-note">Коллекция пополняется</span></div>
+    <div class="section-heading"><h2 id="map-title">Карта памяти</h2></div>
     <div class="atlas-layout">
       <div class="catalog search-strip" role="search" aria-label="Поиск памятников">
         <div class="search-field"><label for="search">Найти памятник</label>
@@ -73,7 +73,7 @@
         <noscript>Для карты и поиска включите JavaScript. <a href="data/monuments.json">Открыть данные каталога</a>.</noscript>
       </div>
       <div class="map-column">
-        <div class="map-toolbar"><span><span class="legend-star" aria-hidden="true">★</span> Памятник / мемориал</span><button id="reset-view" type="button">Начальный масштаб</button></div>
+        <div class="map-toolbar"><span><span class="legend-star" aria-hidden="true">★</span> Памятник / мемориал</span><span class="collection-note">Коллекция пополняется</span><button id="reset-view" type="button">Начальный масштаб</button></div>
         <div id="map-stage" class="map-stage">
           <div id="map" role="region" aria-label="Интерактивная карта памятников"></div>
         </div>

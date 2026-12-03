@@ -978,3 +978,31 @@ footer::before {
 .colocated-monuments { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .colocated-monuments button { min-height: 44px; padding: 8px 12px; border: 1px solid #d7b474; border-radius: 6px; background: #fff; color: #102c50; font: inherit; cursor: pointer; text-align: left; }
 .colocated-monuments button:disabled { background: #102c50; color: #fff; cursor: default; }
+
+/* Center the map heading and collection status independently of side controls. */
+.atlas > .section-heading {
+  justify-content: center;
+  text-align: center;
+}
+.map-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+}
+.map-toolbar > :first-child { justify-self: start; min-width: 0; }
+.map-toolbar > .collection-note {
+  justify-self: center;
+  max-width: none;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.map-toolbar > #reset-view { justify-self: end; }
+@media (max-width: 600px) {
+  .map-toolbar {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px;
+  }
+  .map-toolbar > .collection-note { font-size: 14px; }
+}
