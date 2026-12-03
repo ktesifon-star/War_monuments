@@ -536,14 +536,18 @@ footer {
   border-radius: 10px;
 }
 .hero-copy {
-  max-width: 900px;
+  max-width: none;
   margin: 0 auto;
-  padding: 24px 16px 0;
+  padding: 20px 0 0;
   text-align: center;
 }
 .hero .eyebrow { font-size: 12px; margin-bottom: 8px; }
-.hero h1 { font-size: clamp(28px, 3.4vw, 42px); margin-bottom: 12px; }
-.hero .intro { max-width: 760px; margin: 0 auto 16px; font-size: 16px; }
+.hero h1.eyebrow { font-family: Arial, sans-serif; font-weight: 700; line-height: 1.65; color: #85642d; }
+.hero .intro { max-width: none; margin: 0 auto 16px; font-size: 16px; }
+@media (min-width: 1264px) {
+  .hero .intro { font-size: 15px; white-space: nowrap; }
+  html[lang="kk"] .hero .intro { font-size: 14px; }
+}
 .hero .button { max-width: 100%; }
 @media (max-width: 600px) {
   .hero { margin-top: 12px; }
