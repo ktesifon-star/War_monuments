@@ -29,6 +29,7 @@ await hashed('script.js', text => text.replace('./i18n.js', `./${names['i18n.js'
 let html = await readFile(resolve(root, 'index.html'), 'utf8');
 html = html.replace(/style\.css\?v=[^" ]+/g, names['style.css']).replace(/script\.js\?v=[^" ]+/g, names['script.js']);
 await writeFile(resolve(out, 'index.html'), html);
+await cp(resolve(root, 'sitemap.xml'), resolve(out, 'sitemap.xml'));
 await writeFile(resolve(out, '.nojekyll'), '');
 try { await cp(resolve(root, 'images'), resolve(out, 'images'), {recursive:true}); } catch (error) { if (error.code !== 'ENOENT') throw error; }
 console.log('Built dist/ with content-hashed assets.');
