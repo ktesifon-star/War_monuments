@@ -1006,3 +1006,25 @@ footer::before {
   }
   .map-toolbar > .collection-note { font-size: 14px; }
 }
+
+/* A single map star can lead to more than one archive record. */
+.monument-overlay .monument-panel[data-orientation="choices"] { width: min(560px, 100%); }
+.point-choices h3 { margin: 0; padding-right: 52px; }
+.point-choices p { margin: 6px 48px 14px 0; }
+.point-choice, .point-choice-back {
+  display: block;
+  min-height: 44px;
+  max-width: 100%;
+  margin: 8px 0 0;
+  padding: 10px 14px;
+  border: 1px solid #d0d5dc;
+  border-radius: 8px;
+  background: #f4f7fa;
+  color: #102c50;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.point-choice { width: 100%; }
+.point-choice-back { grid-column: 1 / -1; justify-self: start; }
+.point-choice:hover, .point-choice-back:hover { background: #e7edf4; }

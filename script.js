@@ -26,6 +26,8 @@ function resizePublications() {
 }
 let map;
 let markerIndex;
+let visiblePoints = new Map();
+let allPoints = new Map();
 let monuments = [];
 let filtered = [];
 let displayed = 0;
@@ -185,17 +187,56 @@ function trackMonument(item) {
   });
 }
 
-function showDetails(item) {
+function showPanel(body, orientation = 'none') {
   if (detailOverlay.hidden) detailTrigger = document.activeElement;
-  detailPanel.dataset.orientation = 'none';
-  detailBody.replaceChildren(content(item, true));
+  detailPanel.dataset.orientation = orientation;
+  detailBody.replaceChildren(body);
   detailOverlay.hidden = false;
   document.body.classList.add('dialog-open');
   for (const element of [document.querySelector('header'), document.querySelector('main'), document.querySelector('footer')]) {
     if (element) element.inert = true;
   }
   closeDetail.focus({preventScroll: true});
+}
+
+function showDetails(item, sharedPoint) {
+  const body = content(item, true);
+  if (sharedPoint) {
+    const back = node('button', 'К списку памятников на этой точке', 'point-choice-back');
+    back.type = 'button';
+    back.addEventListener('click', () => showPointChoices(sharedPoint));
+    body.append(back);
+  }
+  showPanel(body);
   trackMonument(item);
+}
+
+function showPointChoices(point) {
+  history.replaceState(null, '', '#atlas');
+  const body = node('section', '', 'point-choices');
+  const title = node('h3', 'Памятники на этой точке');
+  title.id = 'monument-title';
+  body.append(title, node('p', point.location.split(',')[0].trim()));
+  for (const item of point.items) {
+    const button = node('button', item.name, 'point-choice');
+    button.type = 'button';
+    button.addEventListener('click', () => {
+      history.replaceState(null, '', `#${item.id}`);
+      showDetails(item, point);
+    });
+    body.append(button);
+  }
+  showPanel(body, 'choices');
+}
+
+function groupMapPoints(records) {
+  const points = new Map();
+  for (const item of records) {
+    const id = item.coords.join(',');
+    if (!points.has(id)) points.set(id, {id, coords: item.coords, location: item.location, items: []});
+    points.get(id).items.push(item);
+  }
+  return points;
 }
 
 function initialZoom() {
@@ -245,15 +286,26 @@ function setupMap() {
     document.querySelector('#map').classList.toggle('show-settlement-labels', map.getZoom() >= 10);
   };
   map.on('zoomend', updateSettlementLabels);
-  markerIndex = createMarkerIndex(layer, item => {
-    const marker = L.marker(item.coords, {icon, title: item.name, alt: item.name});
-    marker.bindTooltip(node('span', item.location.split(',')[0].trim()), {
+  markerIndex = createMarkerIndex(layer, point => {
+    const sharing = allPoints.get(point.id);
+    const label = sharing.items.length === 1
+      ? sharing.items[0].name
+      : `${sharing.location.split(',')[0].trim()}: ${translate('Памятники на этой точке')}`;
+    const marker = L.marker(point.coords, {icon, title: label, alt: label});
+    marker.bindTooltip(node('span', point.location.split(',')[0].trim()), {
       permanent: true, direction: 'right', offset: [10, 0],
       className: 'settlement-label', interactive: false,
     });
     marker.on('click', () => {
-      history.replaceState(null, '', `#${item.id}`);
-      showDetails(item);
+      const current = visiblePoints.get(point.id);
+      if (!current) return;
+      if (current.items.length > 1) {
+        showPointChoices(current);
+      } else {
+        const [item] = current.items;
+        history.replaceState(null, '', `#${item.id}`);
+        showDetails(item);
+      }
     });
     return marker;
   });
@@ -304,7 +356,8 @@ function render() {
   filtered = filterMonuments(monuments, search.value, region.value);
   if (map) {
     hideDetails();
-    markerIndex.sync(filtered);
+    visiblePoints = groupMapPoints(filtered);
+    markerIndex.sync([...visiblePoints.values()]);
   }
   const selectedId = location.hash.slice(1);
   if (monuments.some(item => item.id === selectedId) && !filtered.some(item => item.id === selectedId)) {
@@ -338,6 +391,7 @@ async function loadCatalog() {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const {valid, errors} = validateMonuments(localizeRecords(await response.json()));
     monuments = valid;
+    allPoints = groupMapPoints(valid);
     message(dataStatus, errors.length ? `Не удалось показать некоторые записи (${errors.length}). Остальной каталог доступен.` : '');
     if (errors.length) console.warn('Ошибки каталога:', errors);
     if (errors.length && !valid.length) retry.hidden = false;

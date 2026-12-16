@@ -51,7 +51,7 @@ async function start(options) {
 }
 
 test('app loads 65 markers once, pages cards, lazily opens photo and preserves reset/filter behavior',async()=>{
-  const {stats,elements,markerObjects}=await start({records:Array.from({length:65},(_,i)=>record(i))});
+  const {stats,elements,markerObjects}=await start({records:Array.from({length:65},(_,i)=>({...record(i),coords:[43.259+i/1000,76.957]}))});
   assert.equal(stats.markers,65);
   assert.equal(stats.images,0);
   assert.equal(elements.get('#results').hidden,true);
@@ -97,7 +97,7 @@ test('JSON fetch failure exposes retry and recovers without a page reload',async
   assert.equal(elements.get('#data-status').hidden,true);
 });
 test('invalid coordinates are skipped and valid records after them still appear',async()=>{
-  const {stats,elements}=await start({records:[record(1),{...record(2),coords:null},record(3)]});
+  const {stats,elements}=await start({records:[record(1),{...record(2),coords:null},{...record(3),coords:[43.26,76.957]}]});
   assert.equal(stats.markers,2);
   assert.equal(elements.get('#result-count').textContent,'Найдено: 2 · Всего в коллекции: 2');
   assert.equal(elements.get('#data-status').hidden,false);
@@ -186,4 +186,30 @@ test('Facebook loads on expansion, updates width and caps height for the viewpor
   publication.clientWidth=400;
   publication.events.toggle();
   assert.equal(new URL(frame.url).searchParams.get('width'),'280');
+});
+
+test('shared point opens both cards separately and keeps its marker when filtered', async()=>{
+  const a={...record(1),name:'Памятник ветеранам'};
+  const b={...record(2),name:'Памятник матерям'};
+  const {stats,elements,markerObjects}=await start({records:[a,b]});
+  assert.equal(stats.markers,1);
+  const marker=markerObjects[0];
+  const detail=elements.get('#monument-detail');
+  marker.events.click();
+  assert.equal(detail.children[0].children[0].textContent,'Памятники на этой точке');
+  assert.deepEqual(detail.children[0].children.slice(2).map(button=>button.textContent),[a.name,b.name]);
+  detail.children[0].children[2].events.click();
+  assert.equal(location.hash,'#m-1');
+  detail.children[0].children.at(-1).events.click();
+  detail.children[0].children[3].events.click();
+  assert.equal(location.hash,'#m-2');
+  elements.get('#close-monument').events.click();
+  const search=elements.get('#search');
+  search.value='матерям';
+  search.events.input();
+  await wait(220);
+  marker.events.click();
+  assert.equal(location.hash,'#m-2');
+  assert.equal(stats.markers,1);
+  assert.equal(detail.children[0].children[0].children[0].textContent,b.name);
 });
