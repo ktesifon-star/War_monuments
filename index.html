@@ -67,7 +67,10 @@
         <select id="region"><option value="">Все регионы</option></select></div>
         <div class="place-type-field"><label for="place-type">Тип места</label>
         <select id="place-type"><option value="">Все типы</option></select></div>
-        <p id="result-count" class="muted" role="status"></p>
+        <div class="result-summary">
+          <p id="result-count" role="status"></p>
+          <dl id="type-counts" class="type-counts" aria-label="Количество по типам с учётом поиска и региона" hidden></dl>
+        </div>
         <p id="data-status" class="data-status" role="status" hidden></p>
         <button id="retry-data" type="button" hidden>Повторить загрузку</button>
         <div id="results"></div>

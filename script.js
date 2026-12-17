@@ -10,6 +10,15 @@ const results = document.querySelector('#results');
 const mapStatus = document.querySelector('#map-status');
 const dataStatus = document.querySelector('#data-status');
 const count = document.querySelector('#result-count');
+const typeCounts = document.querySelector('#type-counts');
+const shortTypeLabels = {
+  memorial: 'Мемориалы',
+  personal: 'Именные памятники',
+  plaque: 'Доски и знаки',
+  burial: 'Захоронения',
+  historic: 'Исторические места',
+  museum: 'Музеи',
+};
 const reset = document.querySelector('#reset-view');
 const more = document.querySelector('#show-more');
 const retry = document.querySelector('#retry-data');
@@ -353,8 +362,32 @@ function appendPage() {
   more.textContent = translate(`Показать ещё (${Math.min(config.pageSize, filtered.length - displayed)})`);
 }
 
+const typeCounters = Object.entries(PLACE_TYPES).map(([key, label]) => {
+  const stat = node('div', '', 'type-count');
+  stat.dataset.placeType = key;
+  const term = node('dt', shortTypeLabels[key] ?? label);
+  term.title = translate(label);
+  term.setAttribute('aria-label', translate(label));
+  const value = node('dd', '0');
+  stat.append(term, value);
+  typeCounts.append(stat);
+  return {key, value, stat};
+});
+
 function render() {
-  filtered = filterMonuments(monuments, search.value, region.value, placeType.value);
+  const matches = filterMonuments(monuments, search.value, region.value);
+  const selectedType = placeType.value;
+  const totals = Object.create(null);
+  filtered = selectedType ? [] : matches;
+  for (const item of matches) {
+    totals[item.placeType] = (totals[item.placeType] ?? 0) + 1;
+    if (selectedType && item.placeType === selectedType) filtered.push(item);
+  }
+  for (const {key, value, stat} of typeCounters) {
+    value.textContent = String(totals[key] ?? 0);
+    stat.classList.toggle('is-selected', selectedType === key);
+  }
+  typeCounts.hidden = false;
   if (map) {
     hideDetails();
     visiblePoints = groupMapPoints(filtered);
@@ -368,7 +401,7 @@ function render() {
   results.replaceChildren();
   results.scrollTop = 0;
   displayed = 0;
-  count.textContent = translate(`Найдено: ${filtered.length} · Всего в коллекции: ${monuments.length}`);
+  count.textContent = translate(`Найдено: ${filtered.length}`);
   if (!filtered.length) results.append(node('p', monuments.length ? 'Ничего не найдено. Измените запрос или фильтры.' : 'В каталоге пока нет доступных записей.', 'muted'));
   appendPage();
 }
@@ -387,6 +420,7 @@ function openHash() {
 async function loadCatalog() {
   retry.hidden = true;
   search.disabled = region.disabled = placeType.disabled = true;
+  typeCounts.hidden = true;
   count.textContent = translate('Загрузка каталога…');
   try {
     const response = await fetch(config.dataUrl, {signal: AbortSignal.timeout(15000)});

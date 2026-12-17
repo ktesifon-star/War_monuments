@@ -18,7 +18,8 @@ test('Kazakh catalog preserves IDs and supports searches in both languages', asy
   for (const query of ['Шоптыколь', 'Шөптікөл']) {
     assert.equal(filterMonuments(valid, query, '').length, 1);
   }
-  assert.equal(translate('Найдено: 13 · Всего в коллекции: 13'), 'Табылды: 13 · Жинақтағы жалпы саны: 13');
+  assert.equal(translate('Найдено: 13'), 'Табылды: 13');
+  assert.equal(translate('Доски и знаки'), 'Тақталар мен белгілер');
   assert.equal(translate('Автор не указан'), 'Авторы көрсетілмеген');
   const legacy = localizeRecords([{...records[0], kk: undefined}])[0];
   assert.equal(legacy.name, records[0].name);

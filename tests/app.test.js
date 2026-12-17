@@ -11,6 +11,7 @@ function fixture({records, leaflet = true, fail = false}) {
     append(...children) { this.children.push(...children); }
     replaceChildren(...children) { this.children=children; }
     addEventListener(name, callback) { this.events[name]=callback; }
+    setAttribute(name, value) { this[name]=value; }
     focus() { document.activeElement=this; }
     contains(element) { return this.children.includes(element) || this.children.some(child=>child.contains?.(element)); }
     scrollIntoView() {}
@@ -99,7 +100,7 @@ test('JSON fetch failure exposes retry and recovers without a page reload',async
 test('invalid coordinates are skipped and valid records after them still appear',async()=>{
   const {stats,elements}=await start({records:[record(1),{...record(2),coords:null},{...record(3),coords:[43.26,76.957]}]});
   assert.equal(stats.markers,2);
-  assert.equal(elements.get('#result-count').textContent,'Найдено: 2 · Всего в коллекции: 2');
+  assert.equal(elements.get('#result-count').textContent,'Найдено: 2');
   assert.equal(elements.get('#data-status').hidden,false);
 });
 
@@ -224,11 +225,21 @@ test('the type selector combines with region, opens matching cards and keeps the
   const type=elements.get('#place-type');
   assert.deepEqual(type.children.map(option=>option.value), ['', 'memorial', 'personal', 'plaque', 'burial', 'historic', 'museum']);
   assert.equal(stats.markers,2); // Two different cards share the first point.
+  const breakdown=elements.get('#type-counts');
+  const counters=()=>Object.fromEntries(breakdown.children.map(child=>[child.dataset.placeType,child.children[1].textContent]));
+  assert.equal(breakdown.hidden,false);
+  assert.equal(breakdown.children.length,6);
+  assert.equal(counters().memorial,'1');
+  assert.equal(counters().plaque,'2');
+  assert.equal(counters().museum,'0');
   type.value='plaque';type.events.change();
   assert.match(elements.get('#result-count').textContent,/Найдено: 2/);
   const region=elements.get('#region');
   region.value='Алматы';region.events.change();
-  assert.match(elements.get('#result-count').textContent,/Найдено: 1/);
+  assert.equal(elements.get('#result-count').textContent,'Найдено: 1');
+  assert.equal(counters().memorial,'1');
+  assert.equal(counters().plaque,'1');
+  assert.equal(breakdown.children.find(x=>x.dataset.placeType==='plaque')['is-selected'],true);
   elements.get('#reset-view').events.click();
   assert.equal(type.value,'plaque');
   elements.get('#search').events.keydown({key:'Enter',preventDefault(){}});
@@ -236,6 +247,13 @@ test('the type selector combines with region, opens matching cards and keeps the
   type.value='museum';type.events.change();
   assert.match(elements.get('#result-count').textContent,/Найдено: 0/);
   assert.match(elements.get('#results').children[0].textContent,/фильтры/);
+  assert.equal(counters().plaque,'1');
+  const query=elements.get('#search');
+  query.value='Мемориал 1';
+  query.events.keydown({key:'Enter',preventDefault(){}});
+  assert.equal(counters().memorial,'1');
+  assert.equal(counters().plaque,'0');
+  query.value='';
   type.value='';type.events.change();
   assert.match(elements.get('#result-count').textContent,/Найдено: 2/);
   assert.equal(stats.markers,2);
