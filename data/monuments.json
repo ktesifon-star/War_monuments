@@ -2052,5 +2052,317 @@
       "address": "ҚР, Қостанай облысы, Қостанай қаласы, 1 Мамыр көшесі, 151",
       "source": "Қостанай қаласының әкімдігі (тарихы); «Наш Костанай» (фотосуреті); Яндекс Карталар (ғимараттың координаттары)."
     }
+  },
+  {
+    "id": "pavlodar-pamyatnik-kamzinu",
+    "name": "Памятник Канашу Камзину",
+    "region": "Павлодарская область",
+    "location": "г. Павлодар",
+    "coords": [
+      52.276574,
+      76.98388
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://adilet.zan.kz/rus/docs/V20P0006840",
+      "https://cbspvl.kz/projects/Pamyatniki/3-heroy.pdf#page=1",
+      "https://www.openstreetmap.org/node/3939805521",
+      "https://pavlkraimuz.kz/kz/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/753-ke-es-oda-yny-batyry-anash-kamzinni-eskertkishi.html"
+    ],
+    "description": "Памятник Герою Советского Союза Канашу Камзину установлен в 1979 году. Скульптор — Иван Лопатин. Это отдельный памятник, не бюст на площади Победы.",
+    "address": "РК, Павлодарская область, г. Павлодар, сквер на пересечении ул. Камзина и ул. Толстого",
+    "source": "Государственный список; Центральная библиотека Павлодара; OpenStreetMap (координаты); областной краеведческий музей (фото по ссылке).",
+    "kk": {
+      "name": "Қанаш Қамзинге арналған ескерткіш",
+      "region": "Павлодар облысы",
+      "location": "Павлодар қаласы",
+      "description": "Кеңес Одағының Батыры Қанаш Қамзинге арналған ескерткіш 1979 жылы орнатылды. Мүсіншісі — Иван Лопатин. Бұл Жеңіс алаңындағы бюсттен бөлек ескерткіш.",
+      "address": "ҚР, Павлодар облысы, Павлодар қаласы, Қамзин мен Толстой көшелерінің қиылысындағы гүлзар",
+      "source": "Мемлекеттік тізім; Павлодардың орталық кітапханасы; OpenStreetMap (координаттар); облыстық өлкетану музейі (фотосурет сілтемеде)."
+    }
+  },
+  {
+    "id": "pavlodar-shkola-8-evakogospital-2448",
+    "name": "Здание школы № 8, бывший эвакогоспиталь",
+    "region": "Павлодарская область",
+    "location": "г. Павлодар",
+    "coords": [
+      52.282365,
+      76.940183
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://pavlkraimuz.kz/ru/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/718-zdanie-shkoly-8-gde-v-gody-vov-byl-evakogospital.html",
+      "https://pavlkraimuz.kz/kz/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/718-ly-otan-so-ysy-kezinde-evakogospital-bol-an-8-mektep-imaraty.html",
+      "https://ertistv.kz/ru/news/20777",
+      "https://yandex.kz/maps/ru/190/pavlodar/house/Y08YfwNgSE0EQFtofX55c39lYQ%3D%3D/"
+    ],
+    "description": "В здании школы № 8, построенном в 1939 году, в годы Великой Отечественной войны действовало второе отделение эвакогоспиталя № 2448. Госпиталь занимал несколько зданий. Сейчас здесь находится «Жас Дарын». На карте отмечено здание.",
+    "address": "РК, Павлодарская область, г. Павлодар, ул. Астана, 125",
+    "source": "Павлодарский областной краеведческий музей (история и фото по ссылке); Ertis TV; Яндекс Карты (координаты здания).",
+    "kk": {
+      "name": "Эвакуациялық госпиталь орналасқан № 8 мектеп ғимараты",
+      "region": "Павлодар облысы",
+      "location": "Павлодар қаласы",
+      "description": "1939 жылы салынған № 8 мектеп ғимаратында Ұлы Отан соғысы жылдарында № 2448 эвакуациялық госпитальдың екінші бөлімшесі жұмыс істеді. Госпиталь бірнеше ғимаратта орналасқан. Қазір мұнда «Жас Дарын» орналасқан. Картада ғимарат белгіленген.",
+      "address": "ҚР, Павлодар облысы, Павлодар қаласы, Астана көшесі, 125",
+      "source": "Павлодар облыстық өлкетану музейі (тарихы және фотосурет сілтемеде); Ertis TV; Яндекс Карталар (ғимарат координаттары)."
+    }
+  },
+  {
+    "id": "pavlodar-pamyati-pavshikh",
+    "name": "«Памяти павших»",
+    "region": "Павлодарская область",
+    "location": "г. Павлодар",
+    "coords": [
+      52.3001,
+      76.9483
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://pavlkraimuz.kz/ru/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/745-obelisk-pavshim-v-velikoj-otechestvennoj-vojne-2.html",
+      "https://www.pavlkraimuz.kz/ru/filialy/muzej-voinskoj-slavy.html",
+      "https://www.openstreetmap.org/way/355243809",
+      "https://www.zakon.kz/sobytiia/6517191-istoriya-kotoruyu-mozhno-potrogat-rukami-kak-muzey-voinskoy-slavy-v-pavlodare-obedinil-pokoleniya.html"
+    ],
+    "description": "Памятник 1965 года посвящён 26 бывшим ученикам железнодорожной школы, не вернувшимся с войны. На карте приблизительно отмечена территория музея, а не место установки с точностью до постамента.",
+    "address": "РК, Павлодарская область, г. Павлодар, ул. Олжабай батыра, 40/1, территория Музея воинской славы (примерно)",
+    "source": "Павлодарский областной краеведческий музей; OpenStreetMap (здание музея); Zakon.kz (фото Ирины Ковалёвой по ссылке).",
+    "kk": {
+      "name": "«Қаза тапқандарды еске алу»",
+      "region": "Павлодар облысы",
+      "location": "Павлодар қаласы",
+      "description": "1965 жылы орнатылған ескерткіш соғыстан оралмаған теміржол мектебінің 26 бұрынғы оқушысына арналған. Картада ескерткіш тұғырының дәл орны емес, музей аумағы шамамен көрсетілген.",
+      "address": "ҚР, Павлодар облысы, Павлодар қаласы, Олжабай батыр көшесі, 40/1, Әскери даңқ музейінің аумағы (шамамен)",
+      "source": "Павлодар облыстық өлкетану музейі; OpenStreetMap (музей ғимараты); Zakon.kz (Ирина Ковалёва түсірген фотосурет сілтемеде)."
+    }
+  },
+  {
+    "id": "pavlodar-obelisk-zheleznodorozhnikam",
+    "name": "Обелиск воинам-железнодорожникам",
+    "region": "Павлодарская область",
+    "location": "г. Павлодар",
+    "coords": [
+      52.30855,
+      76.95747
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://adilet.zan.kz/rus/docs/V20P0006840",
+      "https://cbspvl.kz/projects/Pamyatniki/3-heroy.pdf#page=6",
+      "https://pavlkraimuz.kz/ru/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/744-obelisk-pavshim-v-velikoj-otechestvennoj-vojne.html"
+    ],
+    "description": "Обелиск в память о железнодорожниках, погибших в годы Великой Отечественной войны, открыли 9 мая 1975 года. Положение на карте приблизительное: координаты приведены по записи в государственном списке и не проверены на месте.",
+    "address": "РК, Павлодарская область, г. Павлодар, ул. Путейская, 2, сквер локомотивного депо (примерно)",
+    "source": "Государственный список; Центральная библиотека Павлодара; областной краеведческий музей (фото по ссылке).",
+    "kk": {
+      "name": "Майданда қаза тапқан теміржолшыларға арналған обелиск",
+      "region": "Павлодар облысы",
+      "location": "Павлодар қаласы",
+      "description": "Ұлы Отан соғысында қаза тапқан теміржолшыларға арналған обелиск 1975 жылғы 9 мамырда ашылды. Картадағы орны шамамен көрсетілген: координаттар мемлекеттік тізімдегі жазбаға негізделген және жергілікті жерде тексерілмеген.",
+      "address": "ҚР, Павлодар облысы, Павлодар қаласы, Путейская көшесі, 2, локомотив депосының гүлзары (шамамен)",
+      "source": "Мемлекеттік тізім; Павлодардың орталық кітапханасы; облыстық өлкетану музейі (фотосурет сілтемеде)."
+    }
+  },
+  {
+    "id": "pavlodar-doska-seme-agadilovykh",
+    "name": "Мемориальная доска семье Агадиловых",
+    "region": "Павлодарская область",
+    "location": "г. Павлодар",
+    "coords": [
+      52.27388,
+      76.94687
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://lifepvl.kz/2020/03/13/3099/",
+      "https://lib-ekb.kz/upload/iblock/new/%D2%9A%D0%B0%D1%80%D0%B0%D1%88%D0%B0%D1%88%D0%B5%D0%B2%D0%B0%20%D0%94.%20%D0%9F%D0%B0%D1%80%D1%82%D0%B8%D0%B7%D0%B0%D0%BD%20%D0%96%D1%8B%D0%BB%D0%B1%D0%B5%D0%BA%20%D0%BF%D0%B5%D0%BD%20%D0%96%D0%B0%D0%BC%D0%B0%D0%BB.pdf#page=141",
+      "https://www.openstreetmap.org/way/529495075"
+    ],
+    "description": "Доску установили в 2003 году в память о семье Агадиловых, члены которой участвовали в партизанском движении в годы войны. Координаты относятся к зданию.",
+    "address": "РК, Павлодарская область, г. Павлодар, ул. Генерала Дюсенова, 171",
+    "source": "LifePvl (адрес и история); Д. Карашашева, «Партизан Жылбек пен Жамал»; OpenStreetMap (координаты здания).",
+    "kk": {
+      "name": "Ағаділовтер отбасына арналған мемориалдық тақта",
+      "region": "Павлодар облысы",
+      "location": "Павлодар қаласы",
+      "description": "Тақта 2003 жылы соғыс жылдарында партизан қозғалысына қатысқан Ағаділовтер отбасын еске алу үшін орнатылды. Координаттар ғимараттың орнын көрсетеді.",
+      "address": "ҚР, Павлодар облысы, Павлодар қаласы, Генерал Дүйсенов көшесі, 171",
+      "source": "LifePvl (мекенжайы мен тарихы); Д. Қарашашева, «Партизан Жылбек пен Жамал»; OpenStreetMap (ғимарат координаттары)."
+    }
+  },
+  {
+    "id": "pavlodar-doska-mutkenovu",
+    "name": "Мемориальная доска Серикпаю Муткенову",
+    "region": "Павлодарская область",
+    "location": "г. Павлодар",
+    "coords": [
+      52.27896,
+      76.93748
+    ],
+    "photo": "images/pavlodar-vladimirskoe-uchilishche.jpg",
+    "photoAuthor": "Graphique38",
+    "photoSource": "Wikimedia Commons, «Vladimir School.jpg» (общий вид здания): https://commons.wikimedia.org/wiki/File:Vladimir_School.jpg",
+    "photoPermission": "CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (размер уменьшен)",
+    "sources": [
+      "https://lifepvl.kz/2016/03/05/1112/",
+      "https://pavlkraimuz.kz/ru/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/701-vladimirskoe-uchilishche-2.html",
+      "https://www.gov.kz/memleket/entities/mfa-kiev/press/news/details/198764",
+      "https://www.openstreetmap.org/node/6876726885",
+      "https://commons.wikimedia.org/wiki/File:Vladimir_School.jpg",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "description": "Доску установили в 1985 году в память о Герое Советского Союза Серикпае Муткенове, учившемся во Владимирском училище. Сейчас в здании находится педагогический колледж имени Б. Ахметова. На карте отмечено здание.",
+    "address": "РК, Павлодарская область, г. Павлодар, ул. Исиналиева, 6, бывшее Владимирское училище",
+    "source": "LifePvl; Павлодарский областной краеведческий музей; МИД Казахстана (биография); OpenStreetMap (координаты здания). Фото здания: Graphique38, Wikimedia Commons, CC BY 4.0; размер уменьшен.",
+    "kk": {
+      "name": "Серікбай Мүткеновке арналған мемориалдық тақта",
+      "region": "Павлодар облысы",
+      "location": "Павлодар қаласы",
+      "description": "Тақта 1985 жылы Владимир училищесінде оқыған Кеңес Одағының Батыры Серікбай Мүткеновке арнап орнатылды. Қазір ғимаратта Б. Ахметов атындағы педагогикалық колледж орналасқан. Картада ғимарат белгіленген.",
+      "address": "ҚР, Павлодар облысы, Павлодар қаласы, Исинәлиев көшесі, 6, бұрынғы Владимир училищесі",
+      "source": "LifePvl; Павлодар облыстық өлкетану музейі; Қазақстанның Сыртқы істер министрлігі (өмірбаяны); OpenStreetMap (ғимарат координаттары). Ғимараттың фотосуреті: Graphique38, Wikimedia Commons, CC BY 4.0; өлшемі кішірейтілген.",
+      "photoSource": "Wikimedia Commons, «Vladimir School.jpg» (ғимараттың жалпы көрінісі): https://commons.wikimedia.org/wiki/File:Vladimir_School.jpg",
+      "photoPermission": "CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (өлшемі кішірейтілді)"
+    }
+  },
+  {
+    "id": "pavlodar-doska-suraganovu",
+    "name": "Мемориальная доска Кудайбергену Сураганову",
+    "region": "Павлодарская область",
+    "location": "г. Павлодар",
+    "coords": [
+      52.27896,
+      76.93748
+    ],
+    "photo": "images/pavlodar-vladimirskoe-uchilishche.jpg",
+    "photoAuthor": "Graphique38",
+    "photoSource": "Wikimedia Commons, «Vladimir School.jpg» (общий вид здания): https://commons.wikimedia.org/wiki/File:Vladimir_School.jpg",
+    "photoPermission": "CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (размер уменьшен)",
+    "sources": [
+      "https://lifepvl.kz/2016/03/05/1112/",
+      "https://pavlkraimuz.kz/ru/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/701-vladimirskoe-uchilishche-2.html",
+      "https://www.openstreetmap.org/node/6876726885",
+      "https://commons.wikimedia.org/wiki/File:Vladimir_School.jpg",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "description": "Доска открыта в 2008 году в память о Герое Советского Союза Кудайбергене Сураганове, учившемся во Владимирском училище. Сейчас в здании находится педагогический колледж имени Б. Ахметова. На карте отмечено здание.",
+    "address": "РК, Павлодарская область, г. Павлодар, ул. Исиналиева, 6, бывшее Владимирское училище",
+    "source": "LifePvl; Павлодарский областной краеведческий музей; OpenStreetMap (координаты здания). Фото здания: Graphique38, Wikimedia Commons, CC BY 4.0; размер уменьшен.",
+    "kk": {
+      "name": "Құдайберген Сұрағановқа арналған мемориалдық тақта",
+      "region": "Павлодар облысы",
+      "location": "Павлодар қаласы",
+      "description": "Тақта 2008 жылы Владимир училищесінде оқыған Кеңес Одағының Батыры Құдайберген Сұрағановқа арнап ашылды. Қазір ғимаратта Б. Ахметов атындағы педагогикалық колледж орналасқан. Картада ғимарат белгіленген.",
+      "address": "ҚР, Павлодар облысы, Павлодар қаласы, Исинәлиев көшесі, 6, бұрынғы Владимир училищесі",
+      "source": "LifePvl; Павлодар облыстық өлкетану музейі; OpenStreetMap (ғимарат координаттары). Ғимараттың фотосуреті: Graphique38, Wikimedia Commons, CC BY 4.0; өлшемі кішірейтілген.",
+      "photoSource": "Wikimedia Commons, «Vladimir School.jpg» (ғимараттың жалпы көрінісі): https://commons.wikimedia.org/wiki/File:Vladimir_School.jpg",
+      "photoPermission": "CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (өлшемі кішірейтілді)"
+    }
+  },
+  {
+    "id": "pavlodar-doska-kairbaevu-dom",
+    "name": "Мемориальная доска Махмету Каирбаеву на доме",
+    "region": "Павлодарская область",
+    "location": "г. Павлодар",
+    "coords": [
+      52.27788,
+      76.9344
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://www.dshk.kz/index.php/ru/novosti/metodicheskij-otdel/524-on-byl-strany-svoej-geroj",
+      "https://www.openstreetmap.org/way/390854388"
+    ],
+    "description": "На доме, где жил Герой Советского Союза Махмет Каирбаев, установлена мемориальная доска с его портретом. Координаты относятся к дому, а не к месту установки доски на фасаде.",
+    "address": "РК, Павлодарская область, г. Павлодар, ул. 29 Ноября, 14",
+    "source": "Дом школьников им. М. М. Катаева (доска и адрес); OpenStreetMap (координаты дома).",
+    "kk": {
+      "name": "Махмет Қайырбаев тұрған үйдегі мемориалдық тақта",
+      "region": "Павлодар облысы",
+      "location": "Павлодар қаласы",
+      "description": "Кеңес Одағының Батыры Махмет Қайырбаев тұрған үйге оның портреті бейнеленген мемориалдық тақта орнатылған. Координаттар тақтаның қасбеттегі нақты орнын емес, ғимаратты көрсетеді.",
+      "address": "ҚР, Павлодар облысы, Павлодар қаласы, 29 Қараша көшесі, 14",
+      "source": "М. М. Катаев атындағы Оқушылар сарайы (тақта және мекенжай); OpenStreetMap (үй координаттары)."
+    }
+  },
+  {
+    "id": "pavlodar-doska-kairbaevu-oblispolkom",
+    "name": "Мемориальная доска Махмету Каирбаеву на бывшем облисполкоме",
+    "region": "Павлодарская область",
+    "location": "г. Павлодар",
+    "coords": [
+      52.287324,
+      76.938925
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://kazpravda.kz/n/v-chest-geroya/",
+      "https://gorodpavlodar.kz/News_32044_2.html",
+      "https://adilet.zan.kz/rus/docs/G23PK44110A",
+      "https://yandex.kz/maps/ru/190/pavlodar/house/qayyrbaev_koshesi_32/Y08YfwRoQEcCQFtofX55dn9hYA%3D%3D/"
+    ],
+    "description": "Доска отмечает здание бывшего облисполкома, где после войны работал Герой Советского Союза Махмет Каирбаев. Это отдельная доска, не та, что установлена на его доме. На карте отмечено здание.",
+    "address": "РК, Павлодарская область, г. Павлодар, ул. Каирбаева, 32",
+    "source": "«Казахстанская правда»; GorodPavlodar.kz; ИПС «Әділет» (адрес); Яндекс Карты (координаты здания).",
+    "kk": {
+      "name": "Бұрынғы облыстық атқару комитеті ғимаратындағы Махмет Қайырбаев тақтасы",
+      "region": "Павлодар облысы",
+      "location": "Павлодар қаласы",
+      "description": "Бұл тақта соғыстан кейін Кеңес Одағының Батыры Махмет Қайырбаев жұмыс істеген бұрынғы облыстық атқару комитетінің ғимаратында орнатылған. Бұл оның үйіндегі тақтадан бөлек. Картада ғимарат белгіленген.",
+      "address": "ҚР, Павлодар облысы, Павлодар қаласы, Қайырбаев көшесі, 32",
+      "source": "«Казахстанская правда»; GorodPavlodar.kz; «Әділет» АҚЖ (мекенжайы); Яндекс Карталар (ғимарат координаттары)."
+    }
+  },
+  {
+    "id": "pavlodar-doska-nurmagambetovu",
+    "name": "Мемориальная доска Сагадату Нурмагамбетову",
+    "region": "Павлодарская область",
+    "location": "г. Павлодар",
+    "coords": [
+      52.29851,
+      76.98183
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://www.gov.kz/org/mod/press/news/details/560148?lang=ru",
+      "https://www.gov.kz/org/mod/press/article/details/1881?lang=ru",
+      "https://mapcarta.com/ru/W355333887"
+    ],
+    "description": "Доску открыли в мае 2023 года в память о фронтовике и первом министре обороны независимого Казахстана. На карте приблизительно отмечена территория областного департамента по делам обороны; свободный доступ к доске не подтверждён.",
+    "address": "РК, Павлодарская область, г. Павлодар, ул. Сагадата Нурмагамбетова, 20/1, территория департамента (примерно)",
+    "source": "Минобороны Казахстана (открытие, адрес и фото по ссылке); Mapcarta/OpenStreetMap (место).",
+    "kk": {
+      "name": "Сағадат Нұрмағамбетовке арналған мемориалдық тақта",
+      "region": "Павлодар облысы",
+      "location": "Павлодар қаласы",
+      "description": "Тақта 2023 жылғы мамырда майдангер, тәуелсіз Қазақстанның тұңғыш қорғаныс министрін еске алу үшін ашылды. Картада облыстық қорғаныс істері жөніндегі департамент аумағы шамамен көрсетілген. Тақтаға еркін кіру мүмкіндігі расталмаған.",
+      "address": "ҚР, Павлодар облысы, Павлодар қаласы, Сағадат Нұрмағамбетов көшесі, 20/1, департамент аумағы (шамамен)",
+      "source": "Қазақстанның Қорғаныс министрлігі (ашылуы, мекенжайы және фотосурет сілтемеде); Mapcarta/OpenStreetMap (орны)."
+    }
   }
 ]
