@@ -1191,8 +1191,8 @@
     "region": "Восточно-Казахстанская область",
     "location": "г. Усть-Каменогорск",
     "coords": [
-      49.947547,
-      82.596073
+      49.948461,
+      82.586889
     ],
     "photo": "images/ust-kamenogorsk-pobeda.webp",
     "photoAuthor": "Автор не указан",
@@ -4784,6 +4784,321 @@
       "description": "Мектеп музейі Ұлы Отан соғысының тарихына қатысты материалдар мен жергілікті тұрғындардың естеліктерін жинаған. Барар алдында музейге кіру мүмкіндігін мектептен нақтылаңыз.",
       "address": "ҚР, Абай облысы, Семей қаласы, Лұқпан Өтепбаев көшесі, 37А",
       "source": "«Инфоурок» сайтындағы мектеп музейі туралы мақала, № 30 мектептің сайты және Яндекс Карталар."
+    }
+  },
+  {
+    "id": "ust-kamenogorsk-byust-kaysenovu",
+    "placeType": "personal",
+    "name": "Бюст Касыма Кайсенова",
+    "region": "Восточно-Казахстанская область",
+    "location": "г. Усть-Каменогорск",
+    "coords": [
+      49.948644,
+      82.623198
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://olketanu.pushkinlibrary.kz/ru/hist-chronika/pamyatniki-g-ust-kamenogorska.html",
+      "https://oskemen.info/3564-pamyatnik-kasymu-kajsenovu-v-ust-kamenogorske.html",
+      "https://yandex.kz/maps/ru/org/206264116722/"
+    ],
+    "description": "Бронзовый бюст партизана, писателя и Народного героя Казахстана Касыма Кайсенова открыли 8 мая 2010 года, к 65-летию Победы.",
+    "address": "РК, Восточно-Казахстанская область, г. Усть-Каменогорск, парк имени Касыма Кайсенова, у пересечения улицы Чехова и проспекта Победы",
+    "source": "Областная библиотека имени А. С. Пушкина; Oskemen.info; Яндекс Карты.",
+    "kk": {
+      "name": "Қасым Қайсеновтің бюсті",
+      "region": "Шығыс Қазақстан облысы",
+      "location": "Өскемен қаласы",
+      "description": "Партизан, жазушы, Қазақстанның Халық қаһарманы Қасым Қайсеновтің қола бюсті 2010 жылғы 8 мамырда, Жеңістің 65 жылдығына орай ашылды.",
+      "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Қасым Қайсенов атындағы саябақ, Чехов көшесі мен Жеңіс даңғылының қиылысы маңы",
+      "source": "А. С. Пушкин атындағы облыстық кітапхана; Oskemen.info; Яндекс Карталар."
+    }
+  },
+  {
+    "id": "ust-kamenogorsk-byust-dzhalilyu",
+    "placeType": "personal",
+    "name": "Бюст Мусы Джалиля",
+    "region": "Восточно-Казахстанская область",
+    "location": "г. Усть-Каменогорск",
+    "coords": [
+      49.952145,
+      82.610552
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://olketanu.pushkinlibrary.kz/ru/hist-chronika/pamyatniki-g-ust-kamenogorska.html",
+      "https://tatar-congress.org/ru/blog/v-kazahstane-poyavilsya-pamyatnik-muse-dzhalilyu/",
+      "https://yandex.kz/maps/org/223854201567/"
+    ],
+    "description": "Бронзовый бюст открыли в 2015 году. Он посвящён татарскому поэту Мусе Джалилю, участнику антифашистского подполья и Герою Советского Союза.",
+    "address": "РК, Восточно-Казахстанская область, г. Усть-Каменогорск, пересечение улиц Протозанова и Кайсенова",
+    "source": "Областная библиотека имени А. С. Пушкина; Всемирный конгресс татар; Яндекс Карты.",
+    "kk": {
+      "name": "Мұса Жәлилдің бюсті",
+      "region": "Шығыс Қазақстан облысы",
+      "location": "Өскемен қаласы",
+      "description": "Қола бюст 2015 жылы ашылды. Ол антифашистік астыртын қозғалысқа қатысқан татар ақыны, Кеңес Одағының Батыры Мұса Жәлилге арналған.",
+      "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Протозанов пен Қайсенов көшелерінің қиылысы",
+      "source": "А. С. Пушкин атындағы облыстық кітапхана; Дүниежүзілік татар конгресі; Яндекс Карталар."
+    }
+  },
+  {
+    "id": "ust-kamenogorsk-pamyatnik-nurmagambetovu",
+    "placeType": "personal",
+    "name": "Памятник Сагадату Нурмагамбетову",
+    "region": "Восточно-Казахстанская область",
+    "location": "г. Усть-Каменогорск",
+    "coords": [
+      49.897455,
+      82.604078
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://visiteast.kz/kz/turistu/chto-posmotret/istoriya-i-kultura/eskertk%D1%96shter/pamyatnik-s.nurmagambetovu.html",
+      "https://www.gov.kz/memleket/entities/emer-vko/press/news/details/1215920",
+      "https://yandex.kz/maps/ru/org/80968854742/"
+    ],
+    "description": "Памятник открыли в 2022 году в центре одноимённого парка. Он посвящён фронтовику, Герою Советского Союза и первому министру обороны независимого Казахстана. На карте указан центр парка.",
+    "address": "РК, Восточно-Казахстанская область, г. Усть-Каменогорск, 19-й микрорайон, парк имени Сагадата Нурмагамбетова",
+    "source": "Visit East Qazaqstan; ДЧС ВКО; Яндекс Карты.",
+    "kk": {
+      "name": "Сағадат Нұрмағамбетов ескерткіші",
+      "region": "Шығыс Қазақстан облысы",
+      "location": "Өскемен қаласы",
+      "description": "Ескерткіш 2022 жылы аттас саябақтың ортасында ашылды. Ол майдангер, Кеңес Одағының Батыры әрі тәуелсіз Қазақстанның тұңғыш қорғаныс министрі Сағадат Нұрмағамбетовке арналған. Картада саябақтың ортасы көрсетілген.",
+      "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, 19-шағынаудан, Сағадат Нұрмағамбетов атындағы саябақ",
+      "source": "Visit East Qazaqstan; ШҚО ТЖД; Яндекс Карталар."
+    }
+  },
+  {
+    "id": "ust-kamenogorsk-doska-koychubaevu",
+    "placeType": "plaque",
+    "name": "Мемориальная доска Садыку Койчубаеву",
+    "region": "Восточно-Казахстанская область",
+    "location": "г. Усть-Каменогорск",
+    "coords": [
+      49.944962,
+      82.628612
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://yk-news.kz/gallery/%D1%81%D0%B5%D0%B3%D0%BE%D0%B4%D0%BD%D1%8F-%D0%B2-%D1%83%D1%81%D1%82%D1%8C-%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA%D0%B5-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D0%BB%D0%B8-%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D0%B4%D0%BE%D1%81%D0%BA%D1%83-%D1%81%D0%B0%D0%B4%D1%8B%D0%BA%D1%83-%D0%BA%D0%BE%D0%B9%D1%87%D1%83%D0%B1%D0%B0%D0%B5%D0%B2%D1%83-29631",
+      "https://yandex.kz/maps/ru/10306/ust-kamenogorsk/house/qaysenov_koshesi_12/bEsYcAVoT0QFQFpjfXV1dXVlZg==/"
+    ],
+    "description": "Доску открыли 6 мая 2018 года на фасаде дома, где жил Садык Койчубаев. В годы Великой Отечественной войны он участвовал в боях под Москвой. На карте отмечено здание.",
+    "address": "РК, Восточно-Казахстанская область, г. Усть-Каменогорск, ул. Касыма Кайсенова, 12",
+    "source": "Репортаж YK-news.kz; Яндекс Карты.",
+    "kk": {
+      "name": "Садық Қойшыбаевқа арналған мемориалдық тақта",
+      "region": "Шығыс Қазақстан облысы",
+      "location": "Өскемен қаласы",
+      "description": "Тақта 2018 жылғы 6 мамырда Садық Қойшыбаев тұрған үйдің қасбетінде ашылды. Ол Ұлы Отан соғысы жылдарында Мәскеу түбіндегі шайқастарға қатысты. Картада ғимарат көрсетілген.",
+      "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Қасым Қайсенов көшесі, 12",
+      "source": "YK-news.kz репортажы; Яндекс Карталар."
+    }
+  },
+  {
+    "id": "ust-kamenogorsk-doska-tokhtarovu",
+    "placeType": "plaque",
+    "name": "Мемориальная доска Тулегену Тохтарову",
+    "region": "Восточно-Казахстанская область",
+    "location": "г. Усть-Каменогорск",
+    "coords": [
+      49.946603,
+      82.625144
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://olketanu.pushkinlibrary.kz/ru/hist-chronika/istoriya-ulits-ust-kamenogorska/92-kraevedcheskie-meropriyatiya/3272-ulitsa-tokhtarova.html",
+      "https://oskemen.info/3581-memorialnaya-doska-ttoxtarovu.html",
+      "https://yandex.kz/maps/ru/10306/ust-kamenogorsk/house/toqtarov_koshesi_35/bEsYcAVlSEEDQFpjfXV1d3pjZw==/"
+    ],
+    "description": "Доску в честь Героя Советского Союза Тулегена Тохтарова установили в 1970 году на здании геологического управления. На карте отмечено здание.",
+    "address": "РК, Восточно-Казахстанская область, г. Усть-Каменогорск, ул. Тулегена Тохтарова, 35",
+    "source": "Областная библиотека имени А. С. Пушкина; Oskemen.info; Яндекс Карты.",
+    "kk": {
+      "name": "Төлеген Тоқтаровқа арналған мемориалдық тақта",
+      "region": "Шығыс Қазақстан облысы",
+      "location": "Өскемен қаласы",
+      "description": "Кеңес Одағының Батыры Төлеген Тоқтаровқа арналған мемориалдық тақта 1970 жылы геология басқармасының ғимаратына орнатылды. Картада ғимарат көрсетілген.",
+      "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Төлеген Тоқтаров көшесі, 35",
+      "source": "А. С. Пушкин атындағы облыстық кітапхана; Oskemen.info; Яндекс Карталар."
+    }
+  },
+  {
+    "id": "ust-kamenogorsk-mural-momyshuly",
+    "placeType": "plaque",
+    "name": "Мурал Бауыржана Момышулы",
+    "region": "Восточно-Казахстанская область",
+    "location": "г. Усть-Каменогорск",
+    "coords": [
+      49.951408,
+      82.635897
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://olketanu.pushkinlibrary.kz/ru/kraevedenie-vko/81-stranitsy-istoii/3530-strit-art-muraly-graffiti.html",
+      "https://yk.kz/news/gorod/v-ust-kamenogorske-poyavilsya-novyij-mural-406062.html",
+      "https://yandex.kz/maps/ru/10306/ust-kamenogorsk/house/qabanbay_batyr_koshesi_136/bEsYcARlQUwAQFpjfXV0cHhjbA%3D%3D/"
+    ],
+    "description": "Мурал открыли 8 мая 2025 года к 80-летию Победы. Он посвящён Бауыржану Момышулы, участнику обороны Москвы и Герою Советского Союза. На карте отмечено здание.",
+    "address": "РК, Восточно-Казахстанская область, г. Усть-Каменогорск, ул. Кабанбай батыра, 136",
+    "source": "Областная библиотека имени А. С. Пушкина; YK.KZ; Яндекс Карты.",
+    "kk": {
+      "name": "Бауыржан Момышұлына арналған мурал",
+      "region": "Шығыс Қазақстан облысы",
+      "location": "Өскемен қаласы",
+      "description": "Мурал 2025 жылғы 8 мамырда Жеңістің 80 жылдығына орай ашылды. Ол Мәскеуді қорғауға қатысқан Кеңес Одағының Батыры Бауыржан Момышұлына арналған. Картада ғимарат көрсетілген.",
+      "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Қабанбай батыр көшесі, 136",
+      "source": "А. С. Пушкин атындағы облыстық кітапхана; YK.KZ; Яндекс Карталар."
+    }
+  },
+  {
+    "id": "ust-kamenogorsk-mural-moldagulovoy",
+    "placeType": "plaque",
+    "name": "Мурал Алии Молдагуловой",
+    "region": "Восточно-Казахстанская область",
+    "location": "г. Усть-Каменогорск",
+    "coords": [
+      49.951762,
+      82.611095
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://olketanu.pushkinlibrary.kz/ru/kraevedenie-vko/81-stranitsy-istoii/3530-strit-art-muraly-graffiti.html",
+      "https://tengrinews.kz/kazakhstan_news/v-ust-kamenogorske-poyavilsya-mural-alii-moldagulovoy-584149/",
+      "https://yandex.kz/maps/ru/10306/ust-kamenogorsk/house/qaysenov_koshesi_88/bEsYcAZhSUwCQFpjfXV0cHtlZg==/"
+    ],
+    "description": "Мурал открыли 25 октября 2025 года к столетию со дня рождения Героя Советского Союза Алии Молдагуловой. Автор мурала — художник Асхат Орынбасаров. На карте отмечено здание.",
+    "address": "РК, Восточно-Казахстанская область, г. Усть-Каменогорск, ул. Касыма Кайсенова, 88",
+    "source": "Областная библиотека имени А. С. Пушкина; Tengrinews; Яндекс Карты.",
+    "kk": {
+      "name": "Әлия Молдағұловаға арналған мурал",
+      "region": "Шығыс Қазақстан облысы",
+      "location": "Өскемен қаласы",
+      "description": "Мурал 2025 жылғы 25 қазанда Кеңес Одағының Батыры Әлия Молдағұлованың туғанына 100 жыл толуына орай ашылды. Муралдың авторы — суретші Асхат Орынбасаров. Картада ғимарат көрсетілген.",
+      "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Қасым Қайсенов көшесі, 88",
+      "source": "А. С. Пушкин атындағы облыстық кітапхана; Tengrinews; Яндекс Карталар."
+    }
+  },
+  {
+    "id": "ust-kamenogorsk-mural-rakhimovu",
+    "placeType": "plaque",
+    "name": "Мурал Курмата Рахимова",
+    "region": "Восточно-Казахстанская область",
+    "location": "г. Усть-Каменогорск",
+    "coords": [
+      49.89622,
+      82.620482
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://olketanu.pushkinlibrary.kz/ru/kraevedenie-vko/81-stranitsy-istoii/3530-strit-art-muraly-graffiti.html",
+      "https://www.gov.kz/memleket/entities/akimvko/press/news/details/1019349",
+      "https://azattyq-ruhy.kz/news/72015-shko-da-uos-zh-ne-iio-ardageri-ku-rmat-rakhimovtyn-ku-rmetine-mural-salyndy",
+      "https://yandex.kz/maps/ru/10306/ust-kamenogorsk/house/qanysh_satpaev_dangghyly_2/bEsYcAVgTU0FQFpjfXR4d35hZA==/"
+    ],
+    "description": "Мурал открыли в июне 2024 года к столетию Курмата Рахимова, ветерана Великой Отечественной войны и органов внутренних дел. На карте отмечено здание.",
+    "address": "РК, Восточно-Казахстанская область, г. Усть-Каменогорск, просп. Каныша Сатпаева, 2",
+    "source": "Областная библиотека имени А. С. Пушкина; акимат ВКО; Azattyq Rýhy; Яндекс Карты.",
+    "kk": {
+      "name": "Құрмат Рахимовқа арналған мурал",
+      "region": "Шығыс Қазақстан облысы",
+      "location": "Өскемен қаласы",
+      "description": "Мурал 2024 жылғы маусымда Ұлы Отан соғысы мен ішкі істер органдарының ардагері Құрмат Рахимовтың жүз жылдығына орай ашылды. Картада ғимарат көрсетілген.",
+      "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Қаныш Сәтбаев даңғылы, 2",
+      "source": "А. С. Пушкин атындағы облыстық кітапхана; ШҚО әкімдігі; Azattyq Rýhy; Яндекс Карталар."
+    }
+  },
+  {
+    "id": "ust-kamenogorsk-zdanie-voennogo-gospitalya",
+    "placeType": "historic",
+    "name": "Бывшее здание военного госпиталя",
+    "region": "Восточно-Казахстанская область",
+    "location": "г. Усть-Каменогорск",
+    "coords": [
+      49.947096,
+      82.62191
+    ],
+    "photo": "images/ust-kamenogorsk-zdanie-voennogo-gospitalya.webp",
+    "photoAuthor": "Bok",
+    "photoSource": "Wikimedia Commons, 2 октября 2024 г.",
+    "photoPermission": "CC BY-SA 4.0. Размер уменьшен, формат изменён на WebP.",
+    "sources": [
+      "https://www.vkoem.kz/index.php/en/for-museum/2009-10-07-04-31-22",
+      "https://visiteast.kz/turistu/chto-posmotret/istoriya-i-kultura/muzei/administrativnyij-korpus-arxitekturno-etnograficheskogo-muzeya-zapovednika.html",
+      "https://yandex.kz/maps/ru/10306/ust-kamenogorsk/house/bEsYcAVhQEQHQFpjfXV1dnxqYg%3D%3D/",
+      "https://commons.wikimedia.org/wiki/File:%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA%2C_%D0%91%D0%B5%D0%B9%D0%B1%D0%B8%D1%82%D1%88%D0%B8%D0%BB%D0%B8%D0%BA%2C_29_20241002.jpg",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "description": "В годы Великой Отечественной войны в здании бывшего городского училища работал военный госпиталь. Сейчас в здании размещается корпус Восточно-Казахстанского областного музея-заповедника.",
+    "address": "РК, Восточно-Казахстанская область, г. Усть-Каменогорск, ул. Бейбитшилик, 29",
+    "source": "Восточно-Казахстанский областной музей-заповедник; Visit East Qazaqstan; Яндекс Карты.",
+    "kk": {
+      "name": "Бұрынғы әскери госпиталь ғимараты",
+      "region": "Шығыс Қазақстан облысы",
+      "location": "Өскемен қаласы",
+      "description": "Ұлы Отан соғысы жылдарында бұрынғы қалалық училище ғимаратында әскери госпиталь жұмыс істеді. Қазір мұнда Шығыс Қазақстан облыстық музей-қорығының корпусы орналасқан.",
+      "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Бейбітшілік көшесі, 29",
+      "source": "Шығыс Қазақстан облыстық музей-қорығы; Visit East Qazaqstan; Яндекс Карталар.",
+      "photoSource": "Wikimedia Commons, 2024 жылғы 2 қазан.",
+      "photoPermission": "CC BY-SA 4.0. Өлшемі кішірейтіліп, пішімі WebP болып өзгертілді."
+    }
+  },
+  {
+    "id": "ust-kamenogorsk-pavilon-pobedy",
+    "placeType": "museum",
+    "name": "Павильон Победы «Стоявшим насмерть во имя жизни»",
+    "region": "Восточно-Казахстанская область",
+    "location": "г. Усть-Каменогорск",
+    "coords": [
+      49.934079,
+      82.616779
+    ],
+    "photo": null,
+    "photoAuthor": null,
+    "photoSource": null,
+    "photoPermission": null,
+    "sources": [
+      "https://vkoem.kz/index.php/ru/exposition/2010-10-07-08-48-21",
+      "https://www.vkoem.kz/index.php/lbk",
+      "https://kazakhstan.travel/ru/attractions/183",
+      "https://www.openstreetmap.org/way/296937276"
+    ],
+    "description": "Павильон Левобережного комплекса посвящён фронтовикам Восточного Казахстана. В обновлённой в 2025 году экспозиции представлены награды, документы, фотографии и личные вещи участников войны.",
+    "address": "РК, Восточно-Казахстанская область, г. Усть-Каменогорск, просп. Каныша Сатпаева, 79А, Левобережный комплекс",
+    "source": "Восточно-Казахстанский областной музей-заповедник; Kazakhstan.travel; OpenStreetMap.",
+    "kk": {
+      "name": "«Өмір үшін жанын қиғандарға» Жеңіс павильоны",
+      "region": "Шығыс Қазақстан облысы",
+      "location": "Өскемен қаласы",
+      "description": "Сол жағалау кешенінің павильоны Шығыс Қазақстанның майдангерлеріне арналған. 2025 жылы жаңартылған экспозицияда соғысқа қатысушылардың наградалары, құжаттары, фотосуреттері және жеке заттары қойылған.",
+      "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Қаныш Сәтбаев даңғылы, 79А, Сол жағалау кешені",
+      "source": "Шығыс Қазақстан облыстық музей-қорығы; Kazakhstan.travel; OpenStreetMap."
     }
   }
 ]
