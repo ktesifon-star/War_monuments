@@ -11,6 +11,10 @@ test('Kazakh catalog preserves IDs and supports searches in both languages', asy
   const {valid, errors} = validateMonuments(localizeRecords(records));
   assert.deepEqual(errors, []);
   assert.deepEqual(valid.map(item => item.id), records.map(item => item.id));
+  assert.deepEqual(valid.map(item => item.placeType), records.map(item => item.placeType));
+  assert.equal(translate('Тип места'), 'Орын түрі');
+  assert.equal(translate('Могилы и кладбища'), 'Қабірлер мен зираттар');
+  assert.equal(filterMonuments(valid, 'Ақтөбе', 'Ақтөбе облысы', 'museum').length, 1);
   for (const query of ['Шоптыколь', 'Шөптікөл']) {
     assert.equal(filterMonuments(valid, query, '').length, 1);
   }

@@ -90,3 +90,23 @@ test('Facebook validation rejects unsafe or incomplete URLs and invalid dimensio
   }
   assert.equal(validateMonuments([{...record(),facebookPostHeight:702}]).errors.length,1);
 });
+
+test('place type narrows the existing region and text search without changing the all-types view', () => {
+  const {valid} = validateMonuments([
+    {...record('obelisk'), placeType: 'memorial'},
+    {...record('plaque'), name: 'Доска Славы', placeType: 'plaque'},
+    {...record('other-region'), name: 'Доска Славы', region: 'Астана', placeType: 'plaque'},
+    {...record('other-name'), name: 'Доска памяти', placeType: 'plaque'},
+  ], {requirePlaceType: true});
+  assert.deepEqual(filterMonuments(valid, 'Славы', 'г. Алматы', '').map(x=>x.id), ['obelisk','plaque']);
+  assert.deepEqual(filterMonuments(valid, 'Славы', 'г. Алматы', 'plaque').map(x=>x.id), ['plaque']);
+  assert.deepEqual(filterMonuments(valid, 'Славы', 'г. Алматы', 'museum'), []);
+});
+
+test('publication requires one known place type and does not accept inherited keys', () => {
+  const settings={requirePlaceType:true};
+  for(const placeType of [undefined, null, ['plaque'], 'made-up', 'constructor']) {
+    assert.equal(validateMonuments([{...record(),placeType}],settings).errors.length, 1);
+  }
+  assert.equal(validateMonuments([{...record(),placeType:'historic'}],settings).errors.length, 0);
+});

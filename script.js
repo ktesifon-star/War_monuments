@@ -1,10 +1,11 @@
 import {translate, localizeRecords, initializeLanguage, language} from './i18n.js';
 initializeLanguage();
 import {config} from './config.js';
-import {validateMonuments, filterMonuments, debounce, createMarkerIndex} from './core.js';
+import {PLACE_TYPES, validateMonuments, filterMonuments, debounce, createMarkerIndex} from './core.js';
 
 const search = document.querySelector('#search');
 const region = document.querySelector('#region');
+const placeType = document.querySelector('#place-type');
 const results = document.querySelector('#results');
 const mapStatus = document.querySelector('#map-status');
 const dataStatus = document.querySelector('#data-status');
@@ -353,7 +354,7 @@ function appendPage() {
 }
 
 function render() {
-  filtered = filterMonuments(monuments, search.value, region.value);
+  filtered = filterMonuments(monuments, search.value, region.value, placeType.value);
   if (map) {
     hideDetails();
     visiblePoints = groupMapPoints(filtered);
@@ -368,7 +369,7 @@ function render() {
   results.scrollTop = 0;
   displayed = 0;
   count.textContent = translate(`Найдено: ${filtered.length} · Всего в коллекции: ${monuments.length}`);
-  if (!filtered.length) results.append(node('p', monuments.length ? 'Ничего не найдено. Измените запрос или выберите другой регион.' : 'В каталоге пока нет доступных записей.', 'muted'));
+  if (!filtered.length) results.append(node('p', monuments.length ? 'Ничего не найдено. Измените запрос или фильтры.' : 'В каталоге пока нет доступных записей.', 'muted'));
   appendPage();
 }
 
@@ -378,13 +379,14 @@ function openHash() {
   delayedRender.cancel();
   search.value = '';
   region.value = '';
+  placeType.value = '';
   render();
   showMonument(item, false);
 }
 
 async function loadCatalog() {
   retry.hidden = true;
-  search.disabled = region.disabled = true;
+  search.disabled = region.disabled = placeType.disabled = true;
   count.textContent = translate('Загрузка каталога…');
   try {
     const response = await fetch(config.dataUrl, {signal: AbortSignal.timeout(15000)});
@@ -398,6 +400,9 @@ async function loadCatalog() {
     region.replaceChildren(new Option(translate('Все регионы'), ''));
     [...new Set(valid.map(item => item.region))].sort((a, b) => a.localeCompare(b, language))
       .forEach(value => region.append(new Option(value, value)));
+    placeType.replaceChildren(new Option(translate('Все типы'), ''));
+    Object.entries(PLACE_TYPES)
+      .forEach(([value, label]) => placeType.append(new Option(translate(label), value)));
     render();
     openHash();
   } catch (error) {
@@ -406,7 +411,7 @@ async function loadCatalog() {
     message(dataStatus, 'Не удалось загрузить список памятников. Проверьте соединение и повторите попытку.');
     retry.hidden = false;
   } finally {
-    search.disabled = region.disabled = false;
+    search.disabled = region.disabled = placeType.disabled = false;
   }
 }
 
@@ -453,7 +458,9 @@ search.addEventListener('keydown', event => {
     if (filtered.length) showMonument(filtered[0]);
   }
 });
-region.addEventListener('change', () => { delayedRender.cancel(); render(); });
+for (const field of [region, placeType]) {
+  field.addEventListener('change', () => { delayedRender.cancel(); render(); });
+}
 more.addEventListener('click', appendPage);
 retry.addEventListener('click', loadCatalog);
 reset.addEventListener('click', () => { overview(); history.replaceState(null, '', '#atlas'); });

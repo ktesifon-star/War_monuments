@@ -1,5 +1,14 @@
 // Pure functions shared by the browser, data validator and tests.
 export const KAZAKHSTAN_BOUNDS = [[40.56, 46.49], [55.45, 87.32]];
+export const PLACE_TYPES = Object.freeze({
+  memorial: 'Мемориалы и обелиски',
+  personal: 'Именные памятники и бюсты',
+  plaque: 'Мемориальные доски и памятные знаки',
+  burial: 'Могилы и кладбища',
+  historic: 'Исторические здания и места',
+  museum: 'Мемориальные музеи',
+});
+
 export function normalize(value) {
   return String(value ?? '').toLocaleLowerCase('ru').replace(/ё/g, 'е').trim();
 }
@@ -13,7 +22,7 @@ function httpsUrl(value) {
   try { return new URL(value).protocol === 'https:'; } catch { return false; }
 }
 
-export function validateMonuments(input, {requireTranslations = false} = {}) {
+export function validateMonuments(input, {requireTranslations = false, requirePlaceType = false} = {}) {
   if (!Array.isArray(input)) return {valid: [], errors: ['Каталог должен быть массивом записей.']};
   const valid = [];
   const errors = [];
@@ -29,6 +38,10 @@ export function validateMonuments(input, {requireTranslations = false} = {}) {
     }
     if (typeof record.id === 'string' && !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(record.id)) problems.push('некорректный id');
     if (ids.has(record.id)) problems.push('повторяющийся id');
+    if ((requirePlaceType || record.placeType !== undefined)
+      && (typeof record.placeType !== 'string' || !Object.hasOwn(PLACE_TYPES, record.placeType))) {
+      problems.push('не задан или неизвестен тип места (placeType)');
+    }
     const coords = record.coords;
     if (!Array.isArray(coords) || coords.length !== 2 || !coords.every(Number.isFinite)
       || Math.abs(coords[0]) > 90 || Math.abs(coords[1]) > 180) problems.push('некорректные координаты [широта, долгота]');
@@ -74,9 +87,10 @@ export function validateMonuments(input, {requireTranslations = false} = {}) {
   return {valid, errors};
 }
 
-export function filterMonuments(records, query, region) {
+export function filterMonuments(records, query, region, placeType) {
   const terms = normalize(query).split(/\s+/).filter(Boolean);
   return records.filter(item => (!region || item.region === region)
+    && (!placeType || item.placeType === placeType)
     && terms.every(term => item.searchText.includes(term)));
 }
 

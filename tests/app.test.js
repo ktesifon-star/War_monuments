@@ -213,3 +213,30 @@ test('shared point opens both cards separately and keeps its marker when filtere
   assert.equal(stats.markers,1);
   assert.equal(detail.children[0].children[0].children[0].textContent,b.name);
 });
+
+test('the type selector combines with region, opens matching cards and keeps the map reset independent',async()=>{
+  const records=[
+    {...record(1), placeType:'memorial'},
+    {...record(2), placeType:'plaque'},
+    {...record(3), placeType:'plaque', region:'Астана', coords:[51.12,71.43]},
+  ];
+  const {elements,stats}=await start({records});
+  const type=elements.get('#place-type');
+  assert.deepEqual(type.children.map(option=>option.value), ['', 'memorial', 'personal', 'plaque', 'burial', 'historic', 'museum']);
+  assert.equal(stats.markers,2); // Two different cards share the first point.
+  type.value='plaque';type.events.change();
+  assert.match(elements.get('#result-count').textContent,/Найдено: 2/);
+  const region=elements.get('#region');
+  region.value='Алматы';region.events.change();
+  assert.match(elements.get('#result-count').textContent,/Найдено: 1/);
+  elements.get('#reset-view').events.click();
+  assert.equal(type.value,'plaque');
+  elements.get('#search').events.keydown({key:'Enter',preventDefault(){}});
+  assert.equal(location.hash,'#m-2');
+  type.value='museum';type.events.change();
+  assert.match(elements.get('#result-count').textContent,/Найдено: 0/);
+  assert.match(elements.get('#results').children[0].textContent,/фильтры/);
+  type.value='';type.events.change();
+  assert.match(elements.get('#result-count').textContent,/Найдено: 2/);
+  assert.equal(stats.markers,2);
+});

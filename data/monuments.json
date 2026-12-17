@@ -1,6 +1,7 @@
 [
   {
     "id": "stavropolka-mat-provozhaet-syna",
+    "placeType": "memorial",
     "name": "Мать провожает сына на фронт",
     "region": "Северо-Казахстанская область",
     "location": "с. Ставрополка, центр села",
@@ -29,6 +30,7 @@
   },
   {
     "id": "takhtabrod-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Тахтаброд",
@@ -57,6 +59,7 @@
   },
   {
     "id": "shoptykol-obelisk-veteranam-vov",
+    "placeType": "memorial",
     "name": "Обелиск ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Шоптыколь, парк Победы",
@@ -85,6 +88,7 @@
   },
   {
     "id": "razgulnoe-obelisk-veteranam-vov",
+    "placeType": "memorial",
     "name": "Обелиск ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Разгульное",
@@ -113,6 +117,7 @@
   },
   {
     "id": "raisovka-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Раисовка",
@@ -141,6 +146,7 @@
   },
   {
     "id": "kokalazhar-chebotarev",
+    "placeType": "personal",
     "name": "Памятник Герою Советского Союза В. Чеботареву",
     "region": "Северо-Казахстанская область",
     "location": "с. Кокалажар",
@@ -169,6 +175,7 @@
   },
   {
     "id": "chernobaevka-obelisk-veteranam-vov",
+    "placeType": "memorial",
     "name": "Обелиск ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Чернобаевка",
@@ -197,6 +204,7 @@
   },
   {
     "id": "vozvyshenka-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Возвышенка",
@@ -224,6 +232,7 @@
   },
   {
     "id": "kuygan-obelisk-veteranam-vov",
+    "placeType": "memorial",
     "name": "Обелиск ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "а. Куйган",
@@ -252,6 +261,7 @@
   },
   {
     "id": "berezovka-obelisk-veteranam-vov",
+    "placeType": "memorial",
     "name": "Обелиск ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Березовка",
@@ -280,6 +290,7 @@
   },
   {
     "id": "rukhlovka-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Рухловка",
@@ -308,6 +319,7 @@
   },
   {
     "id": "tokty-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "а. Токты",
@@ -336,6 +348,7 @@
   },
   {
     "id": "zolotonosha-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Золотоноша",
@@ -364,6 +377,7 @@
   },
   {
     "id": "litvinovka-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Литвиновка",
@@ -392,6 +406,7 @@
   },
   {
     "id": "sokologorovka-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Сокологоровка",
@@ -420,6 +435,7 @@
   },
   {
     "id": "sokologorovka-materyam-truzhenitsam-tyla",
+    "placeType": "memorial",
     "name": "Памятник матерям — труженицам тыла",
     "region": "Северо-Казахстанская область",
     "location": "с. Сокологоровка",
@@ -448,6 +464,7 @@
   },
   {
     "id": "kyrymbet-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "а. Кырымбет",
@@ -476,6 +493,7 @@
   },
   {
     "id": "mishchenka-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Мищенка",
@@ -504,6 +522,7 @@
   },
   {
     "id": "tendyk-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "а. Тендык",
@@ -532,6 +551,7 @@
   },
   {
     "id": "zharkol-memorial-vov",
+    "placeType": "plaque",
     "name": "Мемориальный стенд участникам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Жарколь",
@@ -560,6 +580,7 @@
   },
   {
     "id": "andreevka-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Андреевка",
@@ -588,6 +609,7 @@
   },
   {
     "id": "chervonnoe-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Червонное",
@@ -616,6 +638,7 @@
   },
   {
     "id": "novoishimskoe-memorial-vov",
+    "placeType": "memorial",
     "name": "Мемориал Великой Отечественной войны",
     "region": "Северо-Казахстанская область",
     "location": "с. Новоишимское",
@@ -642,6 +665,7 @@
   },
   {
     "id": "novoishimskoe-byust",
+    "placeType": "personal",
     "name": "Бюст Героя Социалистического Труда Еркина Ауельбекова",
     "region": "Северо-Казахстанская область",
     "location": "с. Новоишимское",
@@ -668,6 +692,7 @@
   },
   {
     "id": "ruzaevka-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Рузаевка",
@@ -696,6 +721,7 @@
   },
   {
     "id": "starobelka-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Старобелка",
@@ -722,6 +748,7 @@
   },
   {
     "id": "chistopolye-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Чистополье",
@@ -748,6 +775,7 @@
   },
   {
     "id": "privolnoe-takht-veteranam-vov",
+    "placeType": "memorial",
     "name": "Памятник ветеранам ВОВ",
     "region": "Северо-Казахстанская область",
     "location": "с. Привольное (Тахт. с.о.)",
@@ -776,6 +804,7 @@
   },
   {
     "id": "astana-otan-korgaushylar",
+    "placeType": "memorial",
     "name": "Монумент «Отан қорғаушылар» (Защитникам Отечества)",
     "region": "г. Астана",
     "location": "г. Астана",
@@ -806,6 +835,7 @@
   },
   {
     "id": "kokshetau-memorial-slavy",
+    "placeType": "memorial",
     "name": "Мемориальный комплекс Славы в честь воинов-земляков, участников Великой Отечественной войны",
     "region": "Акмолинская область",
     "location": "г. Кокшетау",
@@ -837,6 +867,7 @@
   },
   {
     "id": "kokshetau-bratskaya-mogila-barmashino",
+    "placeType": "burial",
     "name": "Братская могила воинов, умерших от ран в госпиталях",
     "region": "Акмолинская область",
     "location": "г. Кокшетау",
@@ -870,6 +901,7 @@
   },
   {
     "id": "kokshetau-byust-bigeldinova",
+    "placeType": "personal",
     "name": "Бюст Талгата Бигельдинова",
     "region": "Акмолинская область",
     "location": "г. Кокшетау",
@@ -899,6 +931,7 @@
   },
   {
     "id": "kokshetau-pamyatnik-gabdullinu",
+    "placeType": "personal",
     "name": "Памятник Малику Габдуллину",
     "region": "Акмолинская область",
     "location": "г. Кокшетау",
@@ -929,6 +962,7 @@
   },
   {
     "id": "kokshetau-byust-gabdullina",
+    "placeType": "personal",
     "name": "Бюст Малика Габдуллина",
     "region": "Акмолинская область",
     "location": "г. Кокшетау",
@@ -958,6 +992,7 @@
   },
   {
     "id": "kokshetau-doska-kiyatkinu",
+    "placeType": "plaque",
     "name": "Мемориальная доска Александру Кияткину",
     "region": "Акмолинская область",
     "location": "г. Кокшетау",
@@ -987,6 +1022,7 @@
   },
   {
     "id": "kokshetau-evakogospital-muzey",
+    "placeType": "historic",
     "name": "Бывший корпус и штаб эвакогоспиталей",
     "region": "Акмолинская область",
     "location": "г. Кокшетау",
@@ -1020,6 +1056,7 @@
   },
   {
     "id": "petropavlovsk-vechnyy-ogon",
+    "placeType": "memorial",
     "name": "Мемориал боевой Славы «Вечный огонь» Великой Отечественной войны",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1051,6 +1088,7 @@
   },
   {
     "id": "kostanay-pogibshim-v-vov",
+    "placeType": "memorial",
     "name": "Мемориал «Погибшим в годы Великой Отечественной войны»",
     "region": "Костанайская область",
     "location": "г. Костанай",
@@ -1084,6 +1122,7 @@
   },
   {
     "id": "pavlodar-obelisk-slavy",
+    "placeType": "memorial",
     "name": "Обелиск Славы",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -1115,6 +1154,7 @@
   },
   {
     "id": "karaganda-vechnyy-ogon",
+    "placeType": "memorial",
     "name": "Архитектурно-мемориальный ансамбль Боевой Славы «Вечный огонь»",
     "region": "Карагандинская область",
     "location": "г. Караганда",
@@ -1146,6 +1186,7 @@
   },
   {
     "id": "ust-kamenogorsk-pobeda",
+    "placeType": "memorial",
     "name": "Мемориальный комплекс погибших воинов и героев Великой Отечественной войны «Победа»",
     "region": "Восточно-Казахстанская область",
     "location": "г. Усть-Каменогорск",
@@ -1177,6 +1218,7 @@
   },
   {
     "id": "zhezkazgan-vechnyy-ogon",
+    "placeType": "memorial",
     "name": "Мемориал «Вечный огонь»",
     "region": "Область Ұлытау",
     "location": "г. Жезказган",
@@ -1208,6 +1250,7 @@
   },
   {
     "id": "aktobe-obelisk-slavy",
+    "placeType": "memorial",
     "name": "Обелиск Славы павшим актюбинцам за Родину на войне в годы Великой Отечественной войны",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -1238,6 +1281,7 @@
   },
   {
     "id": "atyrau-vechnyy-ogon",
+    "placeType": "memorial",
     "name": "Мемориал «Вечный огонь»",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -1269,6 +1313,7 @@
   },
   {
     "id": "uralsk-ploshchad-pobedy",
+    "placeType": "memorial",
     "name": "Мемориальный комплекс «Площадь Победы»",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -1300,6 +1345,7 @@
   },
   {
     "id": "aktau-vechnyy-ogon",
+    "placeType": "memorial",
     "name": "Мемориал «Вечный огонь»",
     "region": "Мангистауская область",
     "location": "г. Актау",
@@ -1331,6 +1377,7 @@
   },
   {
     "id": "kyzylorda-tagzym-alany",
+    "placeType": "memorial",
     "name": "Мемориальный комплекс «Тағзым алаңы» (Площадь памяти)",
     "region": "Кызылординская область",
     "location": "г. Кызылорда",
@@ -1362,6 +1409,7 @@
   },
   {
     "id": "taraz-podvig",
+    "placeType": "memorial",
     "name": "Мемориальный комплекс «Подвиг» («Ерлік»)",
     "region": "Жамбылская область",
     "location": "г. Тараз",
@@ -1393,6 +1441,7 @@
   },
   {
     "id": "taldykorgan-obelisk-slavy",
+    "placeType": "memorial",
     "name": "Обелиск Славы",
     "region": "Область Жетісу",
     "location": "г. Талдыкорган",
@@ -1425,6 +1474,7 @@
   },
   {
     "id": "konaev-pamyatnik-pobedy",
+    "placeType": "memorial",
     "name": "Памятник Победы в Великой Отечественной войне",
     "region": "Алматинская область",
     "location": "г. Конаев",
@@ -1455,6 +1505,7 @@
   },
   {
     "id": "semey-memorial-pobedy",
+    "placeType": "memorial",
     "name": "Мемориал Победы",
     "region": "Область Абай",
     "location": "г. Семей",
@@ -1485,6 +1536,7 @@
   },
   {
     "id": "turkestan-dank",
+    "placeType": "memorial",
     "name": "Мемориал Славы «Даңқ»",
     "region": "Туркестанская область",
     "location": "г. Туркестан",
@@ -1516,6 +1568,7 @@
   },
   {
     "id": "petropavlovsk-alleya-slavy",
+    "placeType": "memorial",
     "name": "Аллея Славы",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1548,6 +1601,7 @@
   },
   {
     "id": "petropavlovsk-obelisk-40-letiya-pobedy",
+    "placeType": "memorial",
     "name": "Обелиск 40-летия Победы",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1577,6 +1631,7 @@
   },
   {
     "id": "petropavlovsk-obelisk-30-letiya-pobedy",
+    "placeType": "memorial",
     "name": "Обелиск 30-летия Победы",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1607,6 +1662,7 @@
   },
   {
     "id": "petropavlovsk-evakogospital-abaya",
+    "placeType": "plaque",
     "name": "Мемориальная доска эвакогоспиталя",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1637,6 +1693,7 @@
   },
   {
     "id": "petropavlovsk-pamyatnik-voinam-musulmanam-2",
+    "placeType": "memorial",
     "name": "Памятник воинам-мусульманам № 2",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1666,6 +1723,7 @@
   },
   {
     "id": "petropavlovsk-mogila-ekipazha-1",
+    "placeType": "burial",
     "name": "Могила экипажа лётчиков № 1",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1696,6 +1754,7 @@
   },
   {
     "id": "petropavlovsk-doska-abduzhabbarovu",
+    "placeType": "plaque",
     "name": "Мемориальная доска Садыку Абдужаббарову",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1727,6 +1786,7 @@
   },
   {
     "id": "petropavlovsk-doska-dyusenovu",
+    "placeType": "plaque",
     "name": "Мемориальная доска Сапару Дюсенову",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1758,6 +1818,7 @@
   },
   {
     "id": "petropavlovsk-doska-khimenko",
+    "placeType": "plaque",
     "name": "Мемориальная доска Андрею Хименко",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1789,6 +1850,7 @@
   },
   {
     "id": "petropavlovsk-doska-sutyushevu-zavod",
+    "placeType": "plaque",
     "name": "Мемориальная доска Мидхату Сутюшеву на заводе имени Кирова",
     "region": "Северо-Казахстанская область",
     "location": "г. Петропавловск",
@@ -1820,6 +1882,7 @@
   },
   {
     "id": "kostanay-voennoy-medsestre",
+    "placeType": "memorial",
     "name": "Памятник военной медсестре",
     "region": "Костанайская область",
     "location": "г. Костанай",
@@ -1849,6 +1912,7 @@
   },
   {
     "id": "kostanay-monument-151-brigade",
+    "placeType": "memorial",
     "name": "Монумент 151-й отдельной стрелковой бригаде",
     "region": "Костанайская область",
     "location": "г. Костанай",
@@ -1878,6 +1942,7 @@
   },
   {
     "id": "kostanay-znak-otpravki-151-brigady",
+    "placeType": "plaque",
     "name": "Памятный знак на месте отправки 151-й бригады",
     "region": "Костанайская область",
     "location": "г. Костанай",
@@ -1907,6 +1972,7 @@
   },
   {
     "id": "kostanay-obelisk-frontu-i-tylu",
+    "placeType": "memorial",
     "name": "Обелиск участникам войны и труженикам тыла",
     "region": "Костанайская область",
     "location": "г. Костанай",
@@ -1936,6 +2002,7 @@
   },
   {
     "id": "kostanay-byust-ivana-pavlova-alleya",
+    "placeType": "personal",
     "name": "Бюст Ивана Павлова на Аллее Славы",
     "region": "Костанайская область",
     "location": "г. Костанай",
@@ -1966,6 +2033,7 @@
   },
   {
     "id": "kostanay-byust-leonida-bedy-alleya",
+    "placeType": "personal",
     "name": "Бюст Леонида Беды на Аллее Славы",
     "region": "Костанайская область",
     "location": "г. Костанай",
@@ -1996,6 +2064,7 @@
   },
   {
     "id": "kostanay-doska-gospitalya-3598",
+    "placeType": "plaque",
     "name": "Мемориальная доска госпиталя № 3598",
     "region": "Костанайская область",
     "location": "г. Костанай",
@@ -2025,6 +2094,7 @@
   },
   {
     "id": "kostanay-zemskaya-bolnitsa-gospital-3597",
+    "placeType": "historic",
     "name": "Первая земская больница, госпиталь № 3597",
     "region": "Костанайская область",
     "location": "г. Костанай",
@@ -2055,6 +2125,7 @@
   },
   {
     "id": "pavlodar-pamyatnik-kamzinu",
+    "placeType": "personal",
     "name": "Памятник Канашу Камзину",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -2086,6 +2157,7 @@
   },
   {
     "id": "pavlodar-shkola-8-evakogospital-2448",
+    "placeType": "historic",
     "name": "Здание школы № 8, бывший эвакогоспиталь",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -2117,6 +2189,7 @@
   },
   {
     "id": "pavlodar-pamyati-pavshikh",
+    "placeType": "memorial",
     "name": "«Памяти павших»",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -2148,6 +2221,7 @@
   },
   {
     "id": "pavlodar-obelisk-zheleznodorozhnikam",
+    "placeType": "memorial",
     "name": "Обелиск воинам-железнодорожникам",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -2178,6 +2252,7 @@
   },
   {
     "id": "pavlodar-doska-seme-agadilovykh",
+    "placeType": "plaque",
     "name": "Мемориальная доска семье Агадиловых",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -2208,6 +2283,7 @@
   },
   {
     "id": "pavlodar-doska-mutkenovu",
+    "placeType": "plaque",
     "name": "Мемориальная доска Серикпаю Муткенову",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -2243,6 +2319,7 @@
   },
   {
     "id": "pavlodar-doska-suraganovu",
+    "placeType": "plaque",
     "name": "Мемориальная доска Кудайбергену Сураганову",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -2277,6 +2354,7 @@
   },
   {
     "id": "pavlodar-doska-kairbaevu-dom",
+    "placeType": "plaque",
     "name": "Мемориальная доска Махмету Каирбаеву на доме",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -2306,6 +2384,7 @@
   },
   {
     "id": "pavlodar-doska-kairbaevu-oblispolkom",
+    "placeType": "plaque",
     "name": "Мемориальная доска Махмету Каирбаеву на бывшем облисполкоме",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -2337,6 +2416,7 @@
   },
   {
     "id": "pavlodar-doska-nurmagambetovu",
+    "placeType": "plaque",
     "name": "Мемориальная доска Сагадату Нурмагамбетову",
     "region": "Павлодарская область",
     "location": "г. Павлодар",
@@ -2367,6 +2447,7 @@
   },
   {
     "id": "atyrau-stena-pamyati",
+    "placeType": "memorial",
     "name": "Стена памяти",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -2397,6 +2478,7 @@
   },
   {
     "id": "atyrau-alleya-pamyati",
+    "placeType": "memorial",
     "name": "Аллея памяти",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -2426,6 +2508,7 @@
   },
   {
     "id": "atyrau-byust-dospanovoy",
+    "placeType": "personal",
     "name": "Бюст Хиуаз Доспановой",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -2457,6 +2540,7 @@
   },
   {
     "id": "atyrau-pamyatnik-dospanovoy-aeroport",
+    "placeType": "personal",
     "name": "Памятник Хиуаз Доспановой у аэропорта",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -2488,6 +2572,7 @@
   },
   {
     "id": "atyrau-byust-smagulova",
+    "placeType": "personal",
     "name": "Бюст Каиргали Смагулова",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -2518,6 +2603,7 @@
   },
   {
     "id": "atyrau-bratskaya-mogila-gospitali",
+    "placeType": "burial",
     "name": "Братская могила бойцов, умерших в госпиталях",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -2549,6 +2635,7 @@
   },
   {
     "id": "atyrau-obelisk-shkola-muratbaeva",
+    "placeType": "memorial",
     "name": "Обелиск воинам-землякам",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -2579,6 +2666,7 @@
   },
   {
     "id": "atyrau-doska-pekhotnogo-uchilishcha",
+    "placeType": "plaque",
     "name": "Доска Гурьевского военного пехотного училища",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -2608,6 +2696,7 @@
   },
   {
     "id": "atyrau-doska-medetovu",
+    "placeType": "plaque",
     "name": "Доска Жуме Медетову",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -2639,6 +2728,7 @@
   },
   {
     "id": "atyrau-doska-smagulovu",
+    "placeType": "plaque",
     "name": "Доска Каиргали Смагулову",
     "region": "Атырауская область",
     "location": "г. Атырау",
@@ -2670,6 +2760,7 @@
   },
   {
     "id": "aktau-alleya-pobedy",
+    "placeType": "memorial",
     "name": "Аллея Победы",
     "region": "Мангистауская область",
     "location": "г. Актау",
@@ -2701,6 +2792,7 @@
   },
   {
     "id": "aktau-doska-kozlovu",
+    "placeType": "plaque",
     "name": "Доска Павлу Козлову",
     "region": "Мангистауская область",
     "location": "г. Актау",
@@ -2730,6 +2822,7 @@
   },
   {
     "id": "aktau-doska-kashakovu",
+    "placeType": "plaque",
     "name": "Доска Кенжегулу Кашакову",
     "region": "Мангистауская область",
     "location": "г. Актау",
@@ -2759,6 +2852,7 @@
   },
   {
     "id": "aktau-byust-kanaeva",
+    "placeType": "personal",
     "name": "Бюст Нарекеса Канаева",
     "region": "Мангистауская область",
     "location": "г. Актау",
@@ -2789,6 +2883,7 @@
   },
   {
     "id": "uralsk-batyr-arulary",
+    "placeType": "personal",
     "name": "«Славные дочери казахского народа»",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -2819,6 +2914,7 @@
   },
   {
     "id": "uralsk-dom-muzey-mametovoy",
+    "placeType": "museum",
     "name": "Мемориальный дом-музей Маншук Маметовой",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -2853,6 +2949,7 @@
   },
   {
     "id": "uralsk-bratskaya-mogila-gospitali",
+    "placeType": "burial",
     "name": "Братская могила воинов, умерших от ран",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -2884,6 +2981,7 @@
   },
   {
     "id": "uralsk-byust-masina",
+    "placeType": "personal",
     "name": "Бюст Темира Масина",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -2914,6 +3012,7 @@
   },
   {
     "id": "uralsk-byust-zhukova",
+    "placeType": "personal",
     "name": "Бюст Георгия Жукова",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -2943,6 +3042,7 @@
   },
   {
     "id": "uralsk-pamyatnik-mukhtarovu",
+    "placeType": "personal",
     "name": "Памятник Шукуру Мухтарову",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -2974,6 +3074,7 @@
   },
   {
     "id": "uralsk-dom-kareva-gospital-3974",
+    "placeType": "historic",
     "name": "Дом Карева, эвакогоспиталь № 3974",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -3008,6 +3109,7 @@
   },
   {
     "id": "uralsk-doska-kazimovu",
+    "placeType": "plaque",
     "name": "Доска Жумашу Казимову",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -3038,6 +3140,7 @@
   },
   {
     "id": "uralsk-doska-azhigulovu",
+    "placeType": "plaque",
     "name": "Доска Мухтару Ажигулову",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -3069,6 +3172,7 @@
   },
   {
     "id": "uralsk-doska-zheksenbaevu",
+    "placeType": "plaque",
     "name": "Доска Шакиру Жексенбаеву",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -3098,6 +3202,7 @@
   },
   {
     "id": "uralsk-doska-amanzholovu",
+    "placeType": "plaque",
     "name": "Доска Касыму Аманжолову",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -3128,6 +3233,7 @@
   },
   {
     "id": "uralsk-doska-abdolle-zhumagalievu",
+    "placeType": "plaque",
     "name": "Доска Абдолле Жумагалиеву",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -3157,6 +3263,7 @@
   },
   {
     "id": "uralsk-etikh-dney-ne-smolknet-slava",
+    "placeType": "memorial",
     "name": "«Этих дней не смолкнет слава»",
     "region": "Западно-Казахстанская область",
     "location": "г. Уральск",
@@ -3187,6 +3294,7 @@
   },
   {
     "id": "aktobe-moldagulova-kompleks",
+    "placeType": "memorial",
     "name": "Мемориальный комплекс Алии Молдагуловой",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3216,6 +3324,7 @@
   },
   {
     "id": "aktobe-moldagulova-byust",
+    "placeType": "personal",
     "name": "Бюст Алии Молдагуловой",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3245,6 +3354,7 @@
   },
   {
     "id": "aktobe-moldagulova-muzey",
+    "placeType": "museum",
     "name": "Мемориальный музей Алии Молдагуловой",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3274,6 +3384,7 @@
   },
   {
     "id": "aktobe-alleya-geroev",
+    "placeType": "memorial",
     "name": "Аллея Героев",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3303,6 +3414,7 @@
   },
   {
     "id": "aktobe-obelisk-pushka",
+    "placeType": "memorial",
     "name": "Обелиск «Пушка»",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3332,6 +3444,7 @@
   },
   {
     "id": "aktobe-bratskaya-mogila-gospitali",
+    "placeType": "burial",
     "name": "Братская могила воинов, умерших в госпиталях",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3362,6 +3475,7 @@
   },
   {
     "id": "aktobe-shtab-101-brigady",
+    "placeType": "historic",
     "name": "Здание штаба 101-й стрелковой бригады",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3391,6 +3505,7 @@
   },
   {
     "id": "aktobe-doska-evakogospital-3601",
+    "placeType": "plaque",
     "name": "Мемориальная доска эвакогоспиталя № 3601",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3421,6 +3536,7 @@
   },
   {
     "id": "aktobe-pamyatnik-begeldinovu",
+    "placeType": "personal",
     "name": "Памятник Талгату Бегельдинову",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3451,6 +3567,7 @@
   },
   {
     "id": "aktobe-byust-mametovoy",
+    "placeType": "personal",
     "name": "Бюст Маншук Маметовой",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3481,6 +3598,7 @@
   },
   {
     "id": "aktobe-byust-zhazykova",
+    "placeType": "personal",
     "name": "Бюст Кожабая Жазыкова",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3511,6 +3629,7 @@
   },
   {
     "id": "aktobe-doska-kaldygulovu",
+    "placeType": "plaque",
     "name": "Мемориальная доска Мусе Калдыгулову",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3540,6 +3659,7 @@
   },
   {
     "id": "aktobe-doska-kunbaevu",
+    "placeType": "plaque",
     "name": "Мемориальная доска Токмырзе Кунбаеву",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3569,6 +3689,7 @@
   },
   {
     "id": "aktobe-doska-biltabanovu",
+    "placeType": "plaque",
     "name": "Мемориальная доска Имангали Билтабанову",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3599,6 +3720,7 @@
   },
   {
     "id": "aktobe-znak-pogibshim-v-vov",
+    "placeType": "plaque",
     "name": "Памятный знак погибшим в годы ВОВ",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3628,6 +3750,7 @@
   },
   {
     "id": "aktobe-byust-biekenova",
+    "placeType": "personal",
     "name": "Бюст Абидоллы Биекенова",
     "region": "Актюбинская область",
     "location": "г. Актобе",
@@ -3656,6 +3779,7 @@
   },
   {
     "id": "aktobe-byust-bersieva",
+    "placeType": "personal",
     "name": "Бюст Шыганака Берсиева",
     "region": "Актюбинская область",
     "location": "г. Актобе",
