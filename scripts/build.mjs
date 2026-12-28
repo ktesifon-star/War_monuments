@@ -32,4 +32,5 @@ await writeFile(resolve(out, 'index.html'), html);
 await cp(resolve(root, 'sitemap.xml'), resolve(out, 'sitemap.xml'));
 await writeFile(resolve(out, '.nojekyll'), '');
 try { await cp(resolve(root, 'images'), resolve(out, 'images'), {recursive:true}); } catch (error) { if (error.code !== 'ENOENT') throw error; }
+await cp(resolve(root, 'fonts'), resolve(out, 'fonts'), {recursive:true});
 console.log('Built dist/ with content-hashed assets.');
