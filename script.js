@@ -36,6 +36,7 @@ function resizePublications() {
 }
 let map;
 let markerIndex;
+let updatePointIcons = () => {};
 let visiblePoints = new Map();
 let allPoints = new Map();
 let monuments = [];
@@ -288,10 +289,26 @@ function setupMap() {
   tiles.on('load', () => { if (!tileErrors) message(mapStatus, ''); });
   tiles.addTo(map);
   const layer = L.layerGroup().addTo(map);
-  const icon = L.divIcon({
+  const starSvg = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#b32d35" stroke="#d7b474" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+  const photoSvg = '<svg class="marker-photo-badge" width="10" height="9" viewBox="0 0 12 10" aria-hidden="true"><rect x=".7" y=".7" width="10.6" height="8.6" rx="1.5" fill="#fffdf6" stroke="#703038" stroke-width="1.2"/><circle cx="8.6" cy="3" r="1" fill="#703038"/><path d="M1.8 8L4.5 4.5L6.4 6.5L7.5 5.3L10.2 8Z" fill="#703038"/></svg>';
+  const starIcon = hasPhoto => L.divIcon({
     className: 'star-icon-container', iconSize: [24, 24], iconAnchor: [12, 12], popupAnchor: [0, -9],
-    html: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#b32d35" stroke="#d7b474" stroke-width="1.5" stroke-linejoin="round"/></svg>',
+    html: starSvg + (hasPhoto ? photoSvg : ''),
   });
+  const plainIcon = starIcon(false);
+  const photoIcon = starIcon(true);
+  const photoState = new WeakMap();
+  const hasPointPhoto = point => point.items.some(item => Boolean(item.photo));
+  updatePointIcons = points => {
+    for (const point of points) {
+      const marker = markerIndex.get(point.id);
+      const hasPhoto = hasPointPhoto(point);
+      if (marker && photoState.get(marker) !== hasPhoto) {
+        marker.setIcon(hasPhoto ? photoIcon : plainIcon);
+        photoState.set(marker, hasPhoto);
+      }
+    }
+  };
   const updateSettlementLabels = () => {
     document.querySelector('#map').classList.toggle('show-settlement-labels', map.getZoom() >= 10);
   };
@@ -301,7 +318,10 @@ function setupMap() {
     const label = sharing.items.length === 1
       ? sharing.items[0].name
       : `${sharing.location.split(',')[0].trim()}: ${translate('Памятники на этой точке')}`;
+    const hasPhoto = hasPointPhoto(point);
+    const icon = hasPhoto ? photoIcon : plainIcon;
     const marker = L.marker(point.coords, {icon, title: label, alt: label});
+    photoState.set(marker, hasPhoto);
     marker.bindTooltip(node('span', point.location.split(',')[0].trim()), {
       permanent: true, direction: 'right', offset: [10, 0],
       className: 'settlement-label', interactive: false,
@@ -391,7 +411,9 @@ function render() {
   if (map) {
     hideDetails();
     visiblePoints = groupMapPoints(filtered);
-    markerIndex.sync([...visiblePoints.values()]);
+    const points = [...visiblePoints.values()];
+    markerIndex.sync(points);
+    updatePointIcons(points);
   }
   const selectedId = location.hash.slice(1);
   if (monuments.some(item => item.id === selectedId) && !filtered.some(item => item.id === selectedId)) {

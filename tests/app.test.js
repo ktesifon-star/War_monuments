@@ -28,9 +28,9 @@ function fixture({records, leaflet = true, fail = false}) {
     tileLayer(){return {on(){},addTo(){}};},
     layerGroup(){return {addTo(){return this;},addLayer(){},removeLayer(){}};},
     divIcon(options){stats.icon=options;return options;},
-    marker(){
+    marker(coords, options){
       stats.markers++;
-      const marker={events:{},bindTooltip(content,options){this.tooltip={content,options};return this;},on(name,fn){this.events[name]=fn;},openPopup(){throw Error('Leaflet popup must not be used');}};
+      const marker={events:{},options:{...options},setIcon(icon){this.options.icon=icon;},bindTooltip(content,options){this.tooltip={content,options};return this;},on(name,fn){this.events[name]=fn;},openPopup(){throw Error('Leaflet popup must not be used');}};
       markerObjects.push(marker);
       return marker;
     },
@@ -256,5 +256,25 @@ test('the type selector combines with region, opens matching cards and keeps the
   query.value='';
   type.value='';type.events.change();
   assert.match(elements.get('#result-count').textContent,/Найдено: 2/);
+  assert.equal(stats.markers,2);
+});
+
+test('photo badge follows the filtered cards at a shared point without recreating markers', async () => {
+  const a={...record(1),name:'Обелиск с фотографией'};
+  const b={...record(2),name:'Доска без снимка',photo:null};
+  const c={...record(3),name:'Другой памятник',photo:null,coords:[43.260,76.957]};
+  const {stats,elements,markerObjects}=await start({records:[a,b,c]});
+  const withPhoto=markerObjects[0];
+  assert.match(withPhoto.options.icon.html,/marker-photo-badge/);
+  assert.doesNotMatch(markerObjects[1].options.icon.html,/marker-photo-badge/);
+  assert.deepEqual(withPhoto.options.icon.iconSize,[24,24]);
+  elements.get('#search').value='Доска без снимка';
+  elements.get('#search').events.input();
+  await wait(220);
+  assert.doesNotMatch(withPhoto.options.icon.html,/marker-photo-badge/);
+  elements.get('#search').value='';
+  elements.get('#search').events.input();
+  await wait(220);
+  assert.match(withPhoto.options.icon.html,/marker-photo-badge/);
   assert.equal(stats.markers,2);
 });

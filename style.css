@@ -256,6 +256,28 @@ input,select {
 .star-icon-container svg {
   filter:drop-shadow(0 1px 2px #fff)
 }
+.star-icon-container .marker-photo-badge {
+  position:absolute;
+  top:0;
+  right:0;
+  pointer-events:none;
+  filter:drop-shadow(0 0 1px #fff);
+}
+.map-legend {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  column-gap:14px;
+  row-gap:4px;
+}
+.map-legend-item {
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+}
+.map-legend-item .legend-star { margin:0; line-height:1; }
+.legend-photo-badge { flex:none; vertical-align:middle; }
+
 .leaflet-popup-content {
   font-family:Arial,sans-serif;
   line-height:1.5
