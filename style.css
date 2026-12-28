@@ -1112,3 +1112,11 @@ h2 { font-size: 30px; }
   .search-strip #result-count { font-size: 17px; }
   .map-toolbar, .map-toolbar button { font-size: 12px; }
 }
+
+/* Full-bleed panorama; copy keeps the original page gutters. */
+#main > .hero { width: 100%; }
+.hero-image { border-radius: 0; }
+.hero-copy { width: min(1200px, calc(100% - 64px)); }
+@media (max-width: 800px) {
+  .hero-copy { width: calc(100% - 32px); }
+}

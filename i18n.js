@@ -129,6 +129,13 @@ export function localizeRecords(records) {
 export function initializeLanguage() {
   if (!document.querySelectorAll) return;
   document.documentElement.lang = language;
+  if (language === 'kk') {
+    const banner = document.querySelector('.hero-image[data-src-kk]');
+    if (banner) {
+      banner.src = banner.dataset.srcKk;
+      banner.alt = banner.dataset.altKk;
+    }
+  }
   try { localStorage.setItem('memorial-language', language); } catch {}
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
