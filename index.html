@@ -13,7 +13,7 @@
   <meta name="description" content="Карта памятников Великой Отечественной войны. Сохраняем фотографии и истории мест памяти вместе.">
   <title>Пока стоит памятник — живёт память</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=20261229-banner-flush">
+  <link rel="stylesheet" href="style.css?v=20261229-intro">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script type="module" src="script.js?v=20261027-4"></script>
 </head>
@@ -34,11 +34,13 @@
 <main id="main" class="container">
   <section class="hero" aria-labelledby="title">
     <img class="hero-image" src="images/project-banner-memory.webp" data-src-kk="images/project-banner-memory-kk.webp" data-alt-kk="Ескерткіш тұрғанда — естелік өшпейді! Қазақстан мемориалдарының көрінісі." width="2172" height="724" fetchpriority="high" decoding="async" alt="Пока стоит памятник - живет память! Панорама мемориалов Казахстана.">
-    <div class="hero-copy">
+    <section id="about" class="hero-copy" aria-labelledby="about-title">
     <h1 id="title" class="eyebrow">Всеказахстанский мегапроект по сохранению культурного наследия страны</h1>
-    <p class="intro">Собираем фотографии и истории памятников Великой Отечественной войны. Находим места памяти. Сохраняем имена для будущих поколений.<br>Далеко не все памятные места имеют фотографии. Если у вас есть фото памятного места, обозначенного на карте, напишите нам.</p>
+    <h2 id="about-title">Давайте сохраним историю вместе</h2>
+    <p class="intro">Создаём единый онлайн-архив памяти о Великой Отечественной войне: собираем фотографии и истории памятников, мемориалов, памятных досок и стендов, сохраняем имена для будущих поколений.<br>Начинаем с Казахстана и приглашаем к участию жителей разных стран.</p>
+    <p class="intro">Далеко не все памятные места имеют фотографии. Если у вас есть фото памятного места, обозначенного на карте, напишите нам.</p>
     <a class="button" href="#participate">Добавить историю памятника <span aria-hidden="true">↗</span></a>
-    </div>
+    </section>
   </section>
   <section id="coordinators" class="coordinators" aria-labelledby="coordinators-title">
     <h2 id="coordinators-title">Кураторы и ответственные</h2>
@@ -80,10 +82,6 @@
         <p class="map-hint">Найдите памятник по названию или селу и нажмите на звезду. Enter в поиске открывает первый найденный памятник. Масштаб — двумя пальцами, колёсиком мыши или кнопками + и −. Чтобы прокрутить страницу на телефоне, проведите пальцем за пределами карты.</p>
       </div>
     </div>
-  </section>
-  <section id="about" class="about-section" aria-labelledby="about-title">
-    <div><p class="eyebrow">История рядом с нами</p><h2 id="about-title">Давайте сохраним<br>историю вместе</h2></div>
-    <div><p>В рамках проекта мы собираем фотографии памятников, мемориалов, памятных досок и стендов с ветеранами Великой Отечественной войны для создания единого онлайн-сборника памяти.</p><p>Приглашаем к участию всех, кто занимается поиском и сохранением памяти о ВОВ. Работа начинается с Казахстана, а участвовать могут жители разных стран.</p></div>
   </section>
   <section id="participate" class="participate" aria-labelledby="participate-title">
     <div><p class="eyebrow">Ваш вклад в общую память</p><h2 id="participate-title">Расскажите о памятнике</h2><p>Пришлите материалы куратору в WhatsApp:</p><ul><li>Название памятника и населённый пункт.</li><li>Местоположение: адрес, координаты или точку на карте.</li><li>Фотографии и имя автора снимков.</li><li>Краткую историю и источник сведений, если они известны.</li></ul><p class="muted">Отправляйте собственные фотографии или материалы с разрешением на публикацию.</p></div>

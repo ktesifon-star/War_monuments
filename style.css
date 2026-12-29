@@ -580,11 +580,9 @@ footer {
 }
 .hero .eyebrow { font-size: 12px; margin-bottom: 8px; }
 .hero h1.eyebrow { font-family: "PT Sans", Arial, sans-serif; font-weight: 700; line-height: 1.65; color: #85642d; }
-.hero .intro { max-width: none; margin: 0 auto 16px; font-size: 16px; }
-@media (min-width: 1264px) {
-  .hero .intro { font-size: 15px; white-space: nowrap; }
-  html[lang="kk"] .hero .intro { font-size: 14px; }
-}
+.hero #about-title { font-size: clamp(23px, 2.4vw, 30px); margin: 0 0 12px; }
+.hero .intro { max-width: 1050px; margin: 0 auto 10px; font-size: 16px; line-height: 1.55; white-space: normal; }
+.hero .intro:last-of-type { margin-bottom: 16px; }
 .hero .button { max-width: 100%; }
 @media (max-width: 600px) {
   .hero-copy { padding: 18px 0 0; }
