@@ -43,7 +43,7 @@ function fixture({records, leaflet = true, fail = false}) {
   globalThis.fetch=async()=>{stats.requests++;if(fail && stats.requests===1)throw Error('offline');return {ok:true,json:async()=>records};};
   return {stats,elements,markerObjects,map};
 }
-const record=i=>({id:`m-${i}`,name:`Мемориал ${i}`,region:'Алматы',location:'Алматы',coords:[43.259,76.957],description:'Описание',photo:'images/photo.jpg',photoAuthor:'Автор',photoSource:'Архив',photoPermission:'Разрешено'});
+const record=i=>({id:`m-${i}`,name:`Мемориал ${i}`,region:'Алматы',location:'Алматы',coords:[43.259,76.957],description:'Описание',photo:'images/photo.jpg',photoAuthor:'Автор',photoSource:'Архив',photoPermission:'Разрешено',clarifications:[]});
 async function start(options) {
   const f=fixture(options);
   await import(`../script.js?test=${sequence++}`);
@@ -277,4 +277,33 @@ test('photo badge follows the filtered cards at a shared point without recreatin
   await wait(220);
   assert.match(withPhoto.options.icon.html,/marker-photo-badge/);
   assert.equal(stats.markers,2);
+});
+
+
+test('question badge and concrete clarification details follow shared-point filters', async () => {
+  const a={...record(1),name:'Обелиск с фотографией'};
+  const b={...record(2),name:'Доска без снимка',photo:null,clarifications:['location','installation']};
+  const {stats,elements,markerObjects}=await start({records:[a,b]});
+  const marker=markerObjects[0];
+  assert.match(marker.options.icon.html,/marker-photo-badge/);
+  assert.match(marker.options.icon.html,/marker-question-badge/);
+  marker.events.click();
+  const detail=elements.get('#monument-detail');
+  const choices=detail.children[0].children.slice(2);
+  assert.equal(choices[0].children.length,0);
+  assert.match(choices[1].children[0].textContent,/Требуется уточнить/);
+  choices[1].events.click();
+  const notice=detail.children[0].children[2].children[0];
+  assert.equal(notice.className,'clarification-notice');
+  assert.equal(notice.children[0].textContent,'Требуется уточнить');
+  assert.deepEqual(notice.children[1].children.map(item=>item.textContent),['Точное местоположение объекта','Год установки или открытия']);
+  elements.get('#close-monument').events.click();
+  const search=elements.get('#search');
+  search.value='Обелиск с фотографией'; search.events.input(); await wait(220);
+  assert.match(marker.options.icon.html,/marker-photo-badge/);
+  assert.doesNotMatch(marker.options.icon.html,/marker-question-badge/);
+  search.value='Доска без снимка'; search.events.input(); await wait(220);
+  assert.doesNotMatch(marker.options.icon.html,/marker-photo-badge/);
+  assert.match(marker.options.icon.html,/marker-question-badge/);
+  assert.equal(stats.markers,1);
 });
