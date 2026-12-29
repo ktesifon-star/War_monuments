@@ -26,7 +26,8 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Ставрополка, центр села",
     "source": "Терюков В.В., учитель истории КГУ «Ставропольская СШ»",
     "facebookPost": "https://www.facebook.com/photo.php?fbid=122186561666318977&set=a.122124460178318977&type=3",
-    "facebookPostHeight": 702
+    "facebookPostHeight": 702,
+    "clarifications": []
   },
   {
     "id": "takhtabrod-veteranam-vov",
@@ -55,7 +56,8 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Тахтаброд",
     "source": "Сыздыкова А.А., архивный поисковик",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid03q2uhQMNA7pLY8NRvwdBWPoSLH38pjKgFVBvBVnpGDjKPNeh54T3bD7uzojVnm5El&id=61559569328241",
-    "facebookPostHeight": 250
+    "facebookPostHeight": 250,
+    "clarifications": []
   },
   {
     "id": "shoptykol-obelisk-veteranam-vov",
@@ -84,7 +86,12 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Шоптыколь, парк Победы",
     "source": "Не указан",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ouD4WW2tk9heY6k1MMZKzWyuSe58Lfn7vZmHzLJvh3xiao7iEVpxMwD3omk7KvKnl&id=61559569328241",
-    "facebookPostHeight": 702
+    "facebookPostHeight": 702,
+    "clarifications": [
+      "installation",
+      "history",
+      "source"
+    ]
   },
   {
     "id": "razgulnoe-obelisk-veteranam-vov",
@@ -113,7 +120,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Разгульное",
     "source": "В. Филина, Приишимская сельская библиотека",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02zrp8Ay9dDA8AtsxANBz5fqvGWPAP1K6zD58hSR7BrP4cAgJBaLRFMtD6SrDz37nrl&id=61559569328241",
-    "facebookPostHeight": 250
+    "facebookPostHeight": 250,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "raisovka-veteranam-vov",
@@ -142,7 +153,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Раисовка",
     "source": "Лысенко М.В., учитель истории КГУ «Ставропольская СШ»",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid0SbAva73L5qqcmrp3Nv9ujdY4Nnh28QbXM93b57UxcrMGgxuwaPq4qjyNHDt7tdTql&id=61559569328241",
-    "facebookPostHeight": 646
+    "facebookPostHeight": 646,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "kokalazhar-chebotarev",
@@ -171,7 +186,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Кокалажар",
     "source": "Прохоренко Т.В., зам. директора по ВР КГУ «Кокалажарская СШ»",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02yWHqwFVfiQTXwmr73RWahh9QyqaRAJ7hLeJLYkK9FRV2vfxpk1cWQcv5kKiML8fal&id=61559569328241",
-    "facebookPostHeight": 852
+    "facebookPostHeight": 852,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "chernobaevka-obelisk-veteranam-vov",
@@ -200,7 +219,8 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Чернобаевка",
     "source": "Сыздыкова А.А., архивный поисковик",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02QHPTjNx9ZaxfgmvEAuwa5un2n4eRirFKA84sWJSEEJ1WVY6SjCL5CC7rcwSbxtKwl&id=61559569328241",
-    "facebookPostHeight": 250
+    "facebookPostHeight": 250,
+    "clarifications": []
   },
   {
     "id": "vozvyshenka-veteranam-vov",
@@ -228,7 +248,11 @@
     },
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Возвышенка",
     "source": "Сыздыкова А.А., архивный поисковик",
-    "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nHimuaN9JJEfGnxP7fFPD7WjXxd4bvQP31yjiVEQDN3KjBQKYAwqhcbQvYGxFKMKl&id=61559569328241"
+    "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nHimuaN9JJEfGnxP7fFPD7WjXxd4bvQP31yjiVEQDN3KjBQKYAwqhcbQvYGxFKMKl&id=61559569328241",
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "kuygan-obelisk-veteranam-vov",
@@ -257,7 +281,8 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, а. Куйган",
     "source": "Сыздыкова А.А., архивный поисковик",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02RPGcaKf8hcvmHGDCBDwgS9beDCze2D3CfQ1H9ezrccgdsPnorAiFS14SrNeB6Gukl&id=61559569328241",
-    "facebookPostHeight": 708
+    "facebookPostHeight": 708,
+    "clarifications": []
   },
   {
     "id": "berezovka-obelisk-veteranam-vov",
@@ -286,7 +311,8 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Березовка",
     "source": "Сыздыкова А.А., архивный поисковик",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid023yzFcoLirQ3iYzhasL8XwwUtVhKLn7KnnTSi5EWooHxPfevoRDCnYMkCGQMWeFmbl&id=61559569328241",
-    "facebookPostHeight": 250
+    "facebookPostHeight": 250,
+    "clarifications": []
   },
   {
     "id": "rukhlovka-veteranam-vov",
@@ -315,7 +341,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Рухловка",
     "source": "Сыздыкова А.А., архивный поисковик",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02XEFxEdzgCerzwyoe1G6Dd5NogVmXA4E4gFwjqYkUWHUYMtoofHk4BdE8Fyj497qgl&id=61559569328241",
-    "facebookPostHeight": 646
+    "facebookPostHeight": 646,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "tokty-veteranam-vov",
@@ -344,7 +374,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, а. Токты",
     "source": "Сыздыкова А.А., архивный поисковик",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02H5YX2MXFfRDb37uyRUaHU4rpx2iAfv8oBw5HbDkFufXgXqENmfZYBjGgHiAcwvk1l&id=61559569328241",
-    "facebookPostHeight": 646
+    "facebookPostHeight": 646,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "zolotonosha-veteranam-vov",
@@ -373,7 +407,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Золотоноша",
     "source": "Шульга С., бывший житель села",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02TV3UkyScRtTHbdDTuMhsAKHoESZTK2Ru6e7QM9xmEUeZBFDLasxb6dMRvKRTqkVKl&id=61559569328241",
-    "facebookPostHeight": 708
+    "facebookPostHeight": 708,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "litvinovka-veteranam-vov",
@@ -402,7 +440,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Литвиновка",
     "source": "Сыздыкова А.А., архивный поисковик.",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid026YqkP33YDn4HJT4f8B86iu8hdVm79Jnop9xk6bzwQ61LFAfNmCyGSsVLrpFRvrbxl&id=61559569328241",
-    "facebookPostHeight": 646
+    "facebookPostHeight": 646,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "sokologorovka-veteranam-vov",
@@ -431,7 +473,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Сокологоровка",
     "source": "Зубова Л.А., учитель истории Сокологоровской СШ",
     "facebookPost": "https://www.facebook.com/photo.php?fbid=122212163600318977&set=a.122124460178318977&type=3",
-    "facebookPostHeight": 619
+    "facebookPostHeight": 619,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "sokologorovka-materyam-truzhenitsam-tyla",
@@ -460,7 +506,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Сокологоровка",
     "source": "Зубова Л.А., учитель истории Сокологоровской СШ",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ut4TjQiD5nksJ9DxS5VYErByXr7yfvx2e5iTRAoXLaD6xwMYrmHtvB3GJuf3WPdWl&id=61559569328241",
-    "facebookPostHeight": 453
+    "facebookPostHeight": 453,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "kyrymbet-veteranam-vov",
@@ -489,7 +539,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, а. Кырымбет",
     "source": "Зубова Л.А., учитель истории Сокологоровской СШ",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02GrfBbht1g7UTsHSKtpLBz8SbFe9AGXTao8QUA2AtzZcDizMwrNk4iJXzn5A2ysghl&id=61559569328241",
-    "facebookPostHeight": 619
+    "facebookPostHeight": 619,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "mishchenka-veteranam-vov",
@@ -518,7 +572,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Мищенка",
     "source": "Зубова Л.А., учитель истории Сокологоровской СШ",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid021D1uik7h2qXHUZcw3dgaXLAUQ3qQNAa9VNBQw24MuaB2ZHKh24D9ho2t7eJNEmxkl&id=61559569328241",
-    "facebookPostHeight": 702
+    "facebookPostHeight": 702,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "tendyk-veteranam-vov",
@@ -547,7 +605,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, а. Тендык",
     "source": "Кударбекова А.Н., учитель казахского языка и литературы Ставропольской СШ.",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02hJs3sj4pgaZk5vMWGyfV2WeTXtRPKC7XAfdTJRBNicELJvXNzaD6E8DyEVdm4xF3l&id=61559569328241",
-    "facebookPostHeight": 646
+    "facebookPostHeight": 646,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "zharkol-memorial-vov",
@@ -576,7 +638,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Жарколь",
     "source": "Кударбекова А.Н., учитель казахского языка и литературы Ставропольской СШ.",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02q7kwoRbJUHJLVxSicTg6YhaTgDDWpbC6MsDsR8fzwy7gGtvgfYtsoMSCN8iuZZgKl&id=61559569328241",
-    "facebookPostHeight": 453
+    "facebookPostHeight": 453,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "andreevka-veteranam-vov",
@@ -605,7 +671,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Андреевка",
     "source": "Война С.В., учитель истории Андреевской СШ",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ET6Lj3j3ckkycZABBB92nwjFZquaknMEJ4hiPzt9vNzZmfXGctVgi5FFv4TKgV2Ml&id=61559569328241",
-    "facebookPostHeight": 646
+    "facebookPostHeight": 646,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "chervonnoe-veteranam-vov",
@@ -634,7 +704,11 @@
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Червонное",
     "source": "Бушина Е.С., учитель истории Червонной СШ.",
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid034VG6qWXLBR5Z3gvA7TczxiJKPTs2w6T7gTY3JbKSSnAVi1McXYtuHGhXivDruKqil&id=61559569328241",
-    "facebookPostHeight": 702
+    "facebookPostHeight": 702,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "novoishimskoe-memorial-vov",
@@ -661,7 +735,11 @@
       "source": "Есмагамбетов А.Р., №2 Новоишим орта мектебінің тарих пәні мұғалімі"
     },
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Новоишимское",
-    "source": "Есмагамбетов А.Р., учитель истории НСШ №2"
+    "source": "Есмагамбетов А.Р., учитель истории НСШ №2",
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "novoishimskoe-byust",
@@ -688,7 +766,12 @@
       "source": "Есмагамбетов А.Р., №2 Новоишим орта мектебінің тарих пәні мұғалімі"
     },
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Новоишимское",
-    "source": "Есмагамбетов А.Р., учитель истории НСШ №2"
+    "source": "Есмагамбетов А.Р., учитель истории НСШ №2",
+    "clarifications": [
+      "installation",
+      "history",
+      "wwii"
+    ]
   },
   {
     "id": "ruzaevka-veteranam-vov",
@@ -717,7 +800,11 @@
     },
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Рузаевка",
     "source": "Источник фото: Финце Н.В., учитель истории Калиновской СШ",
-    "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02k7FmBek2Qd1EV3SzAVbvX2xT6Zp8wTzFVcXwUYRnGMKu7EXzsXHjRjQcjF11vxwJl&id=61559569328241"
+    "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid02k7FmBek2Qd1EV3SzAVbvX2xT6Zp8wTzFVcXwUYRnGMKu7EXzsXHjRjQcjF11vxwJl&id=61559569328241",
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "starobelka-veteranam-vov",
@@ -744,7 +831,11 @@
       "source": "Тайжанов А.С., Бірлік орта мектебінің тарих пәні мұғалімі"
     },
     "address": "РК, СКО, р-н им. Г. Мусрепова, с. Старобелка",
-    "source": "Тайжанов А.С., учитель истории Бирликской СШ"
+    "source": "Тайжанов А.С., учитель истории Бирликской СШ",
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "chistopolye-veteranam-vov",
@@ -771,7 +862,12 @@
       "description": "Ескерткіштің тарихы туралы мәліметтер нақтылануда.",
       "address": "ҚР, СҚО, Ғ. Мүсірепов атындағы аудан, Чистополье ауылы",
       "source": "Көрсетілмеген"
-    }
+    },
+    "clarifications": [
+      "installation",
+      "history",
+      "source"
+    ]
   },
   {
     "id": "privolnoe-takht-veteranam-vov",
@@ -800,7 +896,11 @@
       "source": "Зубова Л.А., Сокологоровка орта мектебінің тарих пәнінің мұғалімі."
     },
     "facebookPost": "https://www.facebook.com/permalink.php?story_fbid=pfbid0nVCFETgiKtX2WrCFGc7DtAPEzDAcBP9GUeTgZMyTBsTePsDQt7sKsxkQ95Rhu4igl&id=61559569328241",
-    "facebookPostHeight": 702
+    "facebookPostHeight": 702,
+    "clarifications": [
+      "installation",
+      "history"
+    ]
   },
   {
     "id": "astana-otan-korgaushylar",
@@ -831,7 +931,8 @@
       "source": "Астана қаласы әкімдігінің Бірлескен музейлер дирекциясы.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kokshetau-memorial-slavy",
@@ -863,7 +964,8 @@
       "source": "Ақмола облысы ескерткіштерінің мемлекеттік тізімі; Ш. Уәлиханов атындағы Көкшетау университеті.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kokshetau-bratskaya-mogila-barmashino",
@@ -897,7 +999,10 @@
       "source": "Ақмола облысының тарихи-мәдени мұраны қорғау орталығы; тарихи-сәулеттік жоспар (№ 4 нысан). Есімдер жазылған тақтаның фотосы: Adam Nomad, Wikimedia Commons, CC BY-SA 4.0 (өлшемі кішірейтілген).",
       "photoSource": "Wikimedia Commons",
       "photoPermission": "CC BY-SA 4.0"
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "kokshetau-byust-bigeldinova",
@@ -932,7 +1037,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://museum-kokshetau.kz/?p=1219",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kokshetau-pamyatnik-gabdullinu",
@@ -967,7 +1073,8 @@
       "photoAuthor": "Ақмола облысы әкімдігінің баспасөз қызметі",
       "photoSource": "https://informburo.kz/novosti/pamyatnik-geroyu-voyny-maliku-gabdullinu-ustanovili-v-kokshetau-4110.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kokshetau-byust-gabdullina",
@@ -1001,7 +1108,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://history-akmola.kz/ru/kieli_obektileri/qr51.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kokshetau-doska-kiyatkinu",
@@ -1031,7 +1139,10 @@
       "description": "2021 жылы Ұлы Отан соғысының ардагері Александр Кияткин тұрған үйге мемориалдық тақта орнатылды. Соғыстан кейін ол аспап жасау зауытында жұмыс істеп, қоғамдық қызметпен айналысты. Координаттар тақтаның қасбеттегі нақты орнын емес, ғимараттың орнын көрсетеді.",
       "address": "ҚР, Ақмола облысы, Көкшетау қаласы, Абай көшесі, 114 (ғимараттың координаттары)",
       "source": "KÓKSHE телеарнасы (репортаж); Яндекс Карталар (ғимараттың координаттары). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "kokshetau-evakogospital-muzey",
@@ -1065,7 +1176,8 @@
       "source": "Қала тарихы музейінің материалдары; Kazakhstan.travel (ғимараттың координаттары). Фото: Kristianmusic, Wikimedia Commons, CC BY-SA 4.0 (өлшемі кішірейтілген).",
       "photoSource": "Wikimedia Commons",
       "photoPermission": "CC BY-SA 4.0"
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "petropavlovsk-vechnyy-ogon",
@@ -1097,7 +1209,8 @@
       "source": "Солтүстік Қазақстан облысының мәдениет басқармасы; жергілікті маңызы бар тарих және мәдениет ескерткіштерінің мемлекеттік тізімі.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kostanay-pogibshim-v-vov",
@@ -1131,7 +1244,8 @@
       "source": "Қостанайдың тарихи-мәдени мұраны зерттеу, реставрациялау және қорғау орталығы. Фото авторы: Владимир Файль, Wikimedia Commons, CC BY-SA 4.0 (жалпы көрініс, өлшемі кішірейтілді).",
       "photoSource": "Wikimedia Commons, «Park-pobedy-kst.jpg» (жалпы көрініс)",
       "photoPermission": "CC BY-SA 4.0; сайт үшін өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "pavlodar-obelisk-slavy",
@@ -1163,7 +1277,10 @@
       "source": "Г. Н. Потанин атындағы Павлодар облыстық тарихи-өлкетану музейі; Павлодар қаласының орталықтандырылған кітапхана жүйесі.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "karaganda-vechnyy-ogon",
@@ -1195,7 +1312,8 @@
       "source": "Қарағанды облысының әкімдігі; Қарағанды облысы ескерткіштерінің мемлекеттік тізімі.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ust-kamenogorsk-pobeda",
@@ -1227,7 +1345,8 @@
       "source": "Шығыс Қазақстан облысының әкімдігі; Visit East Qazaqstan.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "zhezkazgan-vechnyy-ogon",
@@ -1259,7 +1378,11 @@
       "source": "Ұлытау облысының ортақ су пайдалану қағидалары; қоғамдық тыңдау материалдары.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "aktobe-obelisk-slavy",
@@ -1290,7 +1413,8 @@
       "source": "Ақтөбенің тарихи-мәдени мұраны зерттеу, реставрациялау және қорғау орталығы.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "atyrau-vechnyy-ogon",
@@ -1322,7 +1446,11 @@
       "source": "Visit Atyrau туристік ақпарат орталығы; Қазақстан Республикасының Сыртқы істер министрлігі.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "uralsk-ploshchad-pobedy",
@@ -1354,7 +1482,10 @@
       "source": "Kazakhstan.travel; Орал қаласының бас жоспарының материалдары.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "aktau-vechnyy-ogon",
@@ -1386,7 +1517,10 @@
       "source": "Ақтау қаласының әкімдігі; Kazakhstan.travel.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "kyzylorda-tagzym-alany",
@@ -1418,7 +1552,10 @@
       "source": "Қызылорда қалалық мәслихаты; Қызылорда облысы ескерткіштерінің мемлекеттік тізімі.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "taraz-podvig",
@@ -1450,7 +1587,10 @@
       "source": "ҚазАқпараттың ашылу рәсімінен репортажы; Kazakhstan.travel.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "taldykorgan-obelisk-slavy",
@@ -1486,7 +1626,8 @@
       "source": "Жетісу облысы ескерткіштерінің мемлекеттік тізімі; Жетісу облысының әкімдігі; Kazakhstan.travel. «Вестник Жетісу» (2005 жылғы жаңарту); Яндекс Карталар және OpenStreetMap (мемориалдың орналасқан жері).",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "konaev-pamyatnik-pobedy",
@@ -1517,7 +1658,10 @@
       "source": "Kazakhstan.travel.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "semey-memorial-pobedy",
@@ -1548,7 +1692,10 @@
       "source": "Visit Abay өңірлік туристік порталы.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "turkestan-dank",
@@ -1580,7 +1727,11 @@
       "source": "Түркістан облысының әкімдігі.",
       "photoSource": "Ашық дереккөздер",
       "photoPermission": "Фотосуретті пайдалану шарттары нақтыланбаған."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "petropavlovsk-alleya-slavy",
@@ -1613,7 +1764,8 @@
       "source": "МТРК-ның аллеяның ашылуы туралы репортажы; Wikimedia Commons және Яндекс Карталар.",
       "photoSource": "Wikimedia Commons",
       "photoPermission": "CC0 1.0"
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "petropavlovsk-obelisk-40-letiya-pobedy",
@@ -1647,7 +1799,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/memleket/entities/sko-madeniet/press/article/details/37621?lang=ru",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "petropavlovsk-obelisk-30-letiya-pobedy",
@@ -1682,7 +1835,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/memleket/entities/sko-madeniet/press/article/details/36661?lang=ru",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "petropavlovsk-evakogospital-abaya",
@@ -1716,7 +1872,12 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://sputnik.kz/img/07e7/05/12/35016484_0%3A0%3A1608%3A1608_1920x0_80_0_0_7d7530b19d4232be88914c6a64781482.jpg.webp",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation",
+      "hospital"
+    ]
   },
   {
     "id": "petropavlovsk-pamyatnik-voinam-musulmanam-2",
@@ -1746,7 +1907,8 @@
       "description": "Ескерткіш Ұлы Отан соғысы жылдары Петропавл госпитальдарында көз жұмған мұсылман жауынгерлерге арналған. Мемлекеттік тізімде 1957 жыл көрсетілген. Координаттар Arkona өлкетану анықтамалығынан алынды.",
       "address": "ҚР, Солтүстік Қазақстан облысы, Петропавл қаласы, ескі қалалық зират, Жамбыл мен Ғабит Мүсірепов көшелерінің қиылысы",
       "source": "Ескерткіштердің мемлекеттік тізімі; Arkona (координаттары)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "petropavlovsk-mogila-ekipazha-1",
@@ -1777,7 +1939,8 @@
       "description": "Мұнда Петропавл госпитальдарында жарақаттан көз жұмған ұшқыштар жерленген. Мемлекеттік тізімде 1943 жыл көрсетілген. Бұл — № 1 қабір; № 2 қабір тізімде бөлек тіркелген. Координаттар Arkona анықтамалығынан алынды.",
       "address": "ҚР, Солтүстік Қазақстан облысы, Петропавл қаласы, ескі қалалық зират, Жамбыл мен Ғабит Мүсірепов көшелерінің қиылысы",
       "source": "Ескерткіштердің мемлекеттік тізімі; Arkona (координаттары)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "petropavlovsk-doska-abduzhabbarovu",
@@ -1813,7 +1976,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://ru.sputnik.kz/20221207/memorialnuyu-dosku-v-pamyat-o-geroe-sovetskogo-soyuza-otkryli-v-petropavlovske-30073303.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "petropavlovsk-doska-dyusenovu",
@@ -1845,7 +2011,8 @@
       "description": "Тақта 2025 жылғы 2 мамырда Ұлы Отан соғысының ардагері әрі Солтүстік Қазақстан облысының құрметті азаматы Сапар Дүйсенов тұрған үйге орнатылды. Соғыстан кейін ол прокуратура органдарында қызмет етті. Координаттар үйдің орнын көрсетеді.",
       "address": "ҚР, Солтүстік Қазақстан облысы, Петропавл қаласы, Егемен Қазақстан көшесі, 28 (ғимараттың координаттары)",
       "source": "СҚО прокуратурасы мен әкімдігі (ашылуы және фотосуреттер); QYZYLJAR (мекенжайы); Яндекс Карталар (ғимарат). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "petropavlovsk-doska-khimenko",
@@ -1881,7 +2048,10 @@
       "photoAuthor": "«Герои страны» интернет-жобасы (фото дереккөзі)",
       "photoSource": "https://pkzsk.info/imya-geroya-vernuli-prohozhim_-v-petropavlovske-obnovili-vyczvetshuyu-pamyatnuyu-dosku/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "petropavlovsk-doska-sutyushevu-zavod",
@@ -1917,7 +2087,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://zik.kz/en/na-zavode-im-s-m-kirova-otkryli-memorialnuju-dosku-v-chest-pochetnogo-grazhdanina-petropavlovska-midhata-usmanovicha-sutjusheva/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "kostanay-voennoy-medsestre",
@@ -1951,7 +2124,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.inform.kz/ru/kostanayskiy-pensioner-ustanovil-pamyatnik-voennoy-medsestre_a3524735",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kostanay-monument-151-brigade",
@@ -1982,7 +2156,10 @@
       "description": "Монумент Қостанайда құрылған 151-ші жеке атқыштар бригадасына арналған. Бригада кейін 150-ші атқыштар дивизиясының негізін құрады. Бригаданың майданға аттанған жеріндегі естелік белгі Алтынсарин көшесінде орналасқан.",
       "address": "ҚР, Қостанай облысы, Қостанай қаласы, Жеңіс саябағы",
       "source": "Қостанай қаласының әкімдігі (бригада тарихы); Яндекс Карталар (координаттары мен фотосуреті). Ашық дереккөздегі фото: 3-дереккөзді қараңыз (Дарья Аверченко, Kazinform)."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "kostanay-znak-otpravki-151-brigady",
@@ -2012,7 +2189,10 @@
       "description": "Белгідегі жазуға сәйкес, 1942 жылғы 26 сәуірде осы алаңнан 151-ші жеке атқыштар бригадасы майданға аттанған. Бұл Жеңіс саябағындағы монументтен бөлек нысан.",
       "address": "ҚР, Қостанай облысы, Қостанай қаласы, Алтынсарин көшесі, 109",
       "source": "Естелік белгідегі жазу (фотосуреті мен координаттары — Яндекс Карталарда); Қостанай қаласының әкімдігі (бригада тарихы)."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "kostanay-obelisk-frontu-i-tylu",
@@ -2043,7 +2223,8 @@
       "description": "Обелиск 2010 жылы ашылды. Ол Ұлы Отан соғысы жылдарында майданда шайқасқан және тылда еңбек еткен қостанайлықтарға арналған.",
       "address": "ҚР, Қостанай облысы, Қостанай қаласы, Жеңіс саябағы",
       "source": "Облыстық мұра нысандарының тізімі (№ 480); Яндекс Карталар (координаттары мен фотосуреті). Ашық дереккөздегі фото: 3-дереккөзді қараңыз (Дарья Аверченко, Kazinform)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kostanay-byust-ivana-pavlova-alleya",
@@ -2074,7 +2255,8 @@
       "description": "2019 жылы қойылған бюст екі мәрте Кеңес Одағының Батыры, шабуылдаушы ұшқыш Иван Павловқа арналған. Бұл саябақтағы қабір үстіндегі ескерткіш пен Пушкин көшесіндегі 1952 жылғы бюстен бөлек нысан.",
       "address": "ҚР, Қостанай облысы, Қостанай қаласы, Жеңіс саябағы, Даңқ аллеясы",
       "source": "Облыстық мұра нысандарының тізімі (№ 490); «Наш Костанай» (саябақ туралы репортаж); OpenStreetMap (координаттары)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kostanay-byust-leonida-bedy-alleya",
@@ -2105,7 +2287,8 @@
       "description": "2019 жылы қойылған бюст екі мәрте Кеңес Одағының Батыры, әскери ұшқыш Леонид Бедаға арналған. Ол Даңқ аллеясында орналасқан және Пушкин көшесіндегі бұрын қойылған бюстен бөлек.",
       "address": "ҚР, Қостанай облысы, Қостанай қаласы, Жеңіс саябағы, Даңқ аллеясы",
       "source": "Облыстық мұра нысандарының тізімі (№ 489); «Наш Костанай» (саябақ туралы репортаж); OpenStreetMap (координаттары)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kostanay-doska-gospitalya-3598",
@@ -2135,7 +2318,11 @@
       "description": "Бұрынғы № 17 кәсіптік училище ғимаратындағы тақта соғыс кезінде осында жұмыс істеген № 3598 эвакуациялық госпитальді еске салады. Тақтадағы жазу мен мақалада көрсетілген мерзімдер сәйкес келмегендіктен, нақты айлары берілмеді.",
       "address": "ҚР, Қостанай облысы, Қостанай қаласы, Нұрсұлтан Назарбаев даңғылы, 68",
       "source": "«Наш Костанай» (тарихы мен фотосуреті); Яндекс Карталар (тақтаның координаттары). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "installation",
+      "hospital"
+    ]
   },
   {
     "id": "kostanay-zemskaya-bolnitsa-gospital-3597",
@@ -2170,7 +2357,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/memleket/entities/kostanai-kalasy-akimat/press/article/details/43538?lang=ru",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "pavlodar-pamyatnik-kamzinu",
@@ -2206,7 +2394,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pavlkraimuz.kz/kz/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/753-ke-es-oda-yny-batyry-anash-kamzinni-eskertkishi.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "pavlodar-shkola-8-evakogospital-2448",
@@ -2242,7 +2431,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pavlkraimuz.kz/ru/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/718-zdanie-shkoly-8-gde-v-gody-vov-byl-evakogospital.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "pavlodar-pamyati-pavshikh",
@@ -2278,7 +2468,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pavlkraimuz.kz/ru/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/745-obelisk-pavshim-v-velikoj-otechestvennoj-vojne-2.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "pavlodar-obelisk-zheleznodorozhnikam",
@@ -2313,7 +2506,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pavlkraimuz.kz/ru/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/744-obelisk-pavshim-v-velikoj-otechestvennoj-vojne.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "pavlodar-doska-seme-agadilovykh",
@@ -2344,7 +2540,8 @@
       "description": "Тақта 2003 жылы соғыс жылдарында партизан қозғалысына қатысқан Ағаділовтер отбасын еске алу үшін орнатылды. Координаттар ғимараттың орнын көрсетеді.",
       "address": "ҚР, Павлодар облысы, Павлодар қаласы, Генерал Дүйсенов көшесі, 171",
       "source": "LifePvl (мекенжайы мен тарихы); Д. Қарашашева, «Партизан Жылбек пен Жамал»; OpenStreetMap (ғимарат координаттары)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "pavlodar-doska-mutkenovu",
@@ -2380,7 +2577,8 @@
       "source": "LifePvl; Павлодар облыстық өлкетану музейі; Қазақстанның Сыртқы істер министрлігі (өмірбаяны); OpenStreetMap (ғимарат координаттары). Ғимараттың фотосуреті: Graphique38, Wikimedia Commons, CC BY 4.0; өлшемі кішірейтілген.",
       "photoSource": "Wikimedia Commons, «Vladimir School.jpg» (ғимараттың жалпы көрінісі): https://commons.wikimedia.org/wiki/File:Vladimir_School.jpg",
       "photoPermission": "CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (өлшемі кішірейтілді)"
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "pavlodar-doska-suraganovu",
@@ -2415,7 +2613,8 @@
       "source": "LifePvl; Павлодар облыстық өлкетану музейі; OpenStreetMap (ғимарат координаттары). Ғимараттың фотосуреті: Graphique38, Wikimedia Commons, CC BY 4.0; өлшемі кішірейтілген.",
       "photoSource": "Wikimedia Commons, «Vladimir School.jpg» (ғимараттың жалпы көрінісі): https://commons.wikimedia.org/wiki/File:Vladimir_School.jpg",
       "photoPermission": "CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (өлшемі кішірейтілді)"
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "pavlodar-doska-kairbaevu-dom",
@@ -2445,7 +2644,11 @@
       "description": "Кеңес Одағының Батыры Махмет Қайырбаев тұрған үйге оның портреті бейнеленген мемориалдық тақта орнатылған. Координаттар тақтаның қасбеттегі нақты орнын емес, ғимаратты көрсетеді.",
       "address": "ҚР, Павлодар облысы, Павлодар қаласы, 29 Қараша көшесі, 14",
       "source": "М. М. Катаев атындағы Оқушылар сарайы (тақта және мекенжай); OpenStreetMap (үй координаттары)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "pavlodar-doska-kairbaevu-oblispolkom",
@@ -2477,7 +2680,10 @@
       "description": "Бұл тақта соғыстан кейін Кеңес Одағының Батыры Махмет Қайырбаев жұмыс істеген бұрынғы облыстық атқару комитетінің ғимаратында орнатылған. Бұл оның үйіндегі тақтадан бөлек. Картада ғимарат белгіленген.",
       "address": "ҚР, Павлодар облысы, Павлодар қаласы, Қайырбаев көшесі, 32",
       "source": "«Казахстанская правда»; GorodPavlodar.kz; «Әділет» АҚЖ (мекенжайы); Яндекс Карталар (ғимарат координаттары)."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "pavlodar-doska-nurmagambetovu",
@@ -2512,7 +2718,11 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/org/mod/press/news/details/560148?lang=ru",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location",
+      "access"
+    ]
   },
   {
     "id": "atyrau-stena-pamyati",
@@ -2543,7 +2753,8 @@
       "description": "2015 жылы ашылған мемориал Ұлы Отан соғысынан оралмаған Атырау өңірі тұрғындарының есімдерін мәңгі есте қалдыруға арналған. Картада қабырғаның орта тұсы көрсетілген. Бұл христиан зиратындағы аттас мемориалдан бөлек.",
       "address": "ҚР, Атырау облысы, Атырау қаласы, Жеңіс саябағы, Еске алу қабырғасының орта тұсы",
       "source": "Облыстық тарихи-мәдени мұраны зерттеу орталығы; «Ақ Жайық» (тарихы және фотосурет сілтемеде); OpenStreetMap. Ашық дереккөздегі фото: 2-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "atyrau-alleya-pamyati",
@@ -2577,7 +2788,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://tengrinews.kz/kazakhstan_news/alleya-pamyati-otkryilas-v-atyirau-v-den-75-letiya-pobedyi-401684/amp/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "atyrau-byust-dospanovoy",
@@ -2610,7 +2822,8 @@
       "description": "Қола бюст 2010 жылғы 7 мамырда ашылды. Хиуаз Доспанова әйелдер авиация полкінде штурман-мерген болып қызмет етті. Оған «Халық қаһарманы» атағы берілді. Бұл бюст әуежай алдындағы ескерткіштен бөлек.",
       "address": "ҚР, Атырау облысы, Атырау қаласы, Азаттық даңғылы маңындағы гүлзар, Мұса Баймұханов көшесі жағынан",
       "source": "Облыстық тарихи-мәдени мұраны зерттеу орталығы (фотосурет сілтемеде); ҚазАқпарат (ашылуы); OpenStreetMap және Яндекс Карталар. Ашық дереккөздегі фото: 5-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "atyrau-pamyatnik-dospanovoy-aeroport",
@@ -2646,7 +2859,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://azh.kz/ru/news/view/62056",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "atyrau-byust-smagulova",
@@ -2681,7 +2895,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://atyrau-heritage.kz/ru/qr/91-byust-geroya-sovetskogo-soyuza-kairgali-smagulova-1919-1993gg",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "atyrau-bratskaya-mogila-gospitali",
@@ -2717,7 +2932,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://azh.kz/ru/news/view/121402",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "atyrau-obelisk-shkola-muratbaeva",
@@ -2748,7 +2964,10 @@
       "description": "1968 жылы орнатылған обелиск Ұлы Отан соғысында қаза тапқан жерлестерге арналған. Мемлекеттік тізімде оның Ғ. Мұратбаев атындағы № 23 мектеп аумағында орналасқаны көрсетілген. Картада тұғырдың дәл орны емес, мектеп аумағы шамамен белгіленген.",
       "address": "ҚР, Атырау облысы, Атырау қаласы, Сабыр Бекмағамбетов көшесі, 2, Ғ. Мұратбаев атындағы мектеп аумағы (шамамен)",
       "source": "Ескерткіштердің мемлекеттік тізімі; Яндекс Карталар (бағдар: мектеп)."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "atyrau-doska-pekhotnogo-uchilishcha",
@@ -2778,7 +2997,8 @@
       "description": "Ленин атындағы бұрынғы мектеп ғимаратында 1942 жылы қалада құрылған Гурьев әскери жаяу әскер училищесі орналасқан. Мұнда 1987 жылы мемориалдық тақта ашылды. Қазір бұл ғимаратта Х. Досмұхамедов атындағы Атырау университетінің № 3 оқу корпусы орналасқан. Координаттар ғимаратты көрсетеді.",
       "address": "ҚР, Атырау облысы, Атырау қаласы, Студенттер даңғылы, 48, Атырау университетінің № 3 оқу корпусы",
       "source": "«Ақ Жайық» (тарихы және фотосурет сілтемеде); Яндекс Карталар (корпустың мекенжайы мен координаттары). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "atyrau-doska-medetovu",
@@ -2814,7 +3034,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/memleket/entities/mvd-atyrau/press/news/details/1089944",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "atyrau-doska-smagulovu",
@@ -2850,7 +3071,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://azh.kz/kz/news/view/77639",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aktau-alleya-pobedy",
@@ -2883,7 +3105,11 @@
       "description": "Аллея 2021 жылғы 29 желтоқсанда облыстық қорғаныс істері жөніндегі департамент аумағында ашылды. Ортада Ұлы Отан соғысына қатысқан қазақстандық жауынгердің мүсіні тұр; жанындағы стендтерде соғыс қаһармандарының да портреттері бар. Бұл 7-шағынаудандағы Жеңіс бульварынан бөлек. Картадағы нүкте департамент ғимараты бойынша шамамен көрсетілген; еркін кіруге болатыны расталмаған.",
       "address": "ҚР, Маңғыстау облысы, Ақтау қаласы, 23-шағынаудан, 34, облыстық қорғаныс істері жөніндегі департамент аумағы (шамамен)",
       "source": "Маңғыстау облысының әкімдігі және ҚР Қорғаныс министрлігі (ашылуы мен фотосуреттері сілтемелерде); Яндекс Карталар (бағдар). Ашық дереккөздегі фото: 5-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location",
+      "access"
+    ]
   },
   {
     "id": "aktau-doska-kozlovu",
@@ -2913,7 +3139,10 @@
       "description": "Тақта 2019 жылғы мамырда Ұлы Отан соғысына қатысқан, ішкі әскердің отставкадағы полковнигі Павел Фёдорович Козлов көп жыл тұрған үйге орнатылды. Координаттар тақтаның қасбеттегі нақты орнын емес, үйді көрсетеді.",
       "address": "ҚР, Маңғыстау облысы, Ақтау қаласы, 2-шағынаудан, 37",
       "source": "«Литер» (ашылуы, мекенжайы және фотосурет сілтемеде); Яндекс Карталар (үй координаттары)."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "aktau-doska-kashakovu",
@@ -2943,7 +3172,8 @@
       "description": "Мемориалдық тақта 2014 жылғы 5 желтоқсанда Ұлы Отан соғысының ардагері, Маңғыстау милициясының алғашқы басшыларының бірі Кенжегүл Қашақов тұрған үйге орнатылды. Координаттар үйдің орнын көрсетеді.",
       "address": "ҚР, Маңғыстау облысы, Ақтау қаласы, 3-шағынаудан, 145",
       "source": "Lada.kz (ашылуы, мекенжайы және фотосурет сілтемеде); Яндекс Карталар (үй координаттары)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aktau-byust-kanaeva",
@@ -2974,7 +3204,12 @@
       "description": "Бюст майдангер, Шевченко қалалық милициясының (қазіргі Ақтау) тұңғыш бастығы Нәрекес Қанаевқа арналған. 2018 жылғы хабарға сәйкес, ескерткіш қалалық ішкі істер басқармасының бас кіреберісіне қарама-қарсы көшірілген. Картада тұғырдың дәл орны емес, ғимарат көрсетілген; еркін кіруге болатыны расталмаған. Тұрғын үйдегі мемориалдық тақта — бөлек нысан.",
       "address": "ҚР, Маңғыстау облысы, Ақтау қаласы, 24-шағынаудан, 5, қалалық ішкі істер басқармасының аумағы (шамамен)",
       "source": "ҚазАқпарат (орнатылуы мен өмірбаяны); «Тумба» (2018 жылы көшірілуі және фотосурет сілтемеде); Яндекс Карталар (бағдар). Ашық дереккөздегі фото: 2-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation",
+      "access"
+    ]
   },
   {
     "id": "uralsk-batyr-arulary",
@@ -3009,7 +3244,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://kazpravda.kz/n/serdtsa-treh-y4/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "uralsk-dom-muzey-mametovoy",
@@ -3044,7 +3280,8 @@
       "source": "Visit Uralsk; ҚазАқпарат (экспозиция); Яндекс Карталар (ғимарат). Ғимарат қасбетінің тарихи фотосуреті: Uralsk Review, Wikimedia Commons, CC BY 3.0 (файл оңтайландырылды).",
       "photoSource": "Wikimedia Commons, ғимарат қасбетінің тарихи фотосуреті (2012): https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C%D0%B0%D0%BD%D1%88%D1%83%D0%BA_%D0%9C%D0%B0%D0%BC%D0%B5%D1%82%D0%BE%D0%B2%D0%BE%D0%B9_-_panoramio.jpg",
       "photoPermission": "CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (файл оңтайландырылды)"
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "uralsk-bratskaya-mogila-gospitali",
@@ -3081,7 +3318,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://uralsk-eparhiya.kz/index.php?L=2&cHash=0d9ee00ca1459a4cc6a991c0101f8f70&id=20&tx_news_pi1%5Bnews%5D=3836",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "uralsk-byust-masina",
@@ -3116,7 +3354,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://zhaikpress.kz/ru/news/v-uralske-preobrazilsya-staryj-zabroshennyj-skver/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "uralsk-byust-zhukova",
@@ -3146,7 +3387,8 @@
       "description": "Маршал Георгий Константинович Жуковтың қола бюсті 1992 жылы орнатылды. Авторы — мүсінші Ю. Баймұқашев. Ескерткіш әскери бөлімге кіреберіс маңында орналасқан.",
       "address": "ҚР, Батыс Қазақстан облысы, Орал қаласы, Георгий Жуков көшесі, әскери бөлімге кіреберіс маңы",
       "source": "«Батыс мұра» (нысан паспорты мен фотосуреті сілтемеде); Яндекс Карталар. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "uralsk-pamyatnik-mukhtarovu",
@@ -3178,7 +3420,11 @@
       "description": "Майдангер Шүкір Мұхтаровқа арналған ескерткіш 2020 жылы ашылды. Соғыстан кейін ол облыстық азаматтық қорғаныс штабын басқарды. Картадағы нүкте Төтенше жағдайлар департаментінің ғимараты бойынша шамамен берілген; ескерткішке еркін кіруге болатыны расталмаған.",
       "address": "ҚР, Батыс Қазақстан облысы, Орал қаласы, Абай даңғылы, 90, Төтенше жағдайлар департаментінің аумағы (шамамен)",
       "source": "ҚазАқпарат; «Мой город» (ашылуы мен фотосуреті сілтемеде); БҚО ТЖД (мекенжайы); Яндекс Карталар (бағдар). Ашық дереккөздегі фото: 2-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location",
+      "access"
+    ]
   },
   {
     "id": "uralsk-dom-kareva-gospital-3974",
@@ -3213,7 +3459,8 @@
       "source": "ҚазАқпарат (облыстық архивтің деректері); Visit Uralsk (ғимарат); OpenStreetMap. Ғимарат қасбетінің тарихи фотосуреті: Uralsk Review, Wikimedia Commons, CC BY 3.0 (файл оңтайландырылды).",
       "photoSource": "Wikimedia Commons, ғимарат қасбетінің тарихи фотосуреті (2013): https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%9A%D0%B0%D1%80%D0%B5%D0%B2%D0%B0_-_panoramio.jpg",
       "photoPermission": "CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (файл оңтайландырылды)"
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "uralsk-doska-kazimovu",
@@ -3244,7 +3491,8 @@
       "description": "Мемориалдық тақта 2019 жылы Ұлы Отан соғысының ардагері, қоғам қайраткері Жұмаш Қазимовтің туғанына 100 жыл толуына орай ашылды. Картада ол тұрған үй белгіленген.",
       "address": "ҚР, Батыс Қазақстан облысы, Орал қаласы, Қасым Аманжолов көшесі, 116",
       "source": "«Жайық Пресс» (ашылуы, мекенжайы мен фотосуреті сілтемеде); Яндекс Карталар және OpenStreetMap (ғимарат). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "uralsk-doska-azhigulovu",
@@ -3280,7 +3528,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://zhaikpress.kz/kk/news/eskertkish-takta-ashyldy/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "uralsk-doska-zheksenbaevu",
@@ -3310,7 +3561,8 @@
       "description": "Ұлы Отан соғысына қатысқан генерал-майор Шәкір Жексенбаевқа арналған тақта 2010 жылы ашылды. Тақта орнатылған көше бұрын Камышинская деп аталған. Картада № 78 үй көрсетілген.",
       "address": "ҚР, Батыс Қазақстан облысы, Орал қаласы, Шәкір Жексенбаев көшесі, 78",
       "source": "ҚазАқпарат (ашылуы мен мекенжайы); Яндекс Карталар (ғимарат)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "uralsk-doska-amanzholovu",
@@ -3341,7 +3593,8 @@
       "description": "Тақта 2012 жылғы қаңтарда ақын Қасым Аманжолов 1930 жылдары тұрған үйге орнатылды. Ол Ұлы Отан соғысы жылдарында майданда болды. Координаттар үйді көрсетеді.",
       "address": "ҚР, Батыс Қазақстан облысы, Орал қаласы, Александр Карев көшесі, 69",
       "source": "ҚазАқпарат (ашылуы мен мекенжайы); Әдебиет порталы (өмірбаяны); Яндекс Карталар."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "uralsk-doska-abdolle-zhumagalievu",
@@ -3372,7 +3625,8 @@
       "description": "Тақта 2012 жылғы қаңтарда «Екпінді құрылыс» газетінің бұрынғы редакциясы орналасқан ғимаратта ашылды. Мұнда Ұлы Отан соғысында қаза тапқан ақын Абдолла Жұмағалиев еңбек еткен. Картада редакция ғимараты көрсетілген.",
       "address": "ҚР, Батыс Қазақстан облысы, Орал қаласы, Ғұмар Қараш көшесі, 14",
       "source": "ҚазАқпарат (ашылуы мен тарихи мекенжайы); Яндекс Карталар. Ашық дереккөздегі фото: 3-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "uralsk-etikh-dney-ne-smolknet-slava",
@@ -3403,7 +3657,10 @@
       "description": "Монумент екі кезеңге арналған: 1919 жылғы Орал қорғанысына және Ұлы Отан соғысында елді қорғаған жауынгерлерге. Мемориал Шаған өзенінің жағалауында орналасқан және Жеңіс алаңындағы кешенге кірмейді.",
       "address": "ҚР, Батыс Қазақстан облысы, Орал қаласы, Шаған өзенінің жағалауы",
       "source": "«Командировка.ру» (тарихы мен фотосуреті сілтемеде); «Жайық Пресс»; OpenStreetMap. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "aktobe-moldagulova-kompleks",
@@ -3433,7 +3690,8 @@
       "description": "Мемориалдық кешен 2005 жылы Әлия Молдағұлованың 80 жылдығына орай ашылды. Орталық мүсін мерген, Кеңес Одағының Батыры Әлия Молдағұловаға арналған. Бұл кешенді Шернияз Жарылғасұлы көшесіндегі 1960 жылғы бюстпен шатастырмау керек.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Әлия Молдағұлова даңғылы",
       "source": "Aqtöbe mūra (тарихы мен фотосуреті сілтемеде); OpenStreetMap. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aktobe-moldagulova-byust",
@@ -3463,7 +3721,8 @@
       "description": "Кеңес Одағының Батыры Әлия Молдағұлованың бюсті 1960 жылы орнатылды. Ол Шернияз Жарылғасұлы көшесіндегі бульварда орналасқан және 2005 жылы ашылған мемориалдық кешенге кірмейді.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Шернияз Жарылғасұлы көшесі",
       "source": "Aqtöbe mūra (тарихы мен фотосуреті сілтемеде); OpenStreetMap. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aktobe-moldagulova-muzey",
@@ -3493,7 +3752,8 @@
       "description": "Облыстық мемориалдық музейдің экспозициясы Әлия Молдағұлованың өмірі мен майдан жолын таныстырады. Картада музей ғимараты көрсетілген.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Әлия Молдағұлова даңғылы, 47",
       "source": "Visit Aktobe (сипаттамасы мен фотосуреті сілтемеде); Яндекс Карталар. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aktobe-alleya-geroev",
@@ -3524,7 +3784,11 @@
       "description": "Аллеяда Кеңес Одағы Батырларының, соның ішінде Ұлы Отан соғысына қатысқандардың есімдері жазылған стелалар орнатылған. Картадағы бір белгі жеке стелаларды емес, бүкіл кешеннің шамамен орналасқан жерін көрсетеді.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Әлия Молдағұлова даңғылы, 32",
       "source": "Aqtöbe mūra (тарихы мен фотосуреті сілтемеде); OpenStreetMap. Ашық дереккөздегі фото: 3-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "aktobe-obelisk-pushka",
@@ -3554,7 +3818,8 @@
       "description": "Ескерткіш 1985 жылы Ұлы Отан соғысы жылдарында Ақтөбеде құрылған 312-атқыштар дивизиясы мен 101-атқыштар бригадасының құрметіне орнатылды.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Жансен Кереев көшесі",
       "source": "Aqtöbe mūra (тарихы мен фотосуреті сілтемеде); OpenStreetMap. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aktobe-bratskaya-mogila-gospitali",
@@ -3589,7 +3854,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://kazpravda.kz/n/territoriyu-bratskoy-mogily-ochistili-kursanty-voenno-tehnicheskoy-shkoly-v-aktobe/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "aktobe-shtab-101-brigady",
@@ -3620,7 +3888,8 @@
       "description": "Бұл ғимаратта 1941 жылы 101-жеке атқыштар бригадасының штабы орналасып, жеке құрамы жасақталды. Оқиға туралы қазақ және орыс тілдеріндегі жазулар еске салады. Координаттар ғимаратты көрсетеді.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Нағым Қобыландин көшесі, 2",
       "source": "Aqtöbe mūra (тарихы мен фотосуреті сілтемеде); Яндекс Карталар. Ашық дереккөздегі фото: 3-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aktobe-doska-evakogospital-3601",
@@ -3651,7 +3920,10 @@
       "description": "Мемориалдық тақта Ұлы Отан соғысы жылдарында № 3601 сұрыптау эвакуациялық госпиталі орналасқан ғимаратқа орнатылған. Бұл госпитальдің бірнеше мекенжайының бірі.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Алтынсарин көшесі, 2",
       "source": "ҚазАқпарат (архив деректері); OpenStreetMap; Яндекс Карталар (фотосурет сілтемеде)."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "aktobe-pamyatnik-begeldinovu",
@@ -3683,7 +3955,10 @@
       "description": "Әскери институт маңындағы ескерткіш шабуылдаушы ұшқыш, екі мәрте Кеңес Одағының Батыры Талғат Бигелдиновке арналған. Әскери институт оның есімімен аталады.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, 8-шағынаудан, Әуе қорғанысы күштерінің әскери институты маңы",
       "source": "ҚазАқпарат (ашылуы); әкімдік; OpenStreetMap. Ашық дереккөздегі фото: 4-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "aktobe-byust-mametovoy",
@@ -3718,7 +3993,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/org/aktobe-sayasat/press/news/details/107756?lang=kk",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aktobe-byust-zhazykova",
@@ -3749,7 +4025,10 @@
       "description": "Қожабай Жазықов атындағы көшедегі бюст Ұлы Отан соғысына қатысқан Кеңес Одағының Батырына арналған. Бұл Батырлар аллеясындағы стеладан бөлек ескерткіш.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Қожабай Жазықов көшесі",
       "source": "AQTÓBE телеарнасы (ашылуы); OpenStreetMap; Яндекс Карталар (фотосурет сілтемеде)."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "aktobe-doska-kaldygulovu",
@@ -3779,7 +4058,10 @@
       "description": "Тақтадағы жазу Ұлы Отан соғысына қатысқан, ішкі істер органдарының ардагері Мұса Қалдығұловқа (1921–1988) арналған.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Ломоносов көшесі, 2",
       "source": "Мемориалдық тақтадағы жазу (OpenStreetMap); Яндекс Карталар (фотосурет сілтемеде)."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "aktobe-doska-kunbaevu",
@@ -3809,7 +4091,11 @@
       "description": "Ғимараттың қасбетіне Ұлы Отан соғысының ардагері Тоқмырза Құнбаевқа арналған мемориалдық тақта орнатылған. Тақтаның орнатылған күні мен марапаттары туралы дерек расталмаған.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Шернияз Жарылғасұлы көшесі, 39",
       "source": "OpenStreetMap; Яндекс Карталар (фотосурет сілтемеде)."
-    }
+    },
+    "clarifications": [
+      "installation",
+      "awards"
+    ]
   },
   {
     "id": "aktobe-doska-biltabanovu",
@@ -3844,7 +4130,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://aqtobetv.kz/ru/news/33571",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "aktobe-znak-pogibshim-v-vov",
@@ -3874,7 +4163,8 @@
       "description": "Облыстық сот жанындағы ескерткіш белгі Ұлы Отан соғысы жылдарында қаза тапқандарға арналған. Белгіде «2015 жылғы 9 мамыр» күні көрсетілген. Жанында Әбидолла Биекеновтің бөлек бюсті бар.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Қаныш Сәтбаев көшесі, 2Б, облыстық сот маңы",
       "source": "Ескерткіш белгідегі жазу (OpenStreetMap); Яндекс Карталар (фотосурет сілтемеде)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aktobe-byust-biekenova",
@@ -3903,7 +4193,8 @@
       "description": "Бюст 2007 жылы облыстық сот ғимаратының алдында ашылды. Әбидолла Биекенов майданда болды, соғыстан кейін Қазақ КСР Жоғарғы сотын басқарды. Бұл соғыста қаза тапқандарға арналған көршілес белгіден бөлек ескерткіш.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Ақтөбе облыстық соты ғимаратының алды",
       "source": "Aqtöbe mūra (тарихы, координаттары мен фотосуреті сілтемеде). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aktobe-byust-bersieva",
@@ -3932,7 +4223,8 @@
       "description": "Бюст 2006 жылы Шығанақ Берсиевтің 125 жылдығына орай орнатылды. Мол тары өнімімен танылған диқан соғыс жылдарында майданға көмек көрсетті. Ескерткіш тыл еңбеккерінің есімін ұлықтайды.",
       "address": "ҚР, Ақтөбе облысы, Ақтөбе қаласы, Шығанақ Берсиев пен Николай Некрасов көшелерінің қиылысы",
       "source": "Aqtöbe mūra (тарихы, координаттары мен фотосуреті сілтемеде). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "zhezkazgan-voin-gvardeets",
@@ -3967,7 +4259,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.inform.kz/ru/pamyatnik-voinu-gvardeycu-otrestavrirovali-v-zhezkazgane_a3848203",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "zhezkazgan-obelisk-voinam-na-gagarina",
@@ -3997,7 +4292,11 @@
       "description": "Обелиск Ұлы Отан соғысы майдандарында қаза тапқан жезқазғандықтарға арналған. Қалалық тізімде ол Гагарин көшесіндегі жеке нысан ретінде көрсетілген, Мәңгілік алауы бар Даңқ аллеясына кірмейді. Координаттар «Жезқазғандық жауынгерлерге» деген карта белгісіне сүйеніп шамамен берілді; орнатылған жылы расталмаған.",
       "address": "ҚР, Ұлытау облысы, Жезқазған қаласы, Гагарин көшесі",
       "source": "Қала ескерткіштерінің тізімі; Яндекс Карталар (шамамен орналасқан жері)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "zhezkazgan-ekspozitsiya-dorogami-voyny",
@@ -4028,7 +4327,8 @@
       "description": "Облыстық тарихи-археологиялық музейдің экспозициясы майданда соғысқан және тылда еңбек еткен өлке тұрғындары туралы баяндайды. Музейде майдан хаттары, фотосуреттер, құжаттар мен жеке заттар ұсынылған. Картада музей ғимараты көрсетілген.",
       "address": "ҚР, Ұлытау облысы, Жезқазған қаласы, Алаша хан даңғылы, 22, облыстық тарихи-археологиялық музей",
       "source": "Музей қызметкерінің «Жезказганский вестник» газетіндегі мақаласы; Яндекс Карталар (мекенжай мен ғимарат фотосуреті сілтемеде); OpenStreetMap."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-pamyatnik-abdirovu",
@@ -4063,7 +4363,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://commons.wikimedia.org/wiki/File:AbdirovStatue.jpg",
       "photoPermission": "Public domain; өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "karaganda-byust-mamraeva",
@@ -4094,7 +4397,10 @@
       "description": "Кеңес Одағының Батыры Мартбек Мамыраевтың бюсті 2017 жылы әскери-техникалық мектеп маңында ашылды. Картадағы белгі тұғырдың дәл орнын емес, мектеп маңын көрсетеді. Мамыраевтың мектеп музейі басқа жерде орналасқан.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Майқұдық, Архитектура көшесі, 12, әскери-техникалық мектеп маңы",
       "source": "«Новый Вестник» (фоторепортаж); OpenStreetMap және Яндекс Карталар (бағдар)."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "karaganda-stela-pobedy",
@@ -4124,7 +4430,10 @@
       "description": "Стела Ұлы Отан соғысы майдандарында шайқасқан қарағандылықтарды еске алуға арналған. 2015 жылы Жеңістің 70 жылдығына орай жаңартылды. Ол Оңтүстік-Шығыста орналасқан және Әлиханов көшесіндегі «Мәңгілік алау» ансамбліне кірмейді.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Оңтүстік-Шығыс, Жеңіс саябағының алдындағы алаң",
       "source": "«Караганда Онлайн» (тарихы мен фотосуреті сілтемеде); OpenStreetMap. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "karaganda-obelisk-ushel-soldat",
@@ -4155,7 +4464,11 @@
       "description": "Обелиск Сталин аудандық әскери комиссариатынан майданға шақырылған жауынгерлерге арналған. 2010 жылы оны Қазақстанның 50 жылдығы атындағы саябаққа көшіріп, кіреберіске орнатты. Картада обелисктің дәл орны емес, саябақ көрсетілген.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Майқұдық, Қазақстанның 50 жылдығы атындағы саябақ",
       "source": "ҚазАқпарат; «Новый Вестник» (көшірілуі мен орны); Яндекс Карталар (саябақ белгісі)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "karaganda-evakogospital-3970-3971",
@@ -4186,7 +4499,8 @@
       "description": "Бұрынғы мұғалімдер институтында 1941–1944 жылдары № 3970/3971 эвакуациялық госпиталі жұмыс істеді. Мұнда ұзақ емдеуді қажет еткен жаралы жауынгерлерді қабылдады. Кейін көршілес ғимаратта госпиталь бөлімшесі ашылды.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Саттар Ерубаев көшесі, 16",
       "source": "Қарағанды облыстық тарихи-өлкетану музейі; Яндекс Карталар (ғимарат). Ашық дереккөздегі фото: 3-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-evakogospital-3970-3971-filial",
@@ -4217,7 +4531,8 @@
       "description": "Эвакуациялық госпитальдің бөлімшесі бұрынғы фельдшерлік-акушерлік мектепте орналасты. Мұнда 1941–1944 жылдары жаралы жауынгерлер емделді. Госпитальдің бас корпусы көршілес Ерубаев көшесі, 16 мекенжайындағы ғимаратта болды.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Саттар Ерубаев көшесі, 18",
       "source": "Облыстық тарихи-өлкетану музейі; әкімдік; «Караганда Онлайн» (қазіргі мекенжайы)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-evakogospital-3972",
@@ -4247,7 +4562,8 @@
       "description": "1941–1942 жылдары № 3972 эвакуациялық госпиталі қалалық аурухананың хирургиялық корпусында орналасты. Оның үш бөлімінде майданнан жеткізілген жаралы жауынгерлер емделді.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Сәкен Сейфуллин даңғылы, 13",
       "source": "Қарағанды облыстық тарихи-өлкетану музейі; Яндекс Карталар (ғимарат)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-evakogospital-1776",
@@ -4278,7 +4594,10 @@
       "description": "Соғыс жылдарында бұл ғимаратта № 1776 эвакуациялық госпиталі орналасты. Облыстық музей дерегінде госпитальдің мұнда 1943 жылы орналастырылғаны айтылады. Оның нақты жұмыс істеген мерзімі дереккөздерде әртүрлі көрсетіледі.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Бұқар жырау даңғылы, 20",
       "source": "Облыстық тарихи-өлкетану музейі; ескерткіштердің мемлекеттік тізімі; OpenStreetMap."
-    }
+    },
+    "clarifications": [
+      "hospital"
+    ]
   },
   {
     "id": "karaganda-evakogospital-3414",
@@ -4310,7 +4629,8 @@
       "description": "1942–1943 жылдары № 3414 эвакуациялық госпиталі осы мақсатқа бейімделген Теміржолшылар мәдениет сарайында жұмыс істеді. Картада ғимарат қазіргі мекенжайы бойынша көрсетілген.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Сұрыптау, Мәншүк Мәметова көшесі, 111 (бұрынғы мекенжайы: Серов көшесі, 32)",
       "source": "Облыстық тарихи-өлкетану музейі; «Караганда Онлайн» (қазіргі мекенжайы); Яндекс Карталар (ғимараттың фотосуреті сілтемеде). Ашық дереккөздегі фото: 4-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-shalkyma",
@@ -4343,7 +4663,8 @@
       "description": "Соғыс жылдарында осы ғимараттан Қарағандыда жасақталған әскери бөлімдерді майданға шығарып салған. Қазір мұнда «Шалқыма» концерт залы орналасқан.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Костенко көшесі, 7",
       "source": "Облыстық тарихи-өлкетану музейі; ескерткіштердің мемлекеттік тізімі; Яндекс Карталар (ғимараттың фотосуреті сілтемеде). Ғимарат фотосы (2019): Илья Варламов (Ilya Varlamov), Wikimedia Commons, CC BY-SA 4.0 ашық лицензиясы. Түпнұсқа: 4-дереккөз; лицензия: 5-дереккөз. Фото кішірейтіліп, WebP форматында сақталды."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-doska-imashevu",
@@ -4373,7 +4694,10 @@
       "description": "Тақта Мәлік Имашев жиырма жылдан астам басқарған баспахана ғимаратына орнатылған. Ұлы Отан соғысы жылдарында ол майданда ұшқыш болды. Координаттар ғимаратты көрсетеді.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Абай көшесі, 2",
       "source": "Қарағанды облысының әкімдігі (тарихы мен фотосуреті); Яндекс Карталар (ғимарат). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "karaganda-doska-khalfina",
@@ -4403,7 +4727,10 @@
       "description": "Тақта Ұлы Отан соғысына және Жеңіс парадына қатысқан Халит Хальфинге арналған. Соғыстан кейін ол көмір саласында еңбек етіп, Қарағанды шахталарын басқарды. Координаттар үйді көрсетеді.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Нұрсұлтан Назарбаев даңғылы, 18 (бұрынғы Бейбітшілік бульвары)",
       "source": "Н. В. Гоголь атындағы облыстық кітапхана (анықтама мен фотосурет); Яндекс Карталар (ғимарат). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "karaganda-doska-aitzhanovu",
@@ -4433,7 +4760,8 @@
       "description": "Кәкен Айтжанов тұрған үйге 2007 жылы мемориалдық тақта орнатылды. Ол 1942 жылы майданға өз еркімен аттанып, «Сталинградты қорғағаны үшін» медалімен марапатталды. Координаттар үйді көрсетеді.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Сәрсеков көшесі, 22",
       "source": "Н. В. Гоголь атындағы облыстық кітапхананың библиографиялық анықтамалығы; Қарағанды қалалық мәслихаты."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-doska-suleymenovu",
@@ -4463,7 +4791,10 @@
       "description": "Мұташ Сүлейменов тұрған үйдің ауласына кіреберісте 2009 жылы оған арналған тақта орнатылды. Сүлейменов Даңқ орденінің толық иегері, 1945 жылғы Жеңіс парадына қатысқан. Координаттар тақтаның дәл орнын емес, үйді көрсетеді.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Республика даңғылы, 32, аулаға кіреберіс",
       "source": "Н. В. Гоголь атындағы облыстық кітапхананың библиографиялық анықтамалығы; Қарағанды қалалық мәслихаты."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "karaganda-doska-minbaevu",
@@ -4492,7 +4823,8 @@
       "description": "Ұлы Отан соғысының ардагері, геолог Сейіт-Ахмет Мыңбаевқа арналған тақта 2007 жылы ашылды. Соғыстан кейін ол Орталық Қазақстанның геология қызметінде еңбек етті. Координаттар үйді көрсетеді.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Лобода көшесі, 22",
       "source": "Н. В. Гоголь атындағы облыстық кітапхана (тарихы, мекенжайы мен фотосуреті сілтемеде). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-ekspozitsiya-vov",
@@ -4522,7 +4854,8 @@
       "description": "Облыстық тарихи-өлкетану музейінде Ұлы Отан соғысына арналған экспозиция бар. Жаңартылған залдағы теміржол вагоны майданға тасымалды, ал блиндаждың үлгісі соғыс кезіндегі тұрмысты таныстырады. Картада музей ғимараты көрсетілген.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Саттар Ерубаев көшесі, 38, облыстық тарихи-өлкетану музейі",
       "source": "Қарағанды облысының әкімдігі (экспозицияның сипаттамасы мен фотосуреті); Яндекс Карталар (ғимарат). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-shkolnyy-muzey-abdirova",
@@ -4553,7 +4886,8 @@
       "description": "Нүркен Әбдіров атындағы мектепте ұшқыш, Кеңес Одағының Батырының өмірі мен майдан жолына арналған музей бар. Картада мектеп ғимараты көрсетілген. Барар алдында музейге кіру мүмкіндігін мектептен нақтылаңыз.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Әлімхан Ермеков көшесі, 9/1, Нүркен Әбдіров атындағы мектеп",
       "source": "«Караганда Онлайн» (репортаж); мектеп паспорты; Яндекс Карталар (ғимарат). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-shkolnyy-muzey-mamraeva",
@@ -4588,7 +4922,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.inform.kz/ru/muzey-imeni-martbeka-mamraeva-otkryli-v-karagande_a3624260",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "karaganda-shkolnyy-muzey-nurzhanova",
@@ -4619,7 +4954,10 @@
       "description": "Гимназия экспозициясы Кеңес Одағының Батыры Қазыбек Нұржановқа арналған. Картада № 9 гимназия көрсетілген: гимназия паспортындағы және картадағы шағынаудан нөмірлері әртүрлі. Барар алдында музейге кіру мүмкіндігін гимназиядан нақтылаңыз.",
       "address": "ҚР, Қарағанды облысы, Қарағанды қаласы, Қазыбек Нұржанов атындағы гимназия (№ 9), 27-ғимарат",
       "source": "Қарағанды қаласының білім бөлімі (музей); гимназияның мекенжайы; Яндекс Карталар (ғимарат)."
-    }
+    },
+    "clarifications": [
+      "address"
+    ]
   },
   {
     "id": "karaganda-shkolnyy-muzey-momyshuly",
@@ -4654,7 +4992,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://kargoo.kz/content/view/72/321328421",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "semey-memorial-kozhkombinata",
@@ -4685,7 +5024,8 @@
       "description": "Мемориал 1975 жылы Азамат соғысы мен Ұлы Отан соғысында қаза тапқан тері-мех комбинаты жұмысшыларының құрметіне ашылды.",
       "address": "ҚР, Абай облысы, Семей қаласы, Қаныш Сәтбаев көшесі, 164",
       "source": "Ruhaniatalemi.kz мәдени порталы, Visit Abay және Яндекс Карталар."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "semey-memorial-pozharnym",
@@ -4721,7 +5061,11 @@
       "photoAuthor": "Kairat Cher",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Fire_fighters_panno._Semey_-_panoramio.jpg",
       "photoPermission": "CC BY 3.0; өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "semey-topol-vypusknikov-1941",
@@ -4756,7 +5100,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://tengrinews.kz/kazakhstan_news/derevo-pamyatnik-dramatichnoy-istoriey-rastsvetaet-semee-498423/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "semey-doska-imantaevu",
@@ -4791,7 +5138,8 @@
       "photoAuthor": "Семей қаласы әкімінің баспасөз қызметі",
       "photoSource": "https://el.kz/ru/v-semee-ustanovili-pamyatnuyu-dosku-veteranu-voyny-i-obschestvennomu-deyatelyu-uali-imantaevu_400023414/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "semey-evakogospital-3593",
@@ -4822,7 +5170,8 @@
       "description": "Бұрынғы қыздар гимназиясының ғимаратында Ұлы Отан соғысы жылдарында № 3593 эвакуациялық госпиталі жұмыс істеді. Соғыстан кейін мұнда зооветеринария институты орналасты. Барар алдында ғимаратқа кіру мүмкіндігін нақтылаңыз.",
       "address": "ҚР, Абай облысы, Семей қаласы, Тельман Уранхаев көшесі, 13",
       "source": "ҚазАқпарат, Абай облысының әкімдігі және OpenStreetMap. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "semey-zal-semeichane-v-vov",
@@ -4853,7 +5202,8 @@
       "description": "Зал 1985 жылы ардагерлердің бастамасымен ашылды. Облыстық тарихи-өлкетану музейінің экспозициясында семейліктердің майдандағы және тылдағы өмірі туралы хаттар, құжаттар мен жәдігерлер қойылған.",
       "address": "ҚР, Абай облысы, Семей қаласы, Бауыржан Момышұлы көшесі, 43, қалалық Мәдениет сарайы",
       "source": "Облыстық тарихи-өлкетану музейі және Яндекс Карталар."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "semey-muzey-mametovoy",
@@ -4883,7 +5233,8 @@
       "description": "Медицина университетіндегі музей 1982 жылғы 10 ақпанда ашылды. Құжаттар, хаттар мен фотосуреттер Мәншүк Мәметова және ол қызмет еткен 100-атқыштар бригадасы туралы баяндайды.",
       "address": "ҚР, Абай облысы, Семей қаласы, Абай көшесі, 103, Семей медицина университеті",
       "source": "Семей медицина университеті және Яндекс Карталар. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "semey-muzey-vostok-otkrytyy",
@@ -4919,7 +5270,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.arnapress.kz/zhkh/237305-voennyy-muzey-pod-otkrytym-nebom-blagoustroyat-v-semee",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "semey-shkolnyy-muzey-30",
@@ -4950,7 +5302,10 @@
       "description": "Мектеп музейі Ұлы Отан соғысының тарихына қатысты материалдар мен жергілікті тұрғындардың естеліктерін жинаған. Барар алдында музейге кіру мүмкіндігін мектептен нақтылаңыз.",
       "address": "ҚР, Абай облысы, Семей қаласы, Лұқпан Өтепбаев көшесі, 37А",
       "source": "«Инфоурок» сайтындағы мектеп музейі туралы мақала, № 30 мектептің сайты және Яндекс Карталар."
-    }
+    },
+    "clarifications": [
+      "display"
+    ]
   },
   {
     "id": "ust-kamenogorsk-byust-kaysenovu",
@@ -4985,7 +5340,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://oskemen.info/3564-pamyatnik-kasymu-kajsenovu-v-ust-kamenogorske.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ust-kamenogorsk-byust-dzhalilyu",
@@ -5016,7 +5372,8 @@
       "description": "Қола бюст 2015 жылы ашылды. Ол антифашистік астыртын қозғалысқа қатысқан татар ақыны, Кеңес Одағының Батыры Мұса Жәлилге арналған.",
       "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Протозанов пен Қайсенов көшелерінің қиылысы",
       "source": "А. С. Пушкин атындағы облыстық кітапхана; Дүниежүзілік татар конгресі; Яндекс Карталар. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ust-kamenogorsk-pamyatnik-nurmagambetovu",
@@ -5051,7 +5408,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://visiteast.kz/kz/turistu/chto-posmotret/istoriya-i-kultura/eskertk%D1%96shter/pamyatnik-s.nurmagambetovu.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "ust-kamenogorsk-doska-koychubaevu",
@@ -5081,7 +5441,8 @@
       "description": "Тақта 2018 жылғы 6 мамырда Садық Қойшыбаев тұрған үйдің қасбетінде ашылды. Ол Ұлы Отан соғысы жылдарында Мәскеу түбіндегі шайқастарға қатысты. Картада ғимарат көрсетілген.",
       "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Қасым Қайсенов көшесі, 12",
       "source": "YK-news.kz репортажы; Яндекс Карталар."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ust-kamenogorsk-doska-tokhtarovu",
@@ -5116,7 +5477,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://oskemen.info/3581-memorialnaya-doska-ttoxtarovu.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ust-kamenogorsk-mural-momyshuly",
@@ -5147,7 +5509,8 @@
       "description": "Мурал 2025 жылғы 8 мамырда Жеңістің 80 жылдығына орай ашылды. Ол Мәскеуді қорғауға қатысқан Кеңес Одағының Батыры Бауыржан Момышұлына арналған. Картада ғимарат көрсетілген.",
       "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Қабанбай батыр көшесі, 136",
       "source": "А. С. Пушкин атындағы облыстық кітапхана; YK.KZ; Яндекс Карталар. Ашық дереккөздегі фото: 2-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ust-kamenogorsk-mural-moldagulovoy",
@@ -5182,7 +5545,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://tengrinews.kz/kazakhstan_news/v-ust-kamenogorske-poyavilsya-mural-alii-moldagulovoy-584149/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ust-kamenogorsk-mural-rakhimovu",
@@ -5218,7 +5582,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://azattyq-ruhy.kz/news/72015-shko-da-uos-zh-ne-iio-ardageri-ku-rmat-rakhimovtyn-ku-rmetine-mural-salyndy",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ust-kamenogorsk-zdanie-voennogo-gospitalya",
@@ -5253,7 +5618,10 @@
       "source": "Шығыс Қазақстан облыстық музей-қорығы; Visit East Qazaqstan; Яндекс Карталар. Фото: Bok, Wikimedia Commons, CC BY-SA 4.0. Өлшемі кішірейтіліп, пішімі WebP болып өзгертілді.",
       "photoSource": "Wikimedia Commons, 2024 жылғы 2 қазан.",
       "photoPermission": "CC BY-SA 4.0. Өлшемі кішірейтіліп, пішімі WebP болып өзгертілді."
-    }
+    },
+    "clarifications": [
+      "hospital"
+    ]
   },
   {
     "id": "ust-kamenogorsk-pavilon-pobedy",
@@ -5285,7 +5653,8 @@
       "description": "Сол жағалау кешенінің павильоны Шығыс Қазақстанның майдангерлеріне арналған. 2025 жылы жаңартылған экспозицияда соғысқа қатысушылардың наградалары, құжаттары, фотосуреттері және жеке заттары қойылған.",
       "address": "ҚР, Шығыс Қазақстан облысы, Өскемен қаласы, Қаныш Сәтбаев даңғылы, 79А, Сол жағалау кешені",
       "source": "Шығыс Қазақстан облыстық музей-қорығы; Kazakhstan.travel; OpenStreetMap."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-voinam-vov",
@@ -5315,7 +5684,8 @@
       "description": "Ескерткіш 1995 жылы Ұлы Отан соғысына қатысқан ақмолалық жауынгерлердің құрметіне ашылды.",
       "address": "ҚР, Астана қаласы, Жеңіс пен Бөгенбай батыр даңғылдарының қиылысы",
       "source": "Астана қаласының Біріккен музейлер дирекциясы; Яндекс Карталар. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-koktal-memorial-sovkhoza-kirova",
@@ -5351,7 +5721,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://newtimes.kz/eksklyuziv/183469-ukromnoe-mesto-dlia-semeinoi-zhizni-v-odnom-kilometre-ot-trassy-vedushchei-iz-astany",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-pamyatnik-frontovikam-gospitali-akmolinska",
@@ -5386,7 +5757,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pamyatniki.astanamuseums.kz/objects/pamyatnik-voinam-frontovikam-umershim-ot-ran-v-gospitalyah-g",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "astana-memorial-77-letiya-pobedy",
@@ -5421,7 +5795,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pamyatniki.astanamuseums.kz/objects/memorialnyy-kompleks-v-chest-77-letiya-pobedy-i-v-pamyat-o-k",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-memorial-moldagulovoy",
@@ -5455,7 +5830,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pamyatniki.astanamuseums.kz/objects/memorialnyy-kompleks-alie-moldagulovoy",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-pamyatnik-mametovoy",
@@ -5489,7 +5865,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pamyatniki.astanamuseums.kz/objects/pamyatnik-manshuk-mametovoy",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-pamyatnik-momyshuly",
@@ -5523,7 +5900,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pamyatniki.astanamuseums.kz/objects/pamyatnik-bauyrzhanu-momyshuly",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-pamyatnik-panfilovu",
@@ -5553,7 +5931,8 @@
       "description": "Генерал-майор Иван Панфиловқа арналған ескерткіш 2015 жылғы 7 мамырда Жеңістің 70 жылдығына орай ашылды. Жанындағы мемориалдық алаңда 28 панфиловшының есімі жазылған тақталар орнатылған.",
       "address": "ҚР, Астана қаласы, «Жерұйық» саябағы, Бауыржан Момышұлы даңғылы",
       "source": "Астана қаласының Біріккен музейлер дирекциясы; Яндекс Карталар. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-pamyatnik-koshkarbaevu",
@@ -5587,7 +5966,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pamyatniki.astanamuseums.kz/objects/pamyatnik-rahymzhanu-koshkarbaevu",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-pamyatnik-begeldinovu",
@@ -5622,7 +6002,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://pamyatniki.astanamuseums.kz/objects/pamyatnik-talgatu-begeldinovu",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-doska-shamshanovu",
@@ -5656,7 +6037,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/org/astana/press/news/details/988374?lang=ru",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-doska-butenko",
@@ -5687,7 +6069,8 @@
       "description": "Тақта 2025 жылғы 11 қарашада майдангер, қалалық Ардагерлер кеңесінің тұңғыш төрағасы Михаил Бутенко тұрған үйге орнатылды. Картада ғимарат көрсетілген.",
       "address": "ҚР, Астана қаласы, Әзірбайжан Мәмбетов көшесі, 5",
       "source": "Астана қалалық Ардагерлер кеңесі; Яндекс Карталар."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-doska-koshkarbaevu-shkola-44",
@@ -5723,7 +6106,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://informburo.kz/novosti/imya-geroya-vov-raximzana-koskarbaeva-prisvoili-skole-v-astane",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-mural-moldagulovoy",
@@ -5754,7 +6138,8 @@
       "description": "Әлия Молдағұловаға арналған мурал 2022 жылы тұрғын үйдің қасбетіне салынды. Сурет көшеден көрінеді. Картада ғимарат көрсетілген.",
       "address": "ҚР, Астана қаласы, Желтоқсан көшесі, 27",
       "source": "Астана қаласының әкімдігі; BAQ.KZ; Яндекс Карталар. Ашық дереккөздегі фото: 2-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-mural-momyshuly",
@@ -5789,7 +6174,8 @@
       "photoAuthor": "Нұрай Капен (MNU Newsroom)",
       "photoSource": "https://newsroom.mnu.kz/muraly/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-voenno-istoricheskiy-muzey-vs-rk",
@@ -5825,7 +6211,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://visitastana.kz/ru/about-city/what-to-see/voenno-istoricheskiy-muzey-vooruzhennykh-sil-respubliki-kazakhstan/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "astana-muzey-nurmagambetova",
@@ -5856,7 +6243,8 @@
       "description": "Әскери колледж жанындағы музей майдангер, Кеңес Одағының Батыры әрі тәуелсіз Қазақстанның тұңғыш қорғаныс министрі Сағадат Нұрмағамбетовке арналған. Музейге ұйымдастырылған экскурсиямен барады; келу мүмкіндігін колледжден нақтылаңыз.",
       "address": "ҚР, Астана қаласы, әскери колледж, Қорғалжын тасжолы, 16/1",
       "source": "Сағадат Нұрмағамбетов атындағы әскери колледж; DKNews; Яндекс Карталар."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kyzylorda-byust-ilyasova",
@@ -5890,7 +6278,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/memleket/entities/kyzylorda-kzo/press/news/details/119098",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "kyzylorda-doska-ilyasovu",
@@ -5925,7 +6316,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://qorda.kz/news/811-yzylorda-batyr-esm-lytaldy.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kyzylorda-byust-kizatova",
@@ -5956,7 +6348,8 @@
       "description": "Кеңес Одағының Батыры Жәлел Қизатовтың бюсті оның есімі берілген №23 мектеп-лицейдің алдына орнатылған. Мемлекеттік тізімде ескерткіш 2005 жылмен белгіленген.",
       "address": "ҚР, Қызылорда облысы, Қызылорда қаласы, Әбілқайыр хан көшесі, 36А, №23 мектеп-лицей",
       "source": "Ескерткіштердің мемлекеттік тізімі; облыс әкімдігі (фоторепортаж). Ашық дереккөздегі фото: 3-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kyzylorda-byust-moldagulovoy-112",
@@ -5987,7 +6380,10 @@
       "description": "Кеңес Одағының Батыры Әлия Молдағұлованың мәрмәр бюсті 1977 жылғы мамырда №112 мектептің ауласына орнатылды. Картада мектеп аумағы көрсетілген; тұғырдың нақты орны нақтыланбаған.",
       "address": "ҚР, Қызылорда облысы, Қызылорда қаласы, Әлия Молдағұлова көшесі, 7, Н. Ахмадеева атындағы №112 мектеп",
       "source": "Kyzylorda News; облыс әкімдігі; Яндекс Карталар. Ашық дереккөздегі фото: 1-дереккөзді қараңыз (Айжан Жарманова, Kyzylorda News)."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "kyzylorda-byust-moldagulovoy-173",
@@ -6018,7 +6414,10 @@
       "description": "Қаланың бас жоспарында №173 мектептің ауласындағы Әлия Молдағұлованың бюсті 1997 жылмен белгіленген. Бұл №112 мектептегі бюстен бөлек ескерткіш. Координаттар мектеп аумағын көрсетеді.",
       "address": "ҚР, Қызылорда облысы, Қызылорда қаласы, М. Көкенов көшесі, 2Б, №173 мектеп",
       "source": "Қызылорданың бас жоспары, 8-бөлім; қала әкімдігі; Яндекс Карталар."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "kyzylorda-byust-mametovoy",
@@ -6050,7 +6449,8 @@
       "description": "Кеңес Одағының Батыры Мәншүк Мәметованың бюсті 1978 жылы педагогикалық колледждің ауласына орнатылды. Сол колледжде батырға арналған музей бар.",
       "address": "ҚР, Қызылорда облысы, Қызылорда қаласы, Қорқыт Ата көшесі, 9, педагогикалық колледждің ауласы",
       "source": "Kyzylorda News; педагогикалық колледж; © OpenStreetMap қатысушылары. Ашық дереккөздегі фото: 4-дереккөзді қараңыз (Айжан Жарманова, Kyzylorda News)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kyzylorda-muzey-mametovoy",
@@ -6085,7 +6485,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://kyzylorda-news.kz/ru/obrazovanie/kyzylordinskij-pedagogicheskij-vysshij-kolledzh-imeni-manshuk-mametovoj-19-04-2023",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kyzylorda-byust-kalieva",
@@ -6117,7 +6518,10 @@
       "description": "Майдангер Ыдырыс Қалиевтің бюсті 2020 жылы соғыстан кейін өзі басқарған қалалық атқару комитетінің бұрынғы ғимараты алдына орнатылды. Картада тұғыр емес, қиылыс көрсетілген.",
       "address": "ҚР, Қызылорда облысы, Қызылорда қаласы, Желтоқсан және Асқар Тоқмағамбетов көшелерінің қиылысы",
       "source": "Қала әкімдігі (репортаж); «Кызылординские вести»; бас жоспар; © OpenStreetMap қатысушылары. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "kyzylorda-byust-karakozova",
@@ -6148,7 +6552,10 @@
       "description": "Соғыс ардагері Көмекбай Қаракөзовтің бюсті 2017 жылы №235 мектепке оның есімі берілген кезде ашылды. Картадағы белгі мектеп аумағын көрсетеді.",
       "address": "ҚР, Қызылорда облысы, Қызылорда қаласы, Ғани Мұратбаев көшесі, 47, №235 мектеп-гимназия",
       "source": "«Сыр бойы» (ашылу салтанаты туралы репортаж); мектеп сайты; Яндекс Карталар."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "kyzylorda-pamyatnik-baglanovoy",
@@ -6184,7 +6591,8 @@
       "photoAuthor": "JialiangGao",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Roza_Baglanova_Statue_Kyzylorda_Kazakhstan.jpg",
       "photoPermission": "CC BY-SA 4.0; өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kyzylorda-zal-podvig-i-slava",
@@ -6220,7 +6628,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://kzo-musei.kz/%D0%B5%D1%80%D0%BB%D1%96%D0%BA-%D0%B6%D3%99%D0%BD%D0%B5-%D0%B4%D0%B0%D2%A3%D2%9B-%D0%B7%D0%B0%D0%BB%D1%8B-1941-1945-%D0%B6%D0%B6/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "kyzylorda-kabinet-voinskoy-slavy-6",
@@ -6251,7 +6660,8 @@
       "description": "Әскери даңқ кабинеті 2023 жылы Мұхамедғали Сужиков атындағы мектепте ашылды. Экспозицияда, соның ішінде, майдангер, Кеңес Одағының Батыры Георгий Ковтунов туралы материалдар бар. Бару тәртібін мектептен нақтылаңыз.",
       "address": "ҚР, Қызылорда облысы, Қызылорда қаласы, Орынбай Жаңәділов көшесі, 15, №6 мектеп",
       "source": "Қорғаныс министрлігі (фоторепортаж); мектеп сайты; Яндекс Карталар. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "turkestan-byust-usenova",
@@ -6283,7 +6693,11 @@
       "description": "Абдолла Үсенов соғысқа дейін Түркістан станциясының вагон депосында слесарь болып жұмыс істеді. 1944 жылы оған қаза тапқаннан кейін Кеңес Одағының Батыры атағы берілді. Бюст депо гүлзарында тұр. Картада тұғырдың нақты орны емес, депо аумағы көрсетілген.",
       "address": "ҚР, Түркістан облысы, Түркістан қаласы, локомотив депосының гүлзары, Абылай хан көшесі, 9Б",
       "source": "ҚазАқпарат; теміржолшылардың салалық кәсіподағы (бюстің фотосуреті, 22-б.); «Қазақстан теміржолшысы»; © OpenStreetMap қатысушылары. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "turkestan-byust-bayzhanova",
@@ -6315,7 +6729,11 @@
       "description": "Сырлыбек Байжанов Ұлы Отан соғысына қатысты. Әскерден оралғаннан кейін Түркістан станциясының паровоз депосы бастығының орынбасары болып жұмыс істеді. Бюст депо гүлзарында Абдолла Үсеновтің бюстімен қатар тұр. Картада депо аумағы көрсетілген.",
       "address": "ҚР, Түркістан облысы, Түркістан қаласы, локомотив депосының гүлзары, Абылай хан көшесі, 9Б",
       "source": "Теміржолшылардың салалық кәсіподағы (бюстің фотосуреті, 22-б.); «Қазақстан теміржолшысы»; «Знание.Вики» энциклопедиясы; © OpenStreetMap қатысушылары. Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "turkestan-monument-pavshim-depo",
@@ -6347,7 +6765,11 @@
       "description": "Ескерткіш локомотив депосының гүлзарындағы ашық аспан астындағы экспозицияда орналасқан. Бұл қалалық «Даңқ» мемориалына кірмейтін жеке ескерткіш. Орнатылған күні нақтыланбаған. Картада депо аумағы көрсетілген.",
       "address": "ҚР, Түркістан облысы, Түркістан қаласы, локомотив депосының гүлзары, Абылай хан көшесі, 9Б",
       "source": "«Қазақстан теміржолшысы»; теміржолшылардың салалық кәсіподағы; © OpenStreetMap қатысушылары."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "turkestan-muzey-depo",
@@ -6381,7 +6803,11 @@
       "description": "Музейдің құрылуына Нұрлан Сыздықов атсалысты. Мұнда ұжым тарихына қатысты құжаттар мен фотосуреттер сақталған, ал гүлзарда ашық аспан астындағы экспозиция орналасқан. Картада депо аумағы көрсетілген. Келу тәртібін музейден нақтылаған жөн.",
       "address": "ҚР, Түркістан облысы, Түркістан қаласы, локомотив депосы, Абылай хан көшесі, 9Б",
       "source": "«Қазақстан теміржолшысы» (тарихы, мекенжайы және фотосуреті); теміржолшылардың салалық кәсіподағы; © OpenStreetMap қатысушылары. Ашық дереккөздегі фото: 6-дереккөзді қараңыз (ашық аспан астындағы музей, 21-бет)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "display"
+    ]
   },
   {
     "id": "turkestan-muzey-momyshuly-school-22",
@@ -6412,7 +6838,8 @@
       "description": "№22 мектепте Бауыржан Момышұлының туғанына 115 жыл толуына орай оның өмірі мен мұрасына арналған музей ашылды. Сонымен бірге тақырыптық оқу кабинеті жабдықталды. Картада мектеп ғимараты көрсетілген. Келу тәртібін мектеп әкімшілігінен нақтылаңыз.",
       "address": "ҚР, Түркістан облысы, Түркістан қаласы, №22 мектеп, Ортақ көшесі, 39",
       "source": "Jalyn Aqparat (ашылу салтанаты туралы репортаж); Түркістан қаласының әкімдігі; Яндекс Карталар."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "shymkent-dank",
@@ -6448,7 +6875,8 @@
       "photoAuthor": "Adam Harangozó",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Memorial_in_Abay_Park.jpg",
       "photoPermission": "CC BY-SA 4.0; өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "shymkent-karta-geroev",
@@ -6484,7 +6912,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://yujanka.kz/karta-geroev-privedena-v-poryadok-i-uzhe-vstrechaet-gostej/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "shymkent-momyshuly-monument",
@@ -6519,7 +6950,8 @@
       "photoAuthor": "Rassim",
       "photoSource": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%91%D0%B0%D1%83%D1%8B%D1%80%D0%B6%D0%B0%D0%BD%D1%83_%D0%9C%D0%BE%D0%BC%D1%8B%D1%88%D1%83%D0%BB%D1%8B_(%D0%B3._%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82).jpg",
       "photoPermission": "CC BY-SA 4.0; өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "shymkent-momyshuly-mvd-bust",
@@ -6549,7 +6981,11 @@
       "description": "Бауыржан Момышұлының қола бюстін 1996 жылы мүсіншілер Н. Рүстемов пен Д. Әлдеков жасаған. Картадағы нүкте шамамен қойылған: оқу орталығының ғимараты көрсетілген. Бюстке еркін кіру мүмкіндігі расталмаған.",
       "address": "ҚР, Шымкент қаласы, Тұрар Рысқұлов көшесі, 1/5",
       "source": "Open Kazakhstan (тарихы); Яндекс Карталар (мекенжайы)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "access"
+    ]
   },
   {
     "id": "shymkent-momyshuly-school-44-bust",
@@ -6579,7 +7015,11 @@
       "description": "Бауыржан Момышұлының жеке бюсті №44 мектептің ауласына орнатылған. Картада тұғырдың орны емес, мектеп аумағы шамамен көрсетілген.",
       "address": "ҚР, Шымкент қаласы, Сапарбаев көшесі, 206/11",
       "source": "Open Kazakhstan (сипаттамасы); Яндекс Карталар (мекенжайы)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "shymkent-momyshuly-school-7-plaque",
@@ -6609,7 +7049,8 @@
       "description": "Мемориалдық тақта 1990 жылы №7 мектепте орнатылды. Бауыржан Момышұлы осы оқу орнында оқыған, алайда мектеп қазіргі ғимаратқа 1962 жылы көшкен. Координаттар мектеп ғимаратын көрсетеді.",
       "address": "ҚР, Шымкент қаласы, Республика даңғылы, 3",
       "source": "Open Kazakhstan (тарихы); Яндекс Карталар (мекенжайы)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "shymkent-rakhymov-zhenis",
@@ -6640,7 +7081,8 @@
       "description": "Генерал-майор, Кеңес Одағының Батыры Сабыр Рахымовқа арналған ескерткіш 2012 жылы «Жеңіс» саябағының кіреберісінде ашылды. Бұл әскери колледж аумағындағы ескерткіштен бөлек нысан.",
       "address": "ҚР, Шымкент қаласы, «Жеңіс» саябағы, Тәуке хан даңғылы жағындағы кіреберіс",
       "source": "ҚазАқпарат пен OTYRAR (ашылуы мен фотосы). Ашық дереккөздегі фото: 3-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "shymkent-rakhymov-military-college",
@@ -6675,7 +7117,12 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/memleket/entities/mod/press/news/details/938061?lang=ru",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation",
+      "access"
+    ]
   },
   {
     "id": "shymkent-moldagulova-bust",
@@ -6710,7 +7157,10 @@
       "photoAuthor": "Otyrar.kz (фото дереккөзі)",
       "photoSource": "https://www.nur.kz/society/1988716-pochernevshiy-byust-alii-moldagulovoy-napugal-zhiteley-shymkenta/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "shymkent-lead-workers-stele",
@@ -6740,7 +7190,10 @@
       "description": "Соғыста қаза тапқан Шымкент қорғасын зауыты жұмысшыларының есімдері жазылған стела 2019 жылы №5 мектептің кіреберісінде ашылды. Ол зауыттағы бүлінген мемориалдың орнына қойылды. Мектеп жанындағы нүкте шамамен көрсетілген.",
       "address": "ҚР, Шымкент қаласы, Молда Мұса атындағы №5 мектеп, Ломоносов көшесі, 5",
       "source": "OTYRAR (ашылуы мен фотосы); 2ГИС (мекенжайы)."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "shymkent-school-4-memorial-sign",
@@ -6771,7 +7224,10 @@
       "description": "Ескерткіш белгі Ұлы Отан соғысында қаза тапқан №4 мектеп оқушыларына арналған. Белгіде 1941–1945 жылдар көрсетілген. Белгінің орнатылған жылы нақтыланбаған.",
       "address": "ҚР, Шымкент қаласы, Шәмші Қалдаяқов көшесі, 37",
       "source": "© OpenStreetMap қатысушылары (белгі мен координаттар); Яндекс Панорамалар; gov.kz (мектеп мекенжайы)."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "shymkent-chuguev-school-hospital-site",
@@ -6802,7 +7258,10 @@
       "description": "Қазіргі №17 мектептің орнында соғыс жылдары эвакуацияланған Чугуев ұшқыштар мектебі орналасқан. Дереккөздерде әскери госпиталь да аталады. Картада соғыс кезінен сақталған ғимарат емес, тарихи орын көрсетілген.",
       "address": "ҚР, Шымкент қаласы, №17 мектеп аумағы, Володарский көшесі, 15",
       "source": "OTYRAR; «Казахстанская правда» (тарихы); Яндекс Карталар (мекенжайы)."
-    }
+    },
+    "clarifications": [
+      "hospital"
+    ]
   },
   {
     "id": "shymkent-erlik-museum",
@@ -6833,7 +7292,8 @@
       "description": "Музей 2012 жылы ашылды. Экспозиция жерлестердің Ұлы Отан соғысына қатысуы мен тыл еңбеккерлерінің қосқан үлесі туралы баяндайды. Музей «Жеңіс» саябағында орналасқан.",
       "address": "ҚР, Шымкент қаласы, Тәуке хан даңғылы, «Жеңіс» саябағы",
       "source": "Шымкент музей кешені; e-Museum; Visit Shymkent (фото). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "taraz-sukhambaev",
@@ -6869,7 +7329,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.inform.kz/ru/pamyat-geroya-vov-agadila-suhambaeva-pochtili-v-taraze_a3961186",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "taraz-suleymenov",
@@ -6901,7 +7362,8 @@
       "description": "Майдангер Ыбырайым Сүлейменовке арналған гранит ескерткіш 2015 жылы орнатылды. 2022 жылы Сүлейменовке қайтыс болғаннан кейін «Халық қаһарманы» атағы берілді. Тараздағы көше мен мектепке оның есімі берілген.",
       "address": "ҚР, Жамбыл облысы, Тараз қаласы, Бөлтірік шешен көшесі",
       "source": "«Казахстанская правда»; Тараз қаласының орталықтандырылған кітапхана жүйесі; Яндекс Карталар. Ашық дереккөздегі фото: 4-дереккөзді қараңыз (Алексей Поляков, Kazinform)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "taraz-momyshuly-gymnasium-45-bust",
@@ -6931,7 +7393,10 @@
       "description": "Бауыржан Момышұлының 1990 жылы орнатылған бюсті оның есімі берілген №45 қазақ классикалық гимназиясының ауласында орналасқан. Бұл «Ерлік» кешеніндегі ескерткіштен бөлек нысан. Координаттар мемлекеттік тізім бойынша шамамен берілді.",
       "address": "ҚР, Жамбыл облысы, Тараз қаласы, Самал шағын ауданы, 3Б, №45 гимназия",
       "source": "Жамбыл облысы ескерткіштерінің мемлекеттік тізімі, №718; №45 гимназия."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "taraz-sakhzavod-alley-of-glory",
@@ -6962,7 +7427,11 @@
       "description": "Аллея шамамен 1970 жылы Ұлы Отан соғысы ардагерлерінің құрметіне салынды. Оны абаттандыру жұмыстары 2020 жылы басталды. Картада жеке стела емес, Андрей Сорокин көшесіндегі аллеяның орны шамамен көрсетілген. Бұл «Жеңіс» саябағындағы Батырлар аллеясынан бөлек нысан.",
       "address": "ҚР, Жамбыл облысы, Тараз қаласы, Қант зауыты тұрғын алабы, Андрей Сорокин көшесі",
       "source": "ҚазАқпарат (тарихы); Қазақстан халқы Ассамблеясы; Яндекс Карталар (фото мен координаттар). Ашық дереккөздегі фото: 1-дереккөзді қараңыз (аллеяны абаттандыру фотосуреті)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "taraz-karasu-war-burial",
@@ -6997,7 +7466,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://ec-sport.kz/?p=35694",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "taraz-semenyuk-plaque",
@@ -7028,7 +7500,11 @@
       "description": "Мемлекеттік тізімде әскери ұшқыш Анатолий Семенюкті еске алуға арналған 1967 жылғы мемориалдық тақта көрсетілген. Тізімде №25 мектеп аталады; қазір бұл мекенжайда №24 гимназия бар. Координаттар тізімнен алынды, тақтаның ғимарат маңындағы нақты орны нақтыланбаған.",
       "address": "ҚР, Жамбыл облысы, Тараз қаласы, Байзақ батыр көшесі, 166, қазіргі №24 гимназия",
       "source": "Жамбыл облысы ескерткіштерінің мемлекеттік тізімі, №689; Тараз қаласының әкімдігі; №24 гимназияның тарихы."
-    }
+    },
+    "clarifications": [
+      "location",
+      "address"
+    ]
   },
   {
     "id": "taraz-hall-of-glory",
@@ -7059,7 +7535,8 @@
       "description": "Даңқ залы 2019 жылы ашылды. Жеке музей ғимаратында майданға қатысқан және тылда еңбек еткен жамбылдықтар туралы материалдар мен Бауыржан Момышұлына арналған экспозиция қойылған.",
       "address": "ҚР, Жамбыл облысы, Тараз қаласы, Бауыржан Момышұлы атындағы «Жеңіс» саябағы, Ілияс Жансүгіров көшесі",
       "source": "Жамбыл облысының әкімдігі; Qazaqstan телеарнасы (ашылуы); Яндекс Карталар (фото мен координаттар). Ашық дереккөздегі фото: 2-дереккөзді қараңыз (Qazaqstan телеарнасы репортажының кадры)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "taraz-talas-dam",
@@ -7089,7 +7566,10 @@
       "description": "1942 жылы салынған Талас бөгеті — соғыс кезіндегі суару құрылысы. Құрылысқа көршілес аудандардың ұжымшар еңбеккерлері қатысты. Бұл ескерткіш емес, тыл еңбегінің тарихи орны. Координаттар мемлекеттік тізім бойынша шамамен берілген.",
       "address": "ҚР, Жамбыл облысы, Тараз қаласы, Талас өзені, өзен мен теміржол қиылысына жақын",
       "source": "Жамбыл облысы ескерткіштерінің мемлекеттік тізімі, №686; «Никольский коммунар» газеті, 1942 жыл."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "almaty-memorial-of-glory",
@@ -7125,7 +7605,8 @@
       "photoAuthor": "Ken and Nyetta",
       "photoSource": "https://commons.wikimedia.org/wiki/File:WWII_Monument_Feat,_Almaty.jpg",
       "photoPermission": "CC BY 2.0; өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-panfilov-bust",
@@ -7161,7 +7642,8 @@
       "photoAuthor": "Mheidegger",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Pamyatnik_Panfilovu.JPG",
       "photoPermission": "Public domain; өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-momyshuly-monument",
@@ -7197,7 +7679,8 @@
       "photoAuthor": "Yakov Fedorov",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Momyshuly_Monument_in_Almaty.jpg",
       "photoPermission": "CC BY-SA 3.0; өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-moldagulova-mametova-monument",
@@ -7228,7 +7711,8 @@
       "description": "Кеңес Одағының Батырлары Әлия Молдағұлова мен Мәншүк Мәметоваға арналған ескерткіш 1997 жылы ашылды. Екі батырдың мүсіні ортақ тұғырға қойылған. Картада мүсіндік композиция бір нүктемен көрсетілген.",
       "address": "ҚР, Алматы қаласы, Төле би көшесі, Астана алаңына қарсы мемориалдық сквер",
       "source": "Алматының мемлекеттік тізімі, №73; Яндекс Карталар (фото мен координаттар). Ашық дереккөздегі фото: 3-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-military-glory-museum",
@@ -7259,7 +7743,8 @@
       "description": "Армия үйіндегі музейде Ұлы Отан соғысы, соның ішінде Панфилов дивизиясы туралы экспозиция бар. 2025 жылы Армия үйінің аумағында ашық аспан астындағы көрме алаңы ашылды. Картада музей ғимараты көрсетілген.",
       "address": "ҚР, Алматы қаласы, Армия үйі, Зенков көшесі, 24",
       "source": "Алматы қаласының әкімдігі; ҚР Қорғаныс министрлігі; Яндекс Карталар."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-central-cemetery-war-burial",
@@ -7290,7 +7775,10 @@
       "description": "Орталық зиратта Алматының эвакуациялық госпитальдерінде жарақаттан қайтыс болған жауынгерлер жерленген. Олардың есімі мемориалдық тақталар мен обелиск арқылы ұлықталған. Картада жеке қабір емес, мемориалдық учаске шамамен көрсетілген.",
       "address": "ҚР, Алматы қаласы, Орталық зират, Райымбек даңғылы, 235",
       "source": "Алматының мемлекеттік тізімі, №110; Informburo.kz (фото мен репортаж); Яндекс Карталар."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "almaty-airport-glory-memorial",
@@ -7325,7 +7813,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://wildticketasia.com/ru/2026-monument-of-eternal-glory-to-the-soldiers-who-died-in-the-great-patriotic-war.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "almaty-panfilov-school-54-hospital",
@@ -7358,7 +7849,8 @@
       "description": "1941 жылы мектеп ғимаратында жаралыларға арналған эвакуациялық госпиталь орналасты. 1942 жылы мектепке генерал Иван Панфиловтың есімі берілді. Картада тарихи мектеп ғимараты көрсетілген.",
       "address": "ҚР, Алматы қаласы, Жібек Жолы даңғылы, 73, И. В. Панфилов атындағы №54 мектеп-лицей",
       "source": "ҚазАқпарат (тарихы мен фотосы); №54 мектеп; Яндекс Карталар. Ғимарат фотосы (2019): Владимир Мазур (Мазур Владимир), Wikimedia Commons, CC BY-SA 4.0 ашық лицензиясы. Түпнұсқа: 4-дереккөз; лицензия: 5-дереккөз. Фото кішірейтіліп, WebP форматында сақталды."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-central-united-film-studio",
@@ -7390,7 +7882,8 @@
       "description": "1941–1944 жылдары қазіргі филармония ғимаратында Орталық біріккен киностудия жұмыс істеді. Мұнда көшірілген «Мосфильм» мен «Ленфильм» ұжымдары және алматылық кино мамандары еңбек етті. Ғимарат қасбетіне мемориалдық тақта орнатылған.",
       "address": "ҚР, Алматы қаласы, Шәмші Қалдаяқов көшесі, 35, Жамбыл атындағы филармония",
       "source": "ҚазАқпарат; ҚР Президентінің архиві (e-history.kz); Азаттық Азия (тақта фотосы); Яндекс Карталар. Ашық дереккөздегі фото: 3-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-kaznmu-memory-alley",
@@ -7425,7 +7918,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://news.kaznmu.edu.kz/87795-2/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "almaty-aztm-factory-memorial",
@@ -7456,7 +7952,12 @@
       "description": "Мемориал зауыттың майдангерлері мен тыл еңбеккерлеріне арналған. 2026 жылы зауыт мемориалға гүл қойылғанын хабарлады. Картада ескерткіш емес, зауыт аумағы шамамен көрсетілген. Еркін кіру мүмкіндігі расталмаған.",
       "address": "ҚР, Алматы қаласы, Төле би көшесі, 189, Алматы ауыр машина жасау зауыты",
       "source": "«ААМЖЗ» АҚ (тарихы мен фотосы); Яндекс Карталар (зауыт мекенжайы)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation",
+      "access"
+    ]
   },
   {
     "id": "almaty-momyshuly-gogol-plaque",
@@ -7486,7 +7987,10 @@
       "description": "Тақта 1983 жылы Бауыржан Момышұлы 1979–1982 жылдары тұрған үйге орнатылды. 2026 жылы оны сол ғимараттың көрінетін бүйір қабырғасына көшірді. Картада қиылыс көрсетілген, координаттар шамамен берілген.",
       "address": "ҚР, Алматы қаласы, Қонаев пен Гоголь көшелерінің қиылысы",
       "source": "«Казахстанская правда» (тарихы мен фотосы); Яндекс Карталар (қиылыс). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "almaty-momyshuly-nauryzbay-plaque",
@@ -7516,7 +8020,10 @@
       "description": "Наурызбай батыр көшесіндегі тақта Бауыржан Момышұлына арналған. Ол Қонаев пен Гоголь көшелерінің қиылысындағы тақтадан бөлек. Орнатылған жылы нақтыланбаған.",
       "address": "ҚР, Алматы қаласы, Наурызбай батыр көшесі, 76",
       "source": "«Казахстанская правда» (мекенжайы); © OpenStreetMap қатысушылары (орналасқан жері)."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "almaty-koshkarbaev-dostyk-plaque",
@@ -7547,7 +8054,8 @@
       "description": "2010 жылы тұрғын үйге Ұлы Отан соғысының қатысушысы, «Халық қаһарманы» Рақымжан Қошқарбаевқа арналған мемориалдық тақта орнатылды. Бұл «Алматы» қонақүйіндегі тақтадан бөлек. Координаттар ғимаратты көрсетеді.",
       "address": "ҚР, Алматы қаласы, Достық даңғылы, 42",
       "source": "ҚазАқпарат (ашылуы); әкімдіктің №2/234 қаулысы; Яндекс Карталар."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-koshkarbaev-hotel-plaque",
@@ -7581,7 +8089,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://tengrinews.kz/kazakhstan_news/on-svetilsya-zvezda-memorialnuyu-dosku-rahyimjana-436874/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-begeldinov-plaque",
@@ -7617,7 +8126,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://tengrinews.kz/kazakhstan_news/memorialnuiu-dosku-pamiati-talgata-begeldinova-ustanovili-283824/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-nurmagambetov-plaque",
@@ -7647,7 +8157,10 @@
       "description": "Сағадат Нұрмағамбетов 1975–2013 жылдары тұрған үйге мемориалдық тақта орнатылған. Ол майдангерге, Кеңес Одағының Батырына және тәуелсіз Қазақстанның тұңғыш Қорғаныс министріне арналған.",
       "address": "ҚР, Алматы қаласы, Мұқан Төлебаев көшесі, 156",
       "source": "Almaty.tv (гүл қою рәсімі); 2ГИС (жазу, фото және координаттар)."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "almaty-ultarakov-plaque",
@@ -7682,7 +8195,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://e-history.kz/ru/news/show/50001973",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "almaty-abylgazin-plaque",
@@ -7711,7 +8225,10 @@
       "description": "Тақта Ұлы Отан соғысының ардагері, Алматы телестудиясының тұңғыш директоры Хамза Абылғазинге арналған. Тақтадағы жазуға сәйкес, ол бұл үйде 1968–1980 жылдары тұрған.",
       "address": "ҚР, Алматы қаласы, Мұқан Төлебаев көшесі, 131",
       "source": "2ГИС (жазу, фото және координаттар)."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "almaty-yesengaziev-plaque",
@@ -7742,7 +8259,10 @@
       "description": "Мемориалдық тақта Ұлы Отан соғысының ардагері, милиция полковнигі Оранғали Есенғазиевке арналған. Тақтадағы жазуда оның осы үйде 1974–2016 жылдары тұрғаны көрсетілген. Картада ғимарат белгіленген.",
       "address": "ҚР, Алматы қаласы, Назарбаев даңғылы, 220 / Сәтбаев көшесі, 3",
       "source": "Ашылу туралы репортаж; DomoPhoto (мекенжай мен фото); Яндекс Карталар."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "taldykorgan-aldabergenov-bust",
@@ -7776,7 +8296,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/memleket/entities/zhetysu-oblysy/press/news/details/635900?lang=ru",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "taldykorgan-zhelvakov-plaque",
@@ -7807,7 +8328,10 @@
       "description": "Ескерткіш тақта 2017 жылғы қыркүйекте соғыс жылдарындағы хирург және жергілікті медицина училищесінің негізін қалаушы Николай Желваковтың құрметіне ашылды. Координаттары шамамен берілген: картада тақтаның нақты орны емес, колледж аумағы белгіленген.",
       "address": "Жансүгіров көшесі, 228, Жоғары медицина колледжінің ауласы",
       "source": "Mail.kz (ашылуы); Жоғары медицина колледжі; Яндекс Карталар (колледж аумағы)."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "taldykorgan-gymnasium-12-museum",
@@ -7843,7 +8367,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://vestnik19.kz/news/obshestvo/k-80-letiyu-velikoj-pobedy-muzej-v-taldykorgane-rasskazyvaet-o-geroyah-vojny-18156/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "taldykorgan-military-technical-school-museum",
@@ -7879,7 +8404,11 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.tinfo.kz/news/obshchestvo/medal-geroya-panfilovtsa-budet-khranitsya-v-taldykorganskom-muzee/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location",
+      "access"
+    ]
   },
   {
     "id": "bulaevo-soldat-pobedy",
@@ -7911,7 +8440,10 @@
       "description": "Мемориал 1975 жылы Жеңістің 30 жылдығына орай Ұлы Отан соғысы майдандарында қаза тапқан жерлестердің құрметіне ашылды. Кешен құрамында жауынгер мүсіні және бес бұрышты жұлдыз пішініндегі Мәңгілік алау бар. Координаттар шамамен берілген: ескерткіштің дәл орны емес, орталық алаң белгіленген.",
       "address": "Мағжан Жұмабаев ауданы, Булаев қаласы, орталық алаң, Юбилейная көшесі (шамамен)",
       "source": "Аудандық кітапхана, өлкетану жинағы (97-б.); аудандық газет; әкімдік (алаңның орналасуы). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "bulaevo-alley-glory",
@@ -7943,7 +8475,10 @@
       "description": "Аллея 2010 жылы Конституция күні ашылды. Есімдері мәңгілікке қалдырылған жерлестер қатарында Кеңес Одағының Батырлары Н. В. Кологойда мен С. Я. Киреев, Даңқ орденінің толық иегері А. А. Пуненко және еңбек ерлері бар. Координаттар шамамен берілген, орталық алаңдағы мемориалмен ортақ.",
       "address": "Мағжан Жұмабаев ауданы, Булаев қаласы, орталық алаң, Юбилейная көшесі (шамамен)",
       "source": "«Мағжан жұлдызы» аудандық газеті (2014); аудандық өлкетану жинағы (фото және сипаттама); қала тарихының анықтамалығы. Ашық дереккөздегі фото: 2-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "mamlyutka-oni-srazhalis-za-rodinu",
@@ -7976,7 +8511,8 @@
       "description": "Достық саябағындағы мемориалдық кешен Ұлы Отан соғысына қатысушыларға арналған. Мұнда еске алу іс-шаралары мен гүл шоқтарын қою рәсімдері өтеді. Кешеннің құрылысы 2007–2009 жылдар кезеңіне жатады; 2025 жылы әкімдік жөндеу жұмыстарын қарастырған. Координаттар OpenStreetMap және Яндекс Карталар бойынша тексерілді.",
       "address": "Мамлют ауданы, Мамлютка қаласы, Достық саябағы",
       "source": "Мамлют ауданының әкімдігі; аудандық кітапхана; 2025 жылғы мемлекеттік сатып алулар; OpenStreetMap және Яндекс Карталар. Ашық дереккөздегі фото: 2-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "mamlyutka-alley-heroes",
@@ -8007,7 +8543,8 @@
       "description": "Достық саябағындағы аллея 2015 жылы ашылды. Мемориалдық тақталардың арасында Кеңес Одағының Батырлары Әбу Досмұхамбетов пен Виктор Михайлович Скачковқа арналған тақталар бар. Картада мемориалдық кешеннің ортақ нүктесі белгіленген; жеке тақталар оның маңында орналасқан.",
       "address": "Мамлют ауданы, Мамлютка қаласы, Достық саябағы (кешеннің ортақ нүктесі)",
       "source": "«Герои страны» өмірбаяндық жобасы (есімдерді мәңгі есте қалдыру); OpenStreetMap (саябақтың ортақ нүктесі). Аллеяның жеке фотосуреті әзірге расталмаған."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "mamlyutka-voin-osvoboditel",
@@ -8039,7 +8576,11 @@
       "description": "Вокзал маңындағы алаңдағы ескерткіш Ұлы Отан соғысында қаза тапқан жерлестерге арналған. Оның Достық саябағындағы кешеннен бөлек нысан екендігін кітапхана материалдары және 2025 жылы әкімдіктің ескерткішті жөндеу мен жаңартуға арналған сатып алулары растайды. Координаттар шамамен алынған: вокзал мен алаң маңы, мүсіннің дәл орны нақтылануы қажет.",
       "address": "Мамлют ауданы, Мамлютка қаласы, вокзал алдындағы алаң (шамамен)",
       "source": "Аудандық кітапхана; 2025 жылғы мемлекеттік сатып алу порталы; Kursiv (фото). Ашық дереккөздегі фото: 3-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "mamlyutka-kubrakov-plaque",
@@ -8070,7 +8611,10 @@
       "description": "2010 жылы Мамлютка санаторлық мектеп-интернатының ғимаратында майдангер әрі педагог Григорий Михайлович Кубраковқа мемориалдық тақта ашылды. Ашылу күні оны еске алу үшін қарағайлар отырғызылды. Координаттар тақтаның емес, мектеп ғимаратының орнын көрсетеді.",
       "address": "Мамлют ауданы, Мамлютка қаласы, Школа-интернат көшесі, 1",
       "source": "Sputnik Қазақстан (өмірбаян, тақта, отбасы мұрағатындағы фото); Яндекс Карталар және мемлекеттік сатып алу тізілімі (мекенжай). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "taiynsha-victory-park-memorial",
@@ -8101,7 +8645,10 @@
       "description": "Жеңіс саябағында жеңімпаз жауынгердің монументі және «Жеңіс жауынгерлері» атты есімдер жазылған мемориалдық тақталар бар. Оларда, соның ішінде, майданнан оралған Новосухотино мен Старосухотино тұрғындары мәңгілікке есте қалдырылған. Монумент пен тақталар бір мемориалдық кешен ретінде берілген. Координаттар ескерткіштің орнын көрсетеді.",
       "address": "Тайынша ауданы, Тайынша қаласы, Жеңіс саябағы",
       "source": "Яндекс Карталар (ескерткіштің нүктесі); ВГД, 2018 жылғы есімдер жазылған тақталардың фотосуреттері; геокешинг (саябақ сипаттамасы). Ашық дереккөздегі фото: 1–2-дереккөздерді қараңыз."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "taiynsha-13-aviation-regiment-plaque",
@@ -8136,7 +8683,11 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://tengrinews.kz/article/byiki-tyanuli-samoltyi-drugie-taynyi-alsiba-voynu-kazahstan-4095/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "sergeevka-victory-park-obelisk",
@@ -8170,7 +8721,11 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.pbe.kz/den-nebesnogo-pokrovitelya-grada-sergeevki",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "sergeevka-alley-glory",
@@ -8201,7 +8756,10 @@
       "description": "Даңқ аллеясы 2021 жылы Жеңіс көшесінде ашылды. Онда Кеңес Одағының Батырлары мен басқа да танымал жерлестерге арналған естелік тақталар орналасқан; барлығы 30 адамның есімі мәңгілікке қалдырылған. QR-кодтар арқылы олардың өмірбаянымен танысуға болады. Координаттар шамамен берілген: жақын маңдағы интернационалист жауынгерлер ескерткіші, аллеяның дәл орнын нақтылау қажет.",
       "address": "Шал ақын ауданы, Сергеевка қаласы, Жеңіс көшесі (шамамен)",
       "source": "Шал ақын ауданы әкімінің 2021 жылғы есебі; QYZYLJAR, ашылу туралы репортаж. Ашық дереккөздегі фото/бейне: 2-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "sergeevka-district-museum-wwii",
@@ -8232,7 +8790,8 @@
       "description": "Шал ақын ауданының тарихи-өлкетану музейін 1986 жылғы 25 ақпанда соғыс ардагері, педагог және өлкетанушы Василий Дмитриевич Кузнецов құрған. Музейде Ұлы Отан соғысы және ауданның майдангерлері туралы бөлім бар. Координаттар музей ғимаратының орнын көрсетеді.",
       "address": "Шал ақын ауданы, Сергеевка қаласы, П. Гончар көшесі, 112",
       "source": "СҚО ресми туристік порталы (экспозиция, фото); СҚО әкімдігі (тарихы мен мекенжайы); Яндекс Карталар (ғимарат). Ашық дереккөздегі фото: 1-дереккөзді қараңыз."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "sergeevka-iskak-ibraev-bust",
@@ -8263,7 +8822,13 @@
       "description": "Сергеевка қаласындағы Кеңес Одағының Батыры Ысқақ Ыбыраевтың (1911–1965) бюсті өмірбаяндық жарияланымдарда аталады. Оған Батыр атағы 1945 жылғы 27 ақпанда берілді. Қаладағы бюсттің нақты мекенжайы мен қазіргі фотосуреті әлі анықталмаған; картадағы белгі шамамен берілген, қала орталығын көрсетеді. Ысқақ Ыбыраев ауылындағы ескерткішпен шатастырмау қажет.",
       "address": "Шал ақын ауданы, Сергеевка қаласы (шамамен, нақты мекенжайы анықталмаған)",
       "source": "ҚазАқпарат және «Герои страны» өмірбаяндық жобасы (бюст және әскери марапат туралы мәліметтер); Яндекс Карталар (қаланың бағдарлық нүктесі). Қаладағы бюсттің фотосуреті әзірге табылмаған."
-    }
+    },
+    "clarifications": [
+      "location",
+      "address",
+      "installation",
+      "preservation"
+    ]
   },
   {
     "id": "zhitikara-victory-memorial",
@@ -8299,7 +8864,8 @@
       "source": "Облыстық ескерткіштер тізімі; жергілікті тарихи материалдар; «Костанайские новости»; OpenStreetMap. Фото: Talgautb, Wikimedia Commons, CC BY-SA 4.0. Сурет 09.05.2016, өлшемі кішірейтілді.",
       "photoSource": "Wikimedia Commons, «Pamyatnik ww zhitikara.jpg», 09.05.2016",
       "photoPermission": "CC BY-SA 4.0; сайт үшін өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "zhitikara-estay-eshanov-monument",
@@ -8333,7 +8899,8 @@
       "description": "Кеңес Одағының Батыры Естай Есжановқа арналған ескерткіш. Батыр атағы 1943 жылғы 17 қазанда берілді; 1944 жылғы 1 қыркүйекте қаза тапты, Польшада жерленген. Облыстық тізімде ескерткіш 1967 жылмен белгіленген; қазіргі ескерткіш 2006 жылы орнатылды.",
       "address": "Жітіқара қаласы, Абай жаяу жүргіншілер жолы",
       "source": "Облыстық тізім (№ 124); Жітіқара кітапханасы; ҚазАқпарат; «Наша газета» мақаласындағы мұрағаттық фотолар (қазіргі көрінісі емес); OpenStreetMap."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "zhitikara-ishanov-street-obelisk",
@@ -8365,7 +8932,11 @@
       "description": "Облыстық тізімде Естай Есжанов көшесіндегі 1970 жылғы обелиск № 128 болып көрсетілген. Бұл 1985 жылғы Жеңіс мемориалынан бөлек нысан. Әкімдіктің 2023 жылғы 9 мамырдағы фоторепортажында «Вечная память павшим, вечная слава живым» деген жазуы бар обелиск көрсетілген; оның № 128 нысанға сәйкестігін ескерткіш паспорты бойынша растау қажет. Координаттар көше ортасын шамамен көрсетеді, нақты орны анықталмаған.",
       "address": "Жітіқара қаласы, Естай Есжанов көшесі (шамамен)",
       "source": "Облыстық тізім; Жітіқара ауданының әкімдігі; Яндекс Карталар (көше бағдары). Әкімдіктің ашық фоторепортажындағы фотосурет (4-дереккөз), № 128 нысанға ықтимал сәйкестік."
-    }
+    },
+    "clarifications": [
+      "location",
+      "identity"
+    ]
   },
   {
     "id": "zhitikara-momyshuly-plaque",
@@ -8398,7 +8969,10 @@
       "description": "2010 жылғы 14 қыркүйекте сағат мұнарасының табанына Бауыржан Момышұлының 100 жылдығына арналған ескерткіш тақта орнатылды. Әкімдіктің гүл қою туралы хабарламаларында бұл естелік орын аталады. Координаттар нақты тақтаны емес, мұнараны көрсетеді.",
       "address": "Жітіқара қаласы, Тәуелсіздік алаңы, сағат мұнарасының табаны",
       "source": "Жергілікті тарихи материалдар; аудан әкімдігі; OpenStreetMap. Мұнараның ашық дереккөздегі фотосы: Wikimedia Commons, Talgautb, CC BY-SA 4.0; тақтаның жақыннан түсірілген суреті емес."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "zhitikara-khachin-grave",
@@ -8431,7 +9005,11 @@
       "description": "Егор (Георгий) Андреевич Хачин (1915–1978) — Кеңес Одағының Батыры, Батыр атағы 1943 жылғы 8 ақпанда берілген. 1971 жылдан бастап Жітіқарада тұрды. 2023 және 2025 жылдары оның қабіріне гүл қоюды әкімдік растады. 2023 жылғы фотогалереяда қабірдің ықтимал фотосуреті табылды; құлпытастағы есім оқылмайды. Координаттар шартты түрде қала орталығын көрсетеді; жерленген нақты орны анықталмаған.",
       "address": "Жітіқара қаласы, зираттың нақты орны анықталмаған (қала орталығының бағдары)",
       "source": "Жітіқара ауданының әкімдігі; «Герои страны» өмірбаяндық жобасы; қала орталығының координаттары — Timehelper. Әкімдіктің 2023 жылғы 9 мамырдағы фоторепортажы (4–5-дереккөздер); ықтимал фотосурет, нақтылау қажет."
-    }
+    },
+    "clarifications": [
+      "burial",
+      "identity"
+    ]
   },
   {
     "id": "zhitikara-museum-wwii",
@@ -8461,7 +9039,8 @@
       "description": "Музей ардагер В. Я. Гуктың бастамасымен 1978 жылғы 11 наурызда ашылған. Музейдің 12 залының ішінде Ұлы Отан соғысына арналған, құжаттар мен фотосуреттер қойылған экспозиция бар. Координаттар музей ғимаратын көрсетеді.",
       "address": "Жітіқара қаласы, 6-шағынаудан, 66, «Асбест» мәдениет үйі",
       "source": "Облыстық музейдің Жітіқара бөлімінің ресми сайты (ашық дереккөздегі фото); Яндекс Карталар (ғимарат)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "zhitikara-eshanov-school-plaque",
@@ -8493,7 +9072,11 @@
       "description": "2015 жылғы 20 маусымда № 9 мектепте Кеңес Одағының Батыры Естай Есжановқа арналған ескерткіш тақта ашылды. 2015 жылы мектепке оның есімі берілді. Координаттар мектеп ғимаратын шамамен көрсетеді; картографиялық сервистегі шағынаудан нөмірі ресми мекенжайдан өзгеше.",
       "address": "Жітіқара қаласы, № 9 мектеп, 2-шағынаудан, 25 (ғимарат орны шамамен)",
       "source": "Мектептің ресми сайты; Үкіметтің 2015 жылғы № 360 қаулысы; ресми мекенжай; Яндекс Карталар (ғимарат бағдары)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "address"
+    ]
   },
   {
     "id": "zhitikara-eshanov-school-museum",
@@ -8524,7 +9107,11 @@
       "description": "Мектеп музейін құру жұмыстары 2014 жылы басталып, музей 2015 жылғы 28 қазанда ашылды. Экспозиция Естай Есжановқа және басқа да батыр жерлестерге арналған. Музейге баруды мектеппен келісу қажет. Координаттар мектеп ғимаратын шамамен көрсетеді және ескерткіш тақтаның белгісімен сәйкес келеді.",
       "address": "Жітіқара қаласы, № 9 мектеп, 2-шағынаудан, 25 (ғимарат орны шамамен)",
       "source": "Мектептің ресми сайты (музей тарихы мен материалдары); ресми мекенжай; Яндекс Карталар (ғимарат бағдары)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "address"
+    ]
   },
   {
     "id": "tobyl-tyl-frontu",
@@ -8557,7 +9144,8 @@
       "description": "Мемориал 1985 жылғы 9 мамырда ашылды. Майданға аттанған жауынгерге мылтық ұсынып тұрған әйел бейнесі тыл еңбеккерлерінің Жеңіске қосқан үлесін білдіреді. Кешенде есімдер жазылған естелік тақталар бар. 2015 жылы мемориал жаңартылды. Облыстық тізімге енгізілген (№ 245).",
       "address": "Тобыл қаласы, Жеңіс саябағы, Тәуелсіздік көшесі",
       "source": "Облыстық тізім; «Костанайские новости»; «Арна»; OpenStreetMap. Ашық дереккөздегі фото: қалалық экскурсия туралы репортаж (4-дереккөз)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "tobyl-seven-veterans-alley",
@@ -8589,7 +9177,10 @@
       "description": "2025 жылғы 16 сәуірде Маяковский көшесінде жеті майдангердің құрметіне жеті терек отырғызылды. Аллея Магауи Жақыповқа, Александр Беликовке, Иван Черниковке, Николай Костыревке, Борис Зуевке, Иван Галкинге және Иван Поляковқа арналған. Координаттар шамамен көше ортасын көрсетеді, ағаштардың нақты отырғызылған орны анықталмаған.",
       "address": "Тобыл қаласы, Маяковский көшесі (шамамен)",
       "source": "Қостанай ауданының әкімдігі; «Арна»; «Наша газета», Андрей Скибаның ашық дереккөздегі фотосы (3-дереккөз); OpenStreetMap."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "tobyl-zhakupov-plaque",
@@ -8620,7 +9211,11 @@
       "description": "Ұлы Отан соғысының ардагері Магауи Жақыповқа арналған ескерткіш тақта 2021 жылы, қайтыс болғаннан 11 жыл өткен соң орнатылған. Бұл туралы жергілікті басылымдар хабарлайды. Координаттар көшені ғана шамамен көрсетеді; тақтаның нақты орны мен фотосын анықтау қажет.",
       "address": "Тобыл қаласы, Попович көшесі (шамамен)",
       "source": "«Наша газета»; «Арна»; OpenStreetMap (көше бағдары)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "address"
+    ]
   },
   {
     "id": "tobyl-school-gymnasium-museum",
@@ -8650,7 +9245,8 @@
       "description": "2021 жылы «Туған өлкенің жеті қыры» мектеп музейіндегі «Жерлестерімізді мақтан тұтамыз!» экспозициясы туралы жарияланған. Экспозиция Ұлы Отан соғысының ардагерлеріне де арналған. Баруды мектеп әкімшілігімен келісу қажет. Координаттар ғимаратты көрсетеді.",
       "address": "Тобыл қаласы, мектеп-гимназия, Қалабаев көшесі, 3А",
       "source": "«Учительская плюс», 2021 жылғы 17 мамырдағы жарияланым (ашық дереккөздегі фото); сатып алу порталы (ғимарат координаттары)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "arkalyk-victory-memorial",
@@ -8682,7 +9278,8 @@
       "description": "Ұлы Отан соғысында қаза тапқандарға арналған мемориал 1978 жылы салынған. Облыстық алдын ала есепке алу тізімінде № 541 болып көрсетілген. 2005 жылы Жеңістің 60 жылдығына орай кешен жаңартылған. Мәңгілік алау мен Даңқ аллеясы мемориалдық кешеннің құрамына кіреді. 2026 жылғы 9 мамырдағы репортаж гүл қою рәсімін растайды.",
       "address": "Арқалық қаласы, орталық қалалық саябақ, Даңқ аллеясы",
       "source": "Облыстық ескерткіштер тізімі (№ 541); «Қостанай таңы», 2026 жылғы 9 мамыр (ашық дереккөздегі фото); «Караван» (жаңарту); OpenStreetMap."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "arkalyk-kosmukhambetov-plaque",
@@ -8712,7 +9309,10 @@
       "description": "2025 жылғы 14 желтоқсанда соғыс ардагері, қаланың құрметті азаматы Сәкен Таңатарұлы Қосмұхамбетовке (1924–2015) арналған мемориалдық тақта ашылды. Ол 1942 жылы майданға аттанып, 1948 жылы оралған. Кейін «Боздақтар» кітабы үшін қаза тапқан жерлестері туралы деректер жинаған. Координаттар тақтаның өзін емес, ғимаратты көрсетеді.",
       "address": "Арқалық қаласы, Шақшақ Жәнібек көшесі, 90",
       "source": "Qostanai Media, ашылу туралы репортаж (ашық дереккөздегі фото); Яндекс Карталар (ғимарат)."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "arkalyk-steppe-museum-wwii",
@@ -8750,7 +9350,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://www.gov.kz/org/kostanai-madeniet/press/article/details/2025",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "display"
+    ]
   },
   {
     "id": "lisakovsk-victory-memorial",
@@ -8785,7 +9388,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://lisakovsk-museum.gov.kz/2024/08/04/monument-voinam-pogibshim-v-gody-velikoj-otechestvennoj-vojny/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "lisakovsk-sharygin-plaque",
@@ -8821,7 +9427,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://lisakovsk-museum.gov.kz/2024/08/04/memorialnaya-doska-d-a-sharyginu-uchastniku-velikoj-otechestvennoj-vojny-pochyotnomu-grazhdaninu-lisakovska/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "lisakovsk-zhandarbekov-plaque",
@@ -8856,7 +9465,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://lisakovsk-museum.gov.kz/2024/08/04/memorialnaya-doska-m-zh-zhandarbekovu-uchastniku-velikoj-otechestvennoj-vojny-pochyotnomu-grazhdaninu-lisakovska/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "lisakovsk-mukhambetov-plaque",
@@ -8890,7 +9502,12 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://lisakovsk-museum.gov.kz/2024/08/04/memorialnaya-doska-n-e-muhambetovu-uchastniku-velikoj-otechestvennoj-vojny/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location",
+      "address",
+      "installation"
+    ]
   },
   {
     "id": "lisakovsk-temirbaev-plaque",
@@ -8925,7 +9542,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://lisakovsk-museum.gov.kz/2024/08/04/pamyatnaya-doska-na-ulicze-temirbaeva/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "lisakovsk-momyshuly-mural",
@@ -8956,7 +9576,10 @@
       "description": "2026 жылдың көктемінде 4-шағынаудандағы үйдің қасбетіне Ұлы Отан соғысының қатысушысы, Кеңес Одағының Батыры және жазушы Бауыржан Момышұлына арналған мурал салынды. Жоба туралы 27 сәуірде, дайын муралдың бар екені туралы 2026 жылдың шілдесінде хабарланған. Координаттар ғимаратты көрсетеді; нақты қасбет пен аяқталған жұмыстың фотосын анықтау қажет.",
       "address": "Лисаков қаласы, 4-шағынаудан, 37-үй",
       "source": "Лисаковтың «Акцент» телеарнасы, жоба мен оның жүзеге асуы туралы жарияланымдар; OpenStreetMap (ғимарат)."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "lisakovsk-museum-wwii",
@@ -8987,7 +9610,10 @@
       "description": "Жоғарғы Тобыл өңірінің тарихы мен мәдениеті музейі 1991 жылы құрылған. Музей қорында Ұлы Отан соғысына қатысушылардың құжаттары, наградалары, фотосуреттері және басқа да материалдары сақталады; жауынгерлік даңқ экспозициялары өткізілген. Ұлы Отан соғысына арналған тұрақты экспозицияның қазіргі жұмыс тәртібін музейден нақтылау қажет. Координаттар ғимаратты көрсетеді.",
       "address": "Лисаков қаласы, Бейбітшілік көшесі, 32",
       "source": "Лисаковтың «Акцент» телеарнасы (музейдің 25 жылдығы); музей жинағы (құжаттар мен наградалар); Яндекс Карталар (ғимарат, фотолар сілтемеде қолжетімді)."
-    }
+    },
+    "clarifications": [
+      "display"
+    ]
   },
   {
     "id": "rudny-victory-memorial",
@@ -9020,7 +9646,8 @@
       "description": "Ескерткіш 1972 жылы салынған; Мәңгілік алау 1975 жылы жағылған. Кешен Қостанай облысының жергілікті маңызы бар тарих және мәдениет ескерткіштерінің мемлекеттік тізіміне енгізілген. Жеңіс күні мемориалға жыл сайын, соның ішінде 2026 жылы да гүл қойылады.",
       "address": "Рудный қаласы, Саябақ көшесі мен Ғарышкерлер даңғылының қиылысы",
       "source": "Мемлекеттік тізім («Әділет»); Рудный Медиа, 2026 жылғы репортаж (фото); Яндекс Карталар және OpenStreetMap."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "rudny-franko-obelisk",
@@ -9052,7 +9679,10 @@
       "description": "Обелиск 2001 жылы Иван Франко көшесіндегі Еске алу және Даңқ аллеясында орнатылған. Бұл Ғарышкерлер даңғылындағы Мәңгілік алаудан бөлек нысан; 2026 жылғы 14 мамырдағы репортажда оған жеке гүл қою рәсімі расталады. Координаттар OpenStreetMap-тағы ықтимал нысанды шамамен көрсетеді; нақты орны мен фотосын растау қажет.",
       "address": "Рудный қаласы, Иван Франко көшесі, Еске алу және Даңқ аллеясы (шамамен)",
       "source": "Облыстық алдын ала тізім (№ 566–568); Рудный қаласының тарихи анықтамалығы; Рудный Медиа, 2026 жылғы 14 мамыр; OpenStreetMap."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "rudny-karbyshev-bust",
@@ -9083,7 +9713,10 @@
       "description": "Кеңес Одағының Батыры Дмитрий Михайлович Карбышевтің бюсті 1989 жылғы 26 қазанда № 14 мектеп аумағында орнатылған. Ескерткіш облыстық алдын ала есепке алу тізімінде көрсетілген. Координаттар мектеп ғимаратын көрсетеді; бюсттің нақты орны мен қазіргі фотосын анықтау қажет.",
       "address": "Рудный қаласы, Кеншілер көшесі, 76, № 14 мектеп",
       "source": "Облыстық алдын ала тізім (№ 566–568); Рудный қаласының тарихи анықтамалығы; Яндекс Карталар (ғимарат бағдары)."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "rudny-police-victory60-memorial",
@@ -9115,7 +9748,11 @@
       "description": "Жеңістің 60 жылдығына арналған мемориал 2005 жылы қалалық ішкі істер бөлімінің аумағында орнатылған. 2020 жылғы жарияланымда полицияның фронт-офисіне кіреберісте соғыста қаза тапқан жауынгерлерді еске алатын екі стела аталады. Координаттар ғимаратты шамамен көрсетеді; мемориалдың нақты орнын, қазіргі фотосын және кіру тәртібін анықтау қажет.",
       "address": "Рудный қаласы, Кеншілер көшесі, 7, полиция басқармасының аумағы (ғимарат бағдары)",
       "source": "Облыстық алдын ала тізім (№ 566–568); тарихи анықтамалық; «Город» интернет-порталы (2020); OpenStreetMap."
-    }
+    },
+    "clarifications": [
+      "location",
+      "access"
+    ]
   },
   {
     "id": "rudny-karbyshev-school-museum",
@@ -9146,7 +9783,8 @@
       "description": "Кеңес Одағының Батыры Д. М. Карбышевке арналған мектеп музейі 1967 жылы ашылған. Оның тарихы отансүйгіштік тәрбиемен және Рудный қаласындағы кадет қозғалысының тарихымен байланысты. Баруды мектеп әкімшілігімен келісу қажет. Белгі мектеп ғимаратын көрсетеді және бюст белгісімен сәйкес келеді.",
       "address": "Рудный қаласы, Кеншілер көшесі, 76, № 14 мектеп",
       "source": "Мектептің ресми сайты; «Учительская» басылымы, Рудный кадет қозғалысының тарихы; Яндекс Карталар (ғимарат)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "rudny-dyachkov-plaque",
@@ -9177,7 +9815,8 @@
       "description": "2024 жылғы 31 шілдеде Ұлы Отан соғысының ардагері, жазушы, өлкетанушы, қаланың құрметті азаматы және Рудный тарихи-өлкетану музейінің негізін қалаушы Иван Иванович Дьячковтің құрметіне мемориалдық тақта ашылды. Ол 1941 жылы майданға аттанып, 1944 жылы оралған. Координаттар музей ғимаратын көрсетеді.",
       "address": "Рудный қаласы, Иван Франко көшесі, 2А, тарихи-өлкетану музейі",
       "source": "«Хорошее дело» және «Город» интернет-порталы (ашылу туралы репортаждар, ашық дереккөздердегі фото); Яндекс Карталар."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "rudny-alekseevtsy-plaque",
@@ -9209,7 +9848,10 @@
       "description": "Қалалық тарихи анықтамалық бойынша ескерткіш тақта 1990 жылы тарихи-өлкетану музейінің қабырғасына орнатылған. 2026 жылғы 7 мамырдағы репортажда майданда қаза тапқан Алексеевка тұрғындарының есімдері қара мәрмәрге қашалып жазылғаны расталады. 1990 жылғы тарихи тақтаның қазіргі нақты орналасуын анықтау қажет. Координаттар музей ғимаратын көрсетеді.",
       "address": "Рудный қаласы, Иван Франко көшесі, 2А, тарихи-өлкетану музейі",
       "source": "Рудный қаласының тарихи анықтамалығы; өлкетану тізімі; «Костанайские новости», 2026 жылғы 7 мамырдағы репортаж; Яндекс Карталар."
-    }
+    },
+    "clarifications": [
+      "preservation"
+    ]
   },
   {
     "id": "rudny-museum-wwii",
@@ -9245,7 +9887,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://e-museum.kz/ru/museum/68da37ac0151447c8-ru/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "rudny-galin-grave",
@@ -9277,7 +9920,10 @@
       "description": "Михаил Петрович Галин (1918–1998) — Ұлы Отан соғысының қатысушысы, 1945 жылғы 27 маусымда Кеңес Одағының Батыры атағы берілген. Соғыстан кейін Рудный қаласында тұрып, еңбек еткен. Дереккөздер оның қалада жерленгенін растайды; нақты зират, қабір және құлпытас фотосы анықталмаған. Координаттар шартты түрде қала орталығын көрсетеді, жерленген жерді емес.",
       "address": "Рудный қаласы, зираттың нақты орны анықталмаған (қала орталығының шартты бағдары)",
       "source": "«Мәңгілік жадымызда» дерекқоры (мұрағаттық атрибуция); Қостанай қаласы әкімдігінің анықтамасы; «Казахский некрополь героев»; Яндекс Карталар (қала орталығы)."
-    }
+    },
+    "clarifications": [
+      "burial"
+    ]
   },
   {
     "id": "rudny-kiselev-grave",
@@ -9308,7 +9954,10 @@
       "description": "Николай Иванович Киселёв (1924–1980) — Ұлы Отан соғысының қатысушысы және Даңқ орденінің толық иегері. Соғыстан кейін Рудный қаласында тұрып, Соколов кен басқармасының бас маркшейдері болып еңбек еткен. Оның осы қалада жерленгенін естелік дерекқоры мен өмірбаяндық деректер растайды. Қабірдің нақты орны мен құлпытас фотосы анықталмаған; координаттар шартты түрде қала орталығын көрсетеді.",
       "address": "Рудный қаласы, зираттың нақты орны анықталмаған (қала орталығының шартты бағдары)",
       "source": "«Мәңгілік жадымызда» дерекқоры (мұрағаттық атрибуция); өмірбаяндық жарияланым; Яндекс Карталар (қала орталығы)."
-    }
+    },
+    "clarifications": [
+      "burial"
+    ]
   },
   {
     "id": "aksu-obelisk-slavy",
@@ -9344,7 +9993,8 @@
       "photoAuthor": "Авторы көрсетілмеген (Павлодар облыстық тарихи-өлкетану музейі)",
       "photoSource": "https://pavlkraimuz.kz/ru/infocenter/dostoprimechatelnosti-pavlodarskoj-oblasti/746-obelisk-slavy-pavshim-v-velikoj-otechestvennoj-vojne.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aksu-alleya-geroev",
@@ -9377,7 +10027,10 @@
       "description": "2011 жылғы 9 мамырда Даңқ обелискінің жанында Кеңес Одағының Батыры Қанаш Қамзиннің (1919–1944) бюсті ашылды. 2011 жылғы 27 қыркүйекте Кеңес Одағының Батырлары Николай Анфимович Бердников (1913–1983) және Иван Игнатьевич Суптельдің (1919–1975), сондай-ақ төрт Социалистік Еңбек Ері мүсіндерінің ашылуы өтті. Үш батырдың Ұлы Отан соғысындағы ерлігі осылай ұлықталды. Координаттар жеке мүсіндердің емес, Даңқ обелискінің жанындағы бағдарды көрсетеді.",
       "address": "Ақсу қаласы, қалалық саябақ, Даңқ обелискінің жаны",
       "source": "ҚазАқпарат, 11.05.2011 және 28.09.2011 хабарлары; «Герои страны» өмірбаяндық дерекқоры; OpenStreetMap."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "aksu-memorial-moryakam",
@@ -9412,7 +10065,10 @@
       "photoAuthor": "Александр Шитов (Sputnik Қазақстан)",
       "photoSource": "https://ru.sputnik.kz/20220731/pamyatnaya-stela-otkryta-v-den-voenno-morskogo-flota-v--aksu-pavlodarskoy-oblasti-26445001.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "aksu-mihaylyuk-plaque",
@@ -9444,7 +10100,11 @@
       "description": "2015 жылғы мамырда қалалық прокуратура ғимаратына Ұлы Отан соғысының ардагері Н. П. Михайлюкке (1925–2012) арналған мемориалдық тақта орнатылды. Ол Курск доғасындағы шайқастарға қатысып, Днепрден өту кезінде ауыр жараланды. 1967–1987 жылдары Ермак ауданының прокуроры болды. Координаттар прокуратураның қазіргі мекенжайын бағдар ретінде көрсетеді; тақтаның нақты орны мен үй нөмірін (12 немесе 14) анықтау қажет.",
       "address": "Ақсу қаласы, қалалық прокуратура, Мәншүк Мәметова көшесі, 12 (бағдар, ғимарат нөмірі анықталады)",
       "source": "ҚазАқпарат, 12.05.2015; Яндекс Карталар; Mestam.info анықтамалығы."
-    }
+    },
+    "clarifications": [
+      "location",
+      "address"
+    ]
   },
   {
     "id": "aksu-agimbetov-plaque",
@@ -9474,7 +10134,8 @@
       "description": "2013 жылғы 5 желтоқсанда Ақсу қаласының құрметті азаматы Башай Әгімбетовке (1925–2002) арналған мемориалдық тақта ашылды. 1943 жылғы қаңтардан әскери қызметте болып, 1945 жылы Жапонияға қарсы шайқастарға қатысқан, «Ерлігі үшін» медалімен марапатталған. 1971–1984 жылдары Ермак қалалық атқару комитетін басқарған. Координаттар ғимаратты көрсетеді.",
       "address": "Ақсу қаласы, Пушкин көшесі, 42 (бұрынғы қалалық партия комитеті мен атқару комитетінің ғимараты)",
       "source": "«Звезда Прииртышья», 15.01.2026, 24-бет; government-rd.ru мекенжай анықтамалығы."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aksu-ospanov-plaque",
@@ -9505,7 +10166,11 @@
       "description": "Ілияс Оспанов (1923–2003) — Ұлы Отан соғысының ардагері, ұстаз, ақын, журналист және Ақсу қаласының құрметті азаматы. Қалалық кітапхана дерегіне сәйкес, ол тұрған Мәншүк Мәметова көшесіндегі 16-үйге мемориалдық тақта орнатылған. Координаттар шартты түрде қала орталығын көрсетеді, тақтаның нақты орнын емес.",
       "address": "Ақсу қаласы, Мәншүк Мәметова көшесі, 16 (нақты координаттар анықталады)",
       "source": "Ақсу қаласының орталықтандырылған кітапханасы, «Ақсудың атын асқақтатқандар» электрондық ресурсы (орыс және қазақ нұсқалары); Яндекс Карталар (қала орталығы)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "installation"
+    ]
   },
   {
     "id": "aksu-museum-wwii",
@@ -9539,7 +10204,8 @@
       "photoAuthor": "Авторы көрсетілмеген (Павлодар облыстық тарихи-өлкетану музейі)",
       "photoSource": "https://pavlkraimuz.kz/ru/filialy/aksuskij-istoriko-kraevedcheskij-muzej.html",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "aksu-old-cemetery",
@@ -9571,7 +10237,11 @@
       "description": "Ақсу қаласының ескі зиратында Ұлы Отан соғысының ардагерлері жерленген. ҚазАқпараттың хабарлауынша, зират 1970 жылдардың ортасынан жабық. 2012 жылдан бастап «Солдатский погост» акциясының қатысушылары қабірлерді күтіп, есімдер жазылған тақталарды қалпына келтіріп келеді. Бас жоспарда екі жабық зират көрсетілген; жерленгендердің нақты орны әлі анықталмаған. Координаттар шартты түрде қала орталығын көрсетеді.",
       "address": "Ақсу қаласы, ескі зират (нақты орны анықталады)",
       "source": "ҚазАқпарат, 25.04.2016; «Горно-металлургическая промышленность» журналы, 5/2012; Ақсу қаласының 2025 жылғы бас жоспары; Яндекс Карталар (қала орталығы)."
-    }
+    },
+    "clarifications": [
+      "location",
+      "burial"
+    ]
   },
   {
     "id": "ekibastuz-glory-obelisk",
@@ -9607,7 +10277,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://lib-ekb.wixsite.com/lib-ekb-memory/kopiya-pamyatniki",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ekibastuz-victory-40-obelisk",
@@ -9642,7 +10313,10 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://lib-ekb.wixsite.com/lib-ekb-memory/kopiya-pamyatniki",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location"
+    ]
   },
   {
     "id": "ekibastuz-unity-front-rear",
@@ -9677,7 +10351,11 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://yandex.kz/maps/ru/org/maydan_men_tyldyng_birligi/143080942631/",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "installation",
+      "access"
+    ]
   },
   {
     "id": "ekibastuz-akizhanov-plaque",
@@ -9707,7 +10385,8 @@
       "description": "2018 жылғы мамырда майдангер Зейнулла Ақижанов тұрған үйде мемориалдық тақта ашылды. Ұлы Отан соғысында артиллериялық барлаушы болған, Отан соғысы және Қызыл Жұлдыз ордендерімен марапатталған. Координаттар ғимаратты көрсетеді.",
       "address": "Екібастұз қаласы, Мәшһүр Жүсіп көшесі, 42А (бұрынғы Ленин көшесі)",
       "source": "ҚазАқпарат; Яндекс Карталар (мекенжай)."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ekibastuz-zhunusov-plaque",
@@ -9739,7 +10418,10 @@
       "description": "Уахит Жүнісов (1910–1957) 1942–1945 жылдары Кеңес армиясында қызмет етіп, Қызыл Жұлдыз орденімен марапатталған. 1951–1957 жылдары Екібастұз кенттік кеңесін басқарған. Тақта оның атындағы көшедегі үйге орнатылған. Координаттар мекенжайды көрсетеді.",
       "address": "Екібастұз қаласы, Уахит Жүнісов көшесі, 7",
       "source": "«Экибастуз» энциклопедиясы; мемориалдық тақталар туралы өлкетанулық жинақ; Яндекс Карталар."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "ekibastuz-averbukh-plaque",
@@ -9771,7 +10453,10 @@
       "description": "Борис Менделевич Авербух (1913–1997) — Ұлы Отан соғысына қатысқан медициналық-санитарлық батальонның әскери дәрігері. Соғыстан кейін Екібастұздың медициналық мекемелерін басқарып, Қазақ КСР-інің еңбек сіңірген дәрігері атағын алған. Павлов көшесіндегі үйге мемориалдық тақта орнатылған. Координаттар мекенжайды көрсетеді.",
       "address": "Екібастұз қаласы, Павлов көшесі, 16",
       "source": "«Экибастуз» энциклопедиясы; «Голос Экибастуза»; мемориалдық тақталар тізімі; Яндекс Карталар."
-    }
+    },
+    "clarifications": [
+      "installation"
+    ]
   },
   {
     "id": "ekibastuz-museum-wwii",
@@ -9806,7 +10491,8 @@
       "photoAuthor": "Авторы көрсетілмеген",
       "photoSource": "https://ekibastan.kz/?p=17242",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ekibastuz-gridin-plaque",
@@ -9841,7 +10527,8 @@
       "photoAuthor": "Авторы көрсетілмеген (К. Козлованың мақаласындағы фото)",
       "photoSource": "https://a68de046-c404-4645-b965-e399200a3c90.filesusr.com/ugd/6925d8_e547e2d6b4d8481ba94171a6fc82e060.pdf",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": []
   },
   {
     "id": "ekibastuz-kurjey-plaque",
@@ -9876,7 +10563,11 @@
       "photoAuthor": "В. Фадеев",
       "photoSource": "https://ekibastan.kz/?p=6855",
       "photoPermission": "Ашық дереккөз; қайта жариялауға рұқсат расталмаған. Өлшемі кішірейтілді."
-    }
+    },
+    "clarifications": [
+      "location",
+      "address"
+    ]
   },
   {
     "id": "ekibastuz-gridin-grave",
@@ -9906,7 +10597,10 @@
       "description": "Георгий Степанович Гридин (1912–1981) — тыл еңбеккері, 1941 жылдан «Ленинуголь» тресінің бас инженері, 1943 жылы «Еңбек ерлігі үшін» медалімен марапатталған. Екібастұзда жерленген; өмірбаяндық дереккөзде ескі православие зираты аталады. Қабірдің орны анықталмаған, координаттар жерленген жерді емес, қала орталығын шартты түрде көрсетеді.",
       "address": "Екібастұз қаласы, Екібастұздағы жерленген орны; қала орталығының шартты бағдары",
       "source": "«Герои страны»; Яндекс Карталар (қала орталығы)."
-    }
+    },
+    "clarifications": [
+      "burial"
+    ]
   },
   {
     "id": "ekibastuz-kurjey-grave",
@@ -9938,6 +10632,9 @@
       "description": "Станислав Павлович Куржей (1924–2014) соғыс жылдарында Қарағандыда көмір өндірген. Жергілікті баспасөз хабарламасы оның Екібастұзда жерленгенін растайды. Қосалқы дереккөзде ескі православие зираты аталған, бірақ нақты учаске расталмаған. Координаттар қабірді емес, қала орталығын шартты түрде көрсетеді.",
       "address": "Екібастұз қаласы, Екібастұздағы жерленген орны; қала орталығының шартты бағдары",
       "source": "Павлодар қаласының порталы; өмірбаяндық анықтама; «Звезда Прииртышья»; Яндекс Карталар."
-    }
+    },
+    "clarifications": [
+      "burial"
+    ]
   }
 ]

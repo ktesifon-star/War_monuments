@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {setTimeout as wait} from 'node:timers/promises';
-import {validateMonuments, filterMonuments, createMarkerIndex, debounce} from '../core.js';
+import {validateMonuments, filterMonuments, createMarkerIndex, debounce, clarificationKeys, pointMarkerStatus} from '../core.js';
 const record = (id = 'one') => ({id, name:'Мемориал Славы', region:'г. Алматы', location:'Алматы, парк', coords:[43.259,76.957], description:'Описание', photo:null});
 
 test('bad record does not hide subsequent valid records', () => {
@@ -109,4 +109,26 @@ test('publication requires one known place type and does not accept inherited ke
     assert.equal(validateMonuments([{...record(),placeType}],settings).errors.length, 1);
   }
   assert.equal(validateMonuments([{...record(),placeType:'historic'}],settings).errors.length, 0);
+});
+
+// Missing review data must never imply a card is fully checked.
+test('four marker statuses and shared-point aggregation', () => {
+  const checked = {photo:null, clarifications:[]};
+  const checkedPhoto = {...checked, photo:'images/photo.jpg'};
+  const pending = {...checked, clarifications:['location']};
+  const pendingPhoto = {...pending, photo:'images/photo.jpg'};
+  assert.deepEqual([checked,checkedPhoto,pending,pendingPhoto].map(item=>pointMarkerStatus([item])), [
+    {hasPhoto:false,needsClarification:false},{hasPhoto:true,needsClarification:false},
+    {hasPhoto:false,needsClarification:true},{hasPhoto:true,needsClarification:true},
+  ]);
+  assert.deepEqual(pointMarkerStatus([checkedPhoto,pending]), {hasPhoto:true,needsClarification:true});
+  assert.deepEqual(pointMarkerStatus([checkedPhoto]), {hasPhoto:true,needsClarification:false});
+  assert.deepEqual(clarificationKeys({}), ['review']);
+});
+test('clarifications must be distinct known values', () => {
+  assert.equal(validateMonuments([{...record(),clarifications:[]}]).valid.length,1);
+  assert.equal(validateMonuments([{...record(),clarifications:['installation','location']}]).valid.length,1);
+  for (const clarifications of ['location', ['unknown'], ['location','location'], [null]]) {
+    assert.equal(validateMonuments([{...record(),clarifications}]).errors.length,1);
+  }
 });

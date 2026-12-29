@@ -1,7 +1,7 @@
 import {translate, localizeRecords, initializeLanguage, language} from './i18n.js';
 initializeLanguage();
 import {config} from './config.js';
-import {PLACE_TYPES, validateMonuments, filterMonuments, debounce, createMarkerIndex} from './core.js';
+import {PLACE_TYPES, validateMonuments, filterMonuments, debounce, createMarkerIndex, CLARIFICATION_LABELS, clarificationKeys, pointMarkerStatus} from './core.js';
 
 const search = document.querySelector('#search');
 const region = document.querySelector('#region');
@@ -115,6 +115,15 @@ function content(item, isDialog = false) {
   }
 
   const info = node('div', '', 'monument-info');
+  const clarificationList = clarificationKeys(item);
+  if (clarificationList.length) {
+    const notice = node('aside', '', 'clarification-notice');
+    notice.append(node('h4', 'Требуется уточнить'));
+    const list = node('ul');
+    for (const key of clarificationList) list.append(node('li', CLARIFICATION_LABELS[key]));
+    notice.append(list);
+    info.append(notice);
+  }
   info.append(node('h4', 'История'), node('p', item.description, 'monument-description'));
   if (item.facebookPost) {
     let postUrl;
@@ -230,6 +239,7 @@ function showPointChoices(point) {
   body.append(title, node('p', point.location.split(',')[0].trim()));
   for (const item of point.items) {
     const button = node('button', item.name, 'point-choice');
+    if (clarificationKeys(item).length) button.append(node('span', ' · Требуется уточнить', 'point-clarification-label'));
     button.type = 'button';
     button.addEventListener('click', () => {
       history.replaceState(null, '', `#${item.id}`);
@@ -291,21 +301,24 @@ function setupMap() {
   const layer = L.layerGroup().addTo(map);
   const starSvg = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#b32d35" stroke="#d7b474" stroke-width="1.5" stroke-linejoin="round"/></svg>';
   const photoSvg = '<svg class="marker-photo-badge" width="10" height="9" viewBox="0 0 12 10" aria-hidden="true"><rect x=".7" y=".7" width="10.6" height="8.6" rx="1.5" fill="#fffdf6" stroke="#703038" stroke-width="1.2"/><circle cx="8.6" cy="3" r="1" fill="#703038"/><path d="M1.8 8L4.5 4.5L6.4 6.5L7.5 5.3L10.2 8Z" fill="#703038"/></svg>';
-  const starIcon = hasPhoto => L.divIcon({
+  const questionSvg = '<svg class="marker-question-badge" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5.2" fill="#fffdf6" stroke="#703038" stroke-width="1.2"/><path d="M4.3 4.3a1.7 1.7 0 0 1 3.4 0c0 1-1.7 1.6-1.7 2.6" fill="none" stroke="#703038" stroke-width="1.25" stroke-linecap="round"/><circle cx="6" cy="9" r=".75" fill="#703038"/></svg>';
+  const starIcon = (hasPhoto, needsClarification) => L.divIcon({
     className: 'star-icon-container', iconSize: [24, 24], iconAnchor: [12, 12], popupAnchor: [0, -9],
-    html: starSvg + (hasPhoto ? photoSvg : ''),
+    html: starSvg + (hasPhoto ? photoSvg : '') + (needsClarification ? questionSvg : ''),
   });
-  const plainIcon = starIcon(false);
-  const photoIcon = starIcon(true);
-  const photoState = new WeakMap();
-  const hasPointPhoto = point => point.items.some(item => Boolean(item.photo));
+  const icons = [starIcon(false, false), starIcon(true, false), starIcon(false, true), starIcon(true, true)];
+  const iconState = new WeakMap();
+  const markerState = point => {
+    const {hasPhoto, needsClarification} = pointMarkerStatus(point.items);
+    return Number(hasPhoto) + 2 * Number(needsClarification);
+  };
   updatePointIcons = points => {
     for (const point of points) {
       const marker = markerIndex.get(point.id);
-      const hasPhoto = hasPointPhoto(point);
-      if (marker && photoState.get(marker) !== hasPhoto) {
-        marker.setIcon(hasPhoto ? photoIcon : plainIcon);
-        photoState.set(marker, hasPhoto);
+      const state = markerState(point);
+      if (marker && iconState.get(marker) !== state) {
+        marker.setIcon(icons[state]);
+        iconState.set(marker, state);
       }
     }
   };
@@ -318,10 +331,9 @@ function setupMap() {
     const label = sharing.items.length === 1
       ? sharing.items[0].name
       : `${sharing.location.split(',')[0].trim()}: ${translate('Памятники на этой точке')}`;
-    const hasPhoto = hasPointPhoto(point);
-    const icon = hasPhoto ? photoIcon : plainIcon;
-    const marker = L.marker(point.coords, {icon, title: label, alt: label});
-    photoState.set(marker, hasPhoto);
+    const state = markerState(point);
+    const marker = L.marker(point.coords, {icon: icons[state], title: label, alt: label});
+    iconState.set(marker, state);
     marker.bindTooltip(node('span', point.location.split(',')[0].trim()), {
       permanent: true, direction: 'right', offset: [10, 0],
       className: 'settlement-label', interactive: false,

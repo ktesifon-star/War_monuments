@@ -9,6 +9,30 @@ export const PLACE_TYPES = Object.freeze({
   museum: 'Мемориальные музеи',
 });
 
+// An explicit empty list means the editorial review found no non-photo gaps.
+export const CLARIFICATION_LABELS = Object.freeze({
+  location: "Точное местоположение объекта",
+  address: "Точный адрес",
+  burial: "Точное место захоронения",
+  installation: "Год установки или открытия",
+  history: "История создания памятного места",
+  source: "Источник исторических сведений",
+  wwii: "Связь с Великой Отечественной войной",
+  hospital: "Сведения о военном учреждении и периоде его работы",
+  awards: "Сведения о наградах",
+  access: "Возможность доступа к объекту",
+  display: "Наличие действующей экспозиции",
+  identity: "Соответствие памятного объекта источникам",
+  preservation: "Современное состояние и сохранность объекта",
+  review: "Проверка сведений карточки",
+});
+export function clarificationKeys(record) {
+  return Array.isArray(record.clarifications) ? record.clarifications : ['review'];
+}
+export function pointMarkerStatus(items) {
+  return {hasPhoto: items.some(item => Boolean(item.photo)), needsClarification: items.some(item => clarificationKeys(item).length > 0)};
+}
+
 export function normalize(value) {
   return String(value ?? '').toLocaleLowerCase('ru').replace(/ё/g, 'е').trim();
 }
@@ -54,6 +78,9 @@ export function validateMonuments(input, {requireTranslations = false, requirePl
         if (typeof record[field] !== 'string' || !record[field].trim()) problems.push(`для фото не заполнено ${field}`);
       }
     }
+    if (record.clarifications !== undefined && (!Array.isArray(record.clarifications)
+      || record.clarifications.some(key => typeof key !== 'string' || !Object.hasOwn(CLARIFICATION_LABELS, key))
+      || new Set(record.clarifications).size !== record.clarifications.length)) problems.push('некорректный список уточнений');
     if (record.sources != null && (!Array.isArray(record.sources) || !record.sources.every(httpsUrl))) problems.push('sources должен содержать HTTPS-ссылки');
 
     if (requireTranslations) {

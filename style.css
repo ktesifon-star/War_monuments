@@ -1143,3 +1143,10 @@ h2 { font-size: 30px; }
 .legend-pending { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.35; }
 @media (max-width: 900px) { .map-toolbar > .map-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .map-toolbar > .map-legend { column-gap: 8px; row-gap: 5px; } .legend-pending { font-size: 11px; } }
+
+/* Mirrored status badge on the map and concrete clarification details in cards. */
+.star-icon-container .marker-question-badge { position: absolute; top: 0; left: 0; pointer-events: none; filter: drop-shadow(0 0 1px #fff); }
+.clarification-notice { padding: 10px 12px; border-left: 3px solid #d7b474; background: #fff9eb; margin: 0 0 14px; border-radius: 4px; color: #703038; }
+.clarification-notice h4 { color: #703038; margin: 0 0 4px !important; }
+.clarification-notice ul { padding-inline-start: 20px; margin: 0; font-size: .9em; line-height: 1.35; }
+.point-clarification-label { color: #703038; font-size: .9em; font-weight: 700; }
