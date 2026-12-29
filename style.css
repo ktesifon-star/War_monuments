@@ -563,7 +563,7 @@ footer {
 /* The panorama stays fully visible; all copy follows in normal document flow. */
 .hero {
   max-width: none;
-  margin: 20px auto 24px;
+  margin: 0 auto 24px;
   padding: 0;
 }
 .hero-image {
@@ -587,7 +587,6 @@ footer {
 }
 .hero .button { max-width: 100%; }
 @media (max-width: 600px) {
-  .hero { margin-top: 12px; }
   .hero-copy { padding: 18px 0 0; }
 }
 
