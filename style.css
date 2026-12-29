@@ -1129,3 +1129,6 @@ h2 { font-size: 30px; }
   .brand-logo { width: 64px; height: 64px; flex-basis: 64px; }
   .header-inner { padding-block: 4px 8px; }
 }
+
+/* Separate the map and the participation/contact panel. */
+#atlas + #participate { margin-top: clamp(20px, 3vw, 36px); }
