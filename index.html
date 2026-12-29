@@ -13,7 +13,7 @@
   <meta name="description" content="Карта памятников Великой Отечественной войны. Сохраняем фотографии и истории мест памяти вместе.">
   <title>Пока стоит памятник — живёт память</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=20261229-contact-gap">
+  <link rel="stylesheet" href="style.css?v=20261229-legend">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script type="module" src="script.js?v=20261027-4"></script>
 </head>
@@ -74,7 +74,16 @@
         <noscript>Для карты и поиска включите JavaScript. <a href="data/monuments.json">Открыть данные каталога</a>.</noscript>
       </div>
       <div class="map-column">
-        <div class="map-toolbar"><span class="map-legend"><span class="map-legend-item"><span class="legend-star" aria-hidden="true">★</span> Памятник / мемориал</span><span class="map-legend-item"><svg class="legend-photo-badge" width="14" height="12" viewBox="0 0 12 10" aria-hidden="true"><rect x=".7" y=".7" width="10.6" height="8.6" rx="1.5" fill="#fffdf6" stroke="#703038" stroke-width="1.2"/><circle cx="8.6" cy="3" r="1" fill="#703038"/><path d="M1.8 8L4.5 4.5L6.4 6.5L7.5 5.3L10.2 8Z" fill="#703038"/></svg> Есть фото</span></span><span class="collection-note">Коллекция пополняется</span><button id="reset-view" type="button">Начальный масштаб</button></div>
+        <div class="map-toolbar">
+          <span class="legend-heading">Условные обозначения</span><span class="collection-note">Коллекция пополняется</span><button id="reset-view" type="button">Начальный масштаб</button>
+          <div class="map-legend" role="group" aria-label="Условные обозначения">
+            <span class="map-legend-item"><span class="legend-marker" aria-hidden="true"><svg class="legend-marker-star" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#b32d35" stroke="#d7b474" stroke-width="1.5" stroke-linejoin="round"/></svg></span><span>Не хватает только фото</span></span>
+            <span class="map-legend-item"><span class="legend-marker" aria-hidden="true"><svg class="legend-marker-star" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#b32d35" stroke="#d7b474" stroke-width="1.5" stroke-linejoin="round"/></svg><svg class="legend-photo-badge" width="10" height="9" viewBox="0 0 12 10" aria-hidden="true"><rect x=".7" y=".7" width="10.6" height="8.6" rx="1.5" fill="#fffdf6" stroke="#703038" stroke-width="1.2"/><circle cx="8.6" cy="3" r="1" fill="#703038"/><path d="M1.8 8L4.5 4.5L6.4 6.5L7.5 5.3L10.2 8Z" fill="#703038"/></svg></span><span>Уточнения не требуются</span></span>
+            <span class="map-legend-item"><span class="legend-marker" aria-hidden="true"><svg class="legend-marker-star" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#b32d35" stroke="#d7b474" stroke-width="1.5" stroke-linejoin="round"/></svg><svg class="legend-question-badge" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5.2" fill="#fffdf6" stroke="#703038" stroke-width="1.2"/><path d="M4.3 4.3a1.7 1.7 0 0 1 3.4 0c0 1-1.7 1.6-1.7 2.6" fill="none" stroke="#703038" stroke-width="1.25" stroke-linecap="round"/><circle cx="6" cy="9" r=".75" fill="#703038"/></svg></span><span>Нет фото, нужны уточнения</span></span>
+            <span class="map-legend-item"><span class="legend-marker" aria-hidden="true"><svg class="legend-marker-star" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#b32d35" stroke="#d7b474" stroke-width="1.5" stroke-linejoin="round"/></svg><svg class="legend-photo-badge" width="10" height="9" viewBox="0 0 12 10" aria-hidden="true"><rect x=".7" y=".7" width="10.6" height="8.6" rx="1.5" fill="#fffdf6" stroke="#703038" stroke-width="1.2"/><circle cx="8.6" cy="3" r="1" fill="#703038"/><path d="M1.8 8L4.5 4.5L6.4 6.5L7.5 5.3L10.2 8Z" fill="#703038"/></svg><svg class="legend-question-badge" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5.2" fill="#fffdf6" stroke="#703038" stroke-width="1.2"/><path d="M4.3 4.3a1.7 1.7 0 0 1 3.4 0c0 1-1.7 1.6-1.7 2.6" fill="none" stroke="#703038" stroke-width="1.25" stroke-linecap="round"/><circle cx="6" cy="9" r=".75" fill="#703038"/></svg></span><span>Есть фото, нужны уточнения</span></span>
+          </div>
+          <p class="legend-pending">Знак «?» пока показывается только в легенде.</p>
+        </div>
         <div id="map-stage" class="map-stage">
           <div id="map" role="region" aria-label="Интерактивная карта памятников"></div>
         </div>

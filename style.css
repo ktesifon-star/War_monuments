@@ -1132,3 +1132,14 @@ h2 { font-size: 30px; }
 
 /* Separate the map and the participation/contact panel. */
 #atlas + #participate { margin-top: clamp(20px, 3vw, 36px); }
+
+/* Marker legend: four combinations, with badges mirrored at the upper corners. */
+.legend-heading { font-weight: 700; color: var(--blue); }
+.map-toolbar > .map-legend { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 14px; align-items: center; }
+.map-legend-item { min-width: 0; gap: 6px; line-height: 1.25; }
+.legend-marker { position: relative; display: inline-grid; place-items: center; width: 24px; height: 24px; flex: 0 0 24px; }
+.legend-marker .legend-photo-badge { position: absolute; top: 0; right: 0; }
+.legend-marker .legend-question-badge { position: absolute; top: 0; left: 0; }
+.legend-pending { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.35; }
+@media (max-width: 900px) { .map-toolbar > .map-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .map-toolbar > .map-legend { column-gap: 8px; row-gap: 5px; } .legend-pending { font-size: 11px; } }
