@@ -9625,16 +9625,18 @@
       52.959462,
       63.134238
     ],
-    "photo": null,
-    "photoAuthor": null,
-    "photoSource": null,
-    "photoPermission": null,
+    "photo": "images/rudny-victory-memorial-source.jpg",
+    "photoAuthor": "Автор не указан",
+    "photoSource": "https://murakst.kz/index.php?Itemid=179&catid=29&id=340&lang=ru&option=com_content&view=article",
+    "photoPermission": "Открытый источник (областной центр охраны историко-культурного наследия); разрешение на перепубликацию не подтверждено. Копия в формате JPEG.",
     "sources": [
       "https://adilet.zan.kz/rus/docs/V20N0009107",
       "https://yandex.kz/maps/org/72262677105/",
       "https://www.openstreetmap.org/node/2047908388",
       "https://iagorod.kz/news/2544/",
-      "https://rydnyimedia.kz/i-bol-ne-utihla-i-pamjat-zhiva/"
+      "https://rydnyimedia.kz/i-bol-ne-utihla-i-pamjat-zhiva/",
+      "https://murakst.kz/index.php?Itemid=179&catid=29&id=340&lang=ru&option=com_content&view=article",
+      "https://murakst.kz/images/Picture14.png"
     ],
     "description": "Памятник сооружён в 1972 году; Вечный огонь зажжён в 1975 году. Комплекс включён в Государственный список памятников истории и культуры местного значения Костанайской области. Возложение цветов к этому мемориалу ежегодно проходит в День Победы, в том числе в 2026 году.",
     "address": "г. Рудный, пересечение ул. Парковой и пр. Космонавтов",
@@ -9645,7 +9647,10 @@
       "location": "Рудный қаласы",
       "description": "Ескерткіш 1972 жылы салынған; Мәңгілік алау 1975 жылы жағылған. Кешен Қостанай облысының жергілікті маңызы бар тарих және мәдениет ескерткіштерінің мемлекеттік тізіміне енгізілген. Жеңіс күні мемориалға жыл сайын, соның ішінде 2026 жылы да гүл қойылады.",
       "address": "Рудный қаласы, Саябақ көшесі мен Ғарышкерлер даңғылының қиылысы",
-      "source": "Мемлекеттік тізім («Әділет»); Рудный Медиа, 2026 жылғы репортаж (фото); Яндекс Карталар және OpenStreetMap."
+      "source": "Мемлекеттік тізім («Әділет»); Рудный Медиа, 2026 жылғы репортаж (фото); Яндекс Карталар және OpenStreetMap.",
+      "photoAuthor": "Авторы көрсетілмеген",
+      "photoSource": "https://murakst.kz/index.php?Itemid=179&catid=29&id=340&lang=ru&option=com_content&view=article",
+      "photoPermission": "Ашық дереккөз (облыстық тарихи-мәдени мұраны қорғау орталығы); қайта жариялауға рұқсат расталмаған. JPEG пішіміндегі көшірме."
     },
     "clarifications": []
   },
