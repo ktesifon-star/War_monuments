@@ -30,6 +30,9 @@ let html = await readFile(resolve(root, 'index.html'), 'utf8');
 html = html.replace(/style\.css\?v=[^" ]+/g, names['style.css']).replace(/script\.js\?v=[^" ]+/g, names['script.js']);
 await writeFile(resolve(out, 'index.html'), html);
 await cp(resolve(root, 'sitemap.xml'), resolve(out, 'sitemap.xml'));
+// Browser-tab icons must be included in the public-only build.
+await cp(resolve(root, 'favicon.ico'), resolve(out, 'favicon.ico'));
+await cp(resolve(root, 'favicon-48.png'), resolve(out, 'favicon-48.png'));
 await writeFile(resolve(out, '.nojekyll'), '');
 try { await cp(resolve(root, 'images'), resolve(out, 'images'), {recursive:true}); } catch (error) { if (error.code !== 'ENOENT') throw error; }
 await cp(resolve(root, 'fonts'), resolve(out, 'fonts'), {recursive:true});
