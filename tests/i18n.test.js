@@ -14,7 +14,9 @@ test('Kazakh catalog preserves IDs and supports searches in both languages', asy
   assert.deepEqual(valid.map(item => item.placeType), records.map(item => item.placeType));
   assert.equal(translate('Тип места'), 'Орын түрі');
   assert.equal(translate('Могилы и кладбища'), 'Қабірлер мен зираттар');
-  assert.equal(filterMonuments(valid, 'Ақтөбе', 'Ақтөбе облысы', 'museum').length, 1);
+  const aktobeMuseumIds = records.filter(item => item.kk?.region === 'Ақтөбе облысы' && item.placeType === 'museum').map(item => item.id);
+  assert.ok(aktobeMuseumIds.length > 0);
+  assert.deepEqual(filterMonuments(valid, 'Ақтөбе', 'Ақтөбе облысы', 'museum').map(item => item.id).sort(), aktobeMuseumIds.sort());
   for (const query of ['Шоптыколь', 'Шөптікөл']) {
     assert.equal(filterMonuments(valid, query, '').length, 1);
   }
